@@ -8,3 +8,8 @@
 | Nahir Nicolás Ñañez         | [@nahir1009](https://github.com/nahir1009)               | Desarrollo / Documentacion |
 | Matias Rios                 | [@LeonMatias22](https://github.com/LeonMatias22)         | Desarrollo / Documentacion |
 | Cristian Vellio             | [@CristianVellio](https://github.com/CristianVellio)     | Desarrollo / Documentacion |
+
+---
+
+## 📰 Novedades del Equipo
+
