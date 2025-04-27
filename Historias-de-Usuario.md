@@ -1,3 +1,5 @@
+Puedes visitar el Documento [aquí](https://docs.google.com/spreadsheets/d/1TpnUzdSN9ahVm-3kN5u4k39vle1eRuLk/edit?gid=1014978083#gid=1014978083).
+
 | ID   | Historia de Usuario                                                                                                             | Prioridad | Estado    |
 |------|----------------------------------------------------------------------------------------------------------------------------------|-----------|-----------|
 | US01 | Como usuario, quiero registrarme con mi correo electrónico y contraseña para poder crear una cuenta.                           | ALTA      | Pendiente |
