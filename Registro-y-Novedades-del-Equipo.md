@@ -26,5 +26,5 @@ Fecha | Actividad | Integrante/s | Participación Activa
 23 de abril de 2025 | Finalización de la documentación faltante (descripción general y requisitos específicos). | Todo el equipo | ✅
 23 de abril de 2025 | Creación de las páginas de Wiki y del archivo README.md para la organización y la aplicación. | Cristian Vellio y Franco Miranda | ✅
 26 de abril de 2025 | Reunión grupal para la revisión y corrección final de la documentación para la Evidencia 1. | Todo el equipo | ✅
-
+27 de abril de 2025 | Entrega de la Evidencia 1 (Modulo Full-Stack y Prácticas Profesionalizante I); Revisión Wiki. | Cristian Vellio | ✅
 
