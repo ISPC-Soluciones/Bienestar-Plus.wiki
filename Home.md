@@ -1,5 +1,9 @@
-# 🏋️ Bienvenido a la Wiki de BienestarPlus
+<div align="center">
+<img src="https://github.com/user-attachments/assets/46184964-1ccf-47f7-b92a-d3983a5dec68" width="700" height="500">
+</div>
 
+<h1 align="center"> 🏋️ Bienvenido a la Wiki de BienestarPlus </h1>
+<br>
 BienestarPlus es una aplicación web diseñada para promover y facilitar hábitos de vida saludables entre jóvenes y adultos, a través del registro, seguimiento y visualización de actividades diarias como alimentación, hidratación, ejercicio físico y descanso.
 
 Nuestra misión es brindar a los usuarios una plataforma intuitiva, accesible y motivadora que los acompañe en su camino hacia una mejor calidad de vida.
