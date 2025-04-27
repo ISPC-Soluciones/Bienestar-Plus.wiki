@@ -6,13 +6,13 @@ Nuestra misión es brindar a los usuarios una plataforma intuitiva, accesible y 
 
 ## 📚 Secciones de la Wiki
 
-- [📄 Documento IEEE 830](./documento-IEEE830.md)  
+- [📄 Documento IEEE 830](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/documento-IEE830)  
 Especificación completa de requisitos de software del proyecto BienestarPlus.
 
-- [🧩 Historias de Usuario](./historias-de-usuario.md)  
+- [🧩 Historias de Usuario](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Historias-de-Usuario)  
 Listado y detalles de las historias de usuario que definen las funcionalidades del sistema.
 
-- [📝 Registro y Novedades del Equipo](./registro-y-novedades-del-equipo.md)  
+- [📝 Registro y Novedades del Equipo](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Registro-y-novedades-del-Equipo)  
 Cronograma de actividades, reuniones, decisiones y avances del equipo de trabajo.
 
 ---
