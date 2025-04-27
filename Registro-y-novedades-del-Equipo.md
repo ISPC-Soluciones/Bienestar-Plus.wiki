@@ -19,7 +19,7 @@ Fecha | Actividad | Integrante/s | Participación Activa
 -- | -- | -- | --
 7 de abril de 2025 | Inicio formal del grupo de trabajo. | Todo el equipo | ✅
 11 de abril de 2025 | Elección del proyecto, registro del equipo y creación del repositorio remoto en GitHub. | Todo el equipo | ✅
-14 de abril de 2025 | Migración de la gestión de tareas de Trello a GitHub Projects. | Responsable de gestión de proyectos | ✅
+14 de abril de 2025 | Migración de la gestión de tareas de Trello a GitHub Projects. | Cristian Vellio | ✅
 16 de abril de 2025 | Elección del logo oficial de la organización ISPC Soluciones. | Todo el equipo | ✅
 17 de abril de 2025 | Reunión grupal para trabajar en la documentación (introducción, propósito, audiencia objetivo, objetivos, alcance y roles). | Todo el equipo | ✅
 21 de abril de 2025 | Creación del Product Backlog e historias de usuario iniciales. | Equipo de análisis y documentación | ✅
