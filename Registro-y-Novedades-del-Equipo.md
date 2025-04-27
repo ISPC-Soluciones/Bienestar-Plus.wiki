@@ -1,4 +1,4 @@
-## 👥 Integrantes del Proyecto
+## 👥 Miembros del Equipo
 
 | Nombre completo             | Usuario de GitHub                                        | Rol en el proyecto         |
 |-----------------------------|----------------------------------------------------------|----------------------------|
