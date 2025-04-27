@@ -1,5 +1,7 @@
 # 📋 Historias de Usuario y Criterios de Aceptación
 
+Para visualizar el documento visita [aquí](https://docs.google.com/spreadsheets/d/1TpnUzdSN9ahVm-3kN5u4k39vle1eRuLk/edit?gid=1014978083#gid=1014978083)
+
 | ID | Rol | Característica / Funcionalidad | Razón / Resultado | Escenario | Criterio de Aceptación | Contexto | Evento | Resultado / Comportamiento Esperado | Prioridad | Dependencia |
 |----|-----|-------------------------------|-------------------|-----------|------------------------|----------|--------|-------------------------------------|-----------|-------------|
 | US01 | Usuario | Registrarse con correo y contraseña | Crear una cuenta nueva | 1 | Formulario de registro | Usuario desea crear una cuenta | Presiona "Registrarse" | Se muestra formulario con: nombre, apellido, mail, contraseña | ALTA | - |
