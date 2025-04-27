@@ -22,9 +22,9 @@ Fecha | Actividad | Integrante/s | Participación Activa
 14 de abril de 2025 | Migración de la gestión de tareas de Trello a GitHub Projects. | Cristian Vellio | ✅
 16 de abril de 2025 | Elección del logo oficial de la organización ISPC Soluciones. | Todo el equipo | ✅
 17 de abril de 2025 | Reunión grupal para trabajar en la documentación (introducción, propósito, audiencia objetivo, objetivos, alcance y roles). | Todo el equipo | ✅
-21 de abril de 2025 | Creación del Product Backlog e historias de usuario iniciales. | Equipo de análisis y documentación | ✅
-23 de abril de 2025 | Finalización de la documentación faltante (descripción general y requisitos específicos). | Equipo de análisis y documentación | ✅
-23 de abril de 2025 | Creación de las páginas de Wiki y del archivo README.md para la organización y la aplicación. | Equipo de documentación y repositorios | ✅
+21 de abril de 2025 | Creación del Product Backlog e historias de usuario iniciales. | Todo el equipo | ✅
+23 de abril de 2025 | Finalización de la documentación faltante (descripción general y requisitos específicos). | Todo el equipo | ✅
+23 de abril de 2025 | Creación de las páginas de Wiki y del archivo README.md para la organización y la aplicación. | Cristian Vellio y Franco Miranda | ✅
 26 de abril de 2025 | Reunión grupal para la revisión y corrección final de la documentación para la Evidencia 1. | Todo el equipo | ✅
 
 
