@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://github.com/user-attachments/assets/46184964-1ccf-47f7-b92a-d3983a5dec68" width="700" height="500">
+<img src="https://github.com/user-attachments/assets/46184964-1ccf-47f7-b92a-d3983a5dec68" width="600" height="450">
 </div>
 
 <h1 align="center"> 🏋️ Bienvenido a la Wiki de BienestarPlus </h1>
