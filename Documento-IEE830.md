@@ -1,5 +1,8 @@
 # 📄 Documento IEEE 830 - BienestarPlus
 
+Para visualizar el documento visita [aquí](https://docs.google.com/spreadsheets/d/1TpnUzdSN9ahVm-3kN5u4k39vle1eRuLk/edit?gid=1014978083#gid=1014978083)
+
+
 ## 1. Introducción
 
 Este documento constituye la Especificación de Requisitos de Software (ERS) para el sistema de información web **BienestarPlus**. Su estructura y contenido se han desarrollado siguiendo las directrices establecidas en la práctica recomendada por el estándar **IEEE 830-1998 (ANSI/IEEE 830-1998)**, complementadas con principios de metodologías ágiles, con el objetivo de garantizar requisitos adaptables, orientados al usuario y compatibles con la evolución iterativa del proyecto.
