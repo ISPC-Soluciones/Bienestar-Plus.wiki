@@ -27,4 +27,6 @@ Fecha | Actividad | Integrante/s | Participación Activa
 23 de abril de 2025 | Creación de las páginas de Wiki y del archivo README.md para la organización y la aplicación. | Cristian Vellio y Franco Miranda | ✅
 26 de abril de 2025 | Reunión grupal para la revisión y corrección final de la documentación para la Evidencia 1. | Todo el equipo | ✅
 27 de abril de 2025 | Entrega de la Evidencia 1 (Modulo Full-Stack y Prácticas Profesionalizante I); Revisión Wiki. | Cristian Vellio | ✅
-
+05 de mayo de 2025 | UX/Design Investigación y Definición. | Eric Heredia | ✅
+05 de mayo de 2025 | Setup Entorno (Normalize, ICO, Variables CSS). | Cristian Vellio | ✅
+05 de mayo de 2025 | Se establece el primer Milestone del proyecto. | Nahir Ñañez | ✅
