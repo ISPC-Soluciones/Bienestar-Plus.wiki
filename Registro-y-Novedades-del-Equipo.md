@@ -2,12 +2,12 @@
 
 | Nombre completo             | Usuario de GitHub                                        | Rol en el proyecto         |
 |-----------------------------|----------------------------------------------------------|----------------------------|
-| Santiago Bustos             | [@santyagote](https://github.com/santyagote)             | Desarrollo / Documentacion |
-| Eric Heredia                | [@Heredia-Eric](https://github.com/Heredia-Eric)         | Desarrollo / Documentacion |
+| Santiago Bustos             | [@santyagote](https://github.com/santyagote)             | Dev Team                     |
+| Eric Heredia                | [@Heredia-Eric](https://github.com/Heredia-Eric)         | Design Team                  |
 | Franco Rodrigo Miranda      | [@MirandaFrancoCBA](https://github.com/MirandaFrancoCBA) | Scrum Master / Documentacion |
-| Nahir Nicolás Ñañez         | [@nahir1009](https://github.com/nahir1009)               | Desarrollo / Documentacion |
-| Matias Rios                 | [@LeonMatias22](https://github.com/LeonMatias22)         | Desarrollo / Documentacion |
-| Cristian Vellio             | [@CristianVellio](https://github.com/CristianVellio)     | Desarrollo / Documentacion |
+| Nahir Nicolás Ñañez         | [@nahir1009](https://github.com/nahir1009)               | Design Team                  |
+| Matias Rios                 | [@LeonMatias22](https://github.com/LeonMatias22)         | Dev Team                     |
+| Cristian Vellio             | [@CristianVellio](https://github.com/CristianVellio)     | Testing Team                 |
 
 ---
 
