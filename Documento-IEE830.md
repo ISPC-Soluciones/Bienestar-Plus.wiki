@@ -1,6 +1,6 @@
 # 📄 Documento IEEE 830 - BienestarPlus
 
-Para visualizar el documento visita [aquí](https://docs.google.com/spreadsheets/d/1TpnUzdSN9ahVm-3kN5u4k39vle1eRuLk/edit?gid=1014978083#gid=1014978083)
+Para visualizar el documento visita [aquí](https://docs.google.com/document/d/1jO-JOv0SaXTIRHunbalfgW85wD6_NcRmnWqHcPrdbsw/edit?tab=t.0)
 
 
 ## 1. Introducción
@@ -56,8 +56,8 @@ El alcance del sistema está delimitado a funcionalidades básicas de interfaz y
 
 ## 1.6 Personal Involucrado
 
-| Nombre                      | Rol             | Categoría Profesional | Responsabilidad         | Información de Contacto                  |
-|------------------------------|-----------------|------------------------|--------------------------|-------------------------------------------|
+| Nombre                       | Rol              | Categoría Profesional  | Responsabilidad          | Información de Contacto                   |
+|------------------------------|----------------- |------------------------|--------------------------|-------------------------------------------|
 | Santiago Andres Roque Bustos | Developer        | Estudiante             | Desarrollo               | sbustos12345@gmail.com                    |
 | Eric Victor Hugo Heredia     | Developer        | Estudiante             | Diseño/Desarrollo        | ericvheredia@gmail.com                    |
 | Franco Rodrigo Miranda       | Scrum Master     | Estudiante             | Desarrollo/Gestión       | mirandafranco.ispc@gmail.com              |
@@ -67,15 +67,15 @@ El alcance del sistema está delimitado a funcionalidades básicas de interfaz y
 
 ## 1.7 Definiciones, Acrónimos y Abreviaturas
 
-| Nombre   | Descripción                                                           |
-|----------|-----------------------------------------------------------------------|
-| Usuario  | Persona que usará el sistema para gestionar procesos.                |
-| Administrador | Superusuario encargado de gestionar el sistema.                   |
-| SIS-I    | Sistema de Información Web para la Gestión de Procesos Administrativos y Académicos. |
-| ERS      | Especificación de Requisitos de Software.                             |
-| RF       | Requerimiento Funcional.                                               |
-| RNF      | Requerimiento No Funcional.                                            |
-| US       | Historia de Usuario.                                                   |
+| Nombre        | Descripción                                                                          |
+|---------------|--------------------------------------------------------------------------------------|
+| Usuario       | Persona que usará el sistema para gestionar procesos.                                |
+| Administrador | Superusuario encargado de gestionar el sistema.                                      |
+| SIS-I         | Sistema de Información Web para la Gestión de Procesos Administrativos y Académicos. |
+| ERS           | Especificación de Requisitos de Software.                                            |
+| RF            | Requerimiento Funcional.                                                             |
+| RNF           | Requerimiento No Funcional.                                                          |
+| US            | Historia de Usuario.                                                                 |
 
 ## 1.8 Referencias
 
@@ -149,12 +149,12 @@ Este documento especifica los requisitos del sistema **BienestarPlus**, orientad
 
 | ID   | Historia de Usuario                                                                                                             | Prioridad | Estado    |
 |------|----------------------------------------------------------------------------------------------------------------------------------|-----------|-----------|
-| US01 | Como usuario, quiero registrarme con mi correo electrónico y contraseña para poder crear una cuenta.                           | ALTA      | Pendiente |
-| US02 | Como usuario, quiero iniciar sesión para acceder a mis datos registrados.                                                       | ALTA      | Pendiente |
-| US03 | Como usuario, quiero cargar mis hábitos diarios de alimentación, sueño, ejercicio e hidratación para llevar un seguimiento.     | ALTA      | Pendiente |
-| US04 | Como usuario, quiero ver barras de progreso semanales/mensuales para motivarme a mejorar.                                        | ALTA     | Pendiente |
-| US05 | Como usuario, quiero recibir recordatorios diarios para no olvidar completar mis hábitos.                                       | MEDIA     | Pendiente |
-| US06 | Como usuario, quiero ver una checklist diaria del progreso de mis objetivos de bienestar completados.                           | ALTA     | Pendiente |
-| US07 | Como usuario, quiero ver un resumen general de mi rendimiento en el dashboard.                                               | ALTA      | Pendiente |
-| US08 | Como administrador, quiero visualizar estadísticas generales de uso del sistema.                                               | BAJA      | Pendiente |
+| US01 | Como usuario, quiero registrarme con mi correo electrónico y contraseña para poder crear una cuenta.                             | ALTA      | Pendiente |
+| US02 | Como usuario, quiero iniciar sesión para acceder a mis datos registrados.                                                        | ALTA      | Pendiente |
+| US03 | Como usuario, quiero cargar mis hábitos diarios de alimentación, sueño, ejercicio e hidratación para llevar un seguimiento.      | ALTA      | Pendiente |
+| US04 | Como usuario, quiero ver barras de progreso semanales/mensuales para motivarme a mejorar.                                         | ALTA     | Pendiente |
+| US05 | Como usuario, quiero recibir recordatorios diarios para no olvidar completar mis hábitos.                                        | MEDIA     | Pendiente |
+| US06 | Como usuario, quiero ver una checklist diaria del progreso de mis objetivos de bienestar completados.                             | ALTA     | Pendiente |
+| US07 | Como usuario, quiero ver un resumen general de mi rendimiento en el dashboard.                                                   | ALTA      | Pendiente |
+| US08 | Como administrador, quiero visualizar estadísticas generales de uso del sistema.                                                 | BAJA      | Pendiente |
  
