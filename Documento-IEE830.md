@@ -2,6 +2,10 @@
 
 Para visualizar el documento visita [aquí](https://docs.google.com/document/d/1jO-JOv0SaXTIRHunbalfgW85wD6_NcRmnWqHcPrdbsw/edit?tab=t.0)
 
+| Fecha | Revisión | Autor           | Verificado dep. Calidad. |
+|-------|----------|-----------------|--------------------------|
+| 2025  | 1.0.0    | ISPS Soluciones |                          |
+
 
 ## 1. Introducción
 
