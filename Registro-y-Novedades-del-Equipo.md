@@ -31,4 +31,4 @@ Fecha | Actividad | Integrante/s | Participación Activa
 03 de mayo de 2025 | UX/Design Investigación y Definición. | Eric Heredia | ✅
 03 de mayo de 2025 | Setup Entorno (Normalize, ICO, Variables CSS -paleta de colores y fuentes-). | Cristian Vellio | ✅
 03 de mayo de 2025 | Se establece el primer Milestone del proyecto. | Nahir Ñañez | ✅
-04 de mayo de 2025 | Bocetos de paginas (HOME/Landing, Login, Perfil/Dashboard, Quienes Somos). | Nahir Ñañez, Cristian Vellio | ✅
+04 de mayo de 2025 | Bocetos de paginas (HOME/Landing, Login, Perfil-Usuario-Estandar/Dashboard, Quienes Somos). | Nahir Ñañez, Cristian Vellio | ✅
