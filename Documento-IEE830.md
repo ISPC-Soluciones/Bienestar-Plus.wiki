@@ -161,4 +161,4 @@ Este documento especifica los requisitos del sistema **BienestarPlus**, orientad
 | US06 | Como usuario, quiero ver una checklist diaria del progreso de mis objetivos de bienestar completados.                             | ALTA     | Pendiente |
 | US07 | Como usuario, quiero ver un resumen general de mi rendimiento en el dashboard.                                                   | ALTA      | Pendiente |
 | US08 | Como administrador, quiero visualizar estadísticas generales de uso del sistema.                                                 | BAJA      | Pendiente |
- 
+ | US09 | Como usuario, quiero poder ver una página informativa con la descripción del proyecto y el equipo de trabajo.                                                 | ALTA      | Pendiente |
