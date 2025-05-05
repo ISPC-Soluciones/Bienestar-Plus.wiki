@@ -26,5 +26,5 @@ Para visualizar el documento visita [aquí](https://docs.google.com/spreadsheets
 |     |        |                               |                   | 2 | Marcar hábito como completado | Cumplimiento de hábito | Registro completo | Se actualiza checklist como completado | - | - |
 | US07 | Usuario | Ver resumen general de rendimiento | Ver progreso general | 1 | Visualizar estadísticas personales | Usuario accede a dashboard | Entra a su dashboard | Se muestran estadísticas de rendimiento | ALTA | - |
 | US08 | Administrador | Ver estadísticas generales del sistema | Visión panorámica de métricas | 1 | Visualizar estadísticas de usuarios | Administrador accede al sistema | Accede a sección de estadísticas | Se muestran estadísticas generales del sistema | BAJA | - |
-
+| US08 | Usuario | para que el usuario visualice información general | Visión panorámica de información institucional | 1 | Visualizar toda la información general del proyecto, la organización y sus miembros. | El usuario registrado, o no, como visitante, puede visualizar la pagina "quienes somos". | Accede a sección de Quienes Somos| el sistema debe mostrar el la pagina con la información generales la organización/institución. | ALTA | - |
                                                                 
