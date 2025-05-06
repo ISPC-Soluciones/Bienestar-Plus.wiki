@@ -129,31 +129,33 @@ Este documento especifica los requisitos del sistema **BienestarPlus**, orientad
 
 ### Módulo de Visualización de Interfaz
 
-- **RF-01:** Mostrar landing page (Home), dashboard del usuario estándar (solo visualización) y sección "Quiénes somos".
-- **RF-02:** Mostrar barras de progreso semanales y mensuales de hábitos.
-- **RF-03:** Mostrar un resumen gráfico del desempeño del usuario.
+- **RF-01:** El sistema debe mostrar la siguiente sección: landing Page (HOME).
+- **RF-02:** El sistema debe mostrar la siguiente sección: Perfil de Usuario Estándar (Visualización únicamente de Funcionalidades CRUD). 
+- **RF-03:** El sistema debe mostrar la siguiente sección: Dashboard dentro del Perfil de Usuario Estándar (Visualización únicamente, gráficos y estadísticas).
+- **RF-04:** El sistema debe mostrar la siguiente sección: Quienes Somos.
+- **RF-05:** El sistema debe mostrar barras de progreso semanales y mensuales de cada hábito.
 
 ### Módulo de Autenticación
 
-- **RF-04:** Permitir el registro de nuevos usuarios mediante formulario.
-- **RF-05:** Permitir inicio de sesión de usuarios registrados.
-- **RF-06:** Validar credenciales e informar errores de inicio de sesión.
+- **RF-06:** Permitir el registro de nuevos usuarios mediante formulario.
+- **RF-07:** Permitir inicio de sesión de usuarios registrados.
+- **RF-08:** Validar credenciales e informar errores de inicio de sesión.
 
 ### Módulo de Registro de Hábitos
 
-- **RF-07:** Permitir el registro diario de alimentación, sueño, ejercicio e hidratación.
-- **RF-08:** Almacenar cada registro con fecha y hora.
+- **RF-09:** Permitir el registro diario de alimentación, sueño, ejercicio e hidratación.
+- **RF-10:** Almacenar cada registro con fecha y hora.
 
 ### Módulo de Notificaciones
 
-- **RF-09:** Enviar recordatorios diarios para completar registros.
-- **RF-10:** Permitir al usuario activar o desactivar notificaciones.
+- **RF-11:** Enviar recordatorios diarios para completar registros.
+- **RF-12:** Permitir al usuario activar o desactivar notificaciones.
 
 ## 3.1.1 Product Backlog
 
 | ID   | Historia de Usuario                                                                                                             | Prioridad | Estado    |
 |------|----------------------------------------------------------------------------------------------------------------------------------|-----------|-----------|
-| US01 | Como usuario, quiero registrarme con mi correo electrónico y contraseña para poder crear una cuenta.                             | ALTA      | Pendiente |
+| US01 | Como usuario, quiero poder ver al llegar al ingresar al sitio una landing page a la que volver como HOME del sitio.                             | ALTA      | Pendiente |
 | US02 | Como usuario, quiero iniciar sesión para acceder a mis datos registrados.                                                        | ALTA      | Pendiente |
 | US03 | Como usuario, quiero cargar mis hábitos diarios de alimentación, sueño, ejercicio e hidratación para llevar un seguimiento.      | ALTA      | Pendiente |
 | US04 | Como usuario, quiero ver barras de progreso semanales/mensuales para motivarme a mejorar.                                         | ALTA     | Pendiente |
