@@ -16,7 +16,7 @@ Especificación completa de requisitos de software del proyecto BienestarPlus.
 - [🧩 Historias de Usuario](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Historias-de-Usuario)  
 Listado y detalles de las historias de usuario que definen las funcionalidades del sistema.
 
-- [📝 Registro y Novedades del Equipo](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Registro-y-novedades-del-Equipo)  
+- [📝 Backlog del Equipo](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Registro-y-novedades-del-Equipo)  
 Cronograma de actividades, reuniones, decisiones y avances del equipo de trabajo.
 
 ---
