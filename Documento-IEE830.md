@@ -156,11 +156,15 @@ Este documento especifica los requisitos del sistema **BienestarPlus**, orientad
 | ID   | Historia de Usuario                                                                                                             | Prioridad | Estado    |
 |------|----------------------------------------------------------------------------------------------------------------------------------|-----------|-----------|
 | US01 | Como usuario, quiero poder ver al llegar al ingresar al sitio una landing page a la que volver como HOME del sitio.                             | ALTA      | Pendiente |
-| US02 | Como usuario, quiero iniciar sesión para acceder a mis datos registrados.                                                        | ALTA      | Pendiente |
-| US03 | Como usuario, quiero cargar mis hábitos diarios de alimentación, sueño, ejercicio e hidratación para llevar un seguimiento.      | ALTA      | Pendiente |
-| US04 | Como usuario, quiero ver barras de progreso semanales/mensuales para motivarme a mejorar.                                         | ALTA     | Pendiente |
-| US05 | Como usuario, quiero recibir recordatorios diarios para no olvidar completar mis hábitos.                                        | MEDIA     | Pendiente |
-| US06 | Como usuario, quiero ver una checklist diaria del progreso de mis objetivos de bienestar completados.                             | ALTA     | Pendiente |
-| US07 | Como usuario, quiero ver un resumen general de mi rendimiento en el dashboard.                                                   | ALTA      | Pendiente |
-| US08 | Como administrador, quiero visualizar estadísticas generales de uso del sistema.                                                 | BAJA      | Pendiente |
- | US09 | Como usuario, quiero poder ver una página informativa con la descripción del proyecto y el equipo de trabajo.                                                 | ALTA      | Pendiente |
+| US02 | Como usuario, quiero poder ver una página informativa con la descripción del proyecto y el equipo de trabajo.                                                        | ALTA      | Pendiente |
+| US03 | Como usuario, quiero registrarme con mi correo electrónico y contraseña para poder crear una cuenta.      | ALTA      | Pendiente |
+| US04 | Como usuario, quiero ver una navbar que me permita navegar por las diferentes secciones del sitio de manera cómoda.                                         | ALTA     | Pendiente |
+| US05 | Como usuario, quiero ver un footer que contenga la información pertinente de la organización, como logo, ubicación, contacto, redes sociales.                                        | ALTA     | Pendiente |
+| US06 | Como usuario, quiero iniciar sesión para acceder a mis datos registrados.                             | BAJA     | Pendiente |
+| US07 | Como usuario, al iniciar sesión quiero poder ver la página de mi perfil, que muestre mis datos y la sección mis hábitos, con acceso a la sección de mi Tablero.                                                   | ALTA      | Pendiente |
+| US08 | Como usuario, quiero cargar, ver, editar, borrar, mis hábitos diarios de alimentación, sueño, ejercicio e hidratación para llevar un seguimiento en mi perfil.                                                 | ALTA      | Pendiente |
+ | US09 | Como usuario, quiero ver barras de progreso semanales/mensuales para motivarme a mejorar en mi Tablero.                                                 | BAJA      | Pendiente |
+| US10 | Como usuario, quiero recibir recordatorios diarios para no olvidar completar mis hábitos.                                                 | BAJA      | Pendiente |
+| US11 | Como usuario, quiero ver una checklist diaria del progreso de mis objetivos de bienestar completados.                                                 | BAJA      | Pendiente |
+| US12 | Como usuario, quiero ver un resumen general de mi rendimiento en el dashboard.                                                 | BAJA      | Pendiente |
+| US13 | Como administrador, quiero visualizar estadísticas generales de uso del sistema                                                 | BAJA | Pendiente |
