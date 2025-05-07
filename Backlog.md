@@ -33,3 +33,4 @@ Fecha | Actividad | Integrante/s | Participación Activa
 03 de mayo de 2025 | Se establece el primer Milestone del proyecto. | Nahir Ñañez | ✅
 04 de mayo de 2025 | Bocetos de páginas (HOME/Landing, Login, Perfil-Usuario-Estándar/Dashboard, Quienes Somos). | Nahir Ñañez, Cristian Vellio | ✅
 05 de mayo de 2025 | Definición Issues de Historias de Usuario de la US01 a US08 con su respectivas Tareas. | Nahir Ñañez, Cristian Vellio | ✅
+06 de mayo de 2025 | Daily1 | Todo el Equipo | ✅
