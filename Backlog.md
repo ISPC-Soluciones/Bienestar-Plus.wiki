@@ -34,3 +34,4 @@ Fecha | Actividad | Integrante/s | Participación Activa
 04 de mayo de 2025 | Bocetos de páginas (HOME/Landing, Login, Perfil-Usuario-Estándar/Dashboard, Quienes Somos). | Nahir Ñañez, Cristian Vellio | ✅
 05 de mayo de 2025 | Definición Issues de Historias de Usuario de la US01 a US08 con su respectivas Tareas. | Nahir Ñañez, Cristian Vellio | ✅
 06 de mayo de 2025 | Daily1 | Todo el Equipo | ✅
+07 de mayo de 2025 | Scrum: Gestión y revisión de asignación de Story Points a tareas y totales por User Story. Total reflejado en la Iteración actual del Proyecto. | Franco Miranda, Cristian Vellio | ✅
