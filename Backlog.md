@@ -52,3 +52,9 @@ Fecha | Actividad | Integrante/s | Participación Activa
 - **Impedimentos**: Ninguno
 
 ---
+
+## 🟢 Daily #3 - Martes 13 de Mayo de 2025
+- **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia, Santiago Bustos  
+- **Impedimentos**: Ninguno
+
+---
