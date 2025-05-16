@@ -96,6 +96,7 @@ Realizarlo mediante un <strong>Pull Request (PR)</strong>.</p>
 <h2> 📚 ¿Querés aprender más sobre Gitflow? <h2/>
 
 - [Gitflow Workflow - Atlassian Docs](https://www.atlassian.com/es/git/tutorials/comparing-workflows/gitflow-workflow)
+
 </body></html><!--EndFragment-->
 </body>
 </html>
