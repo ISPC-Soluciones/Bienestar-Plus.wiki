@@ -90,7 +90,7 @@ Realizarlo mediante un <strong>Pull Request (PR)</strong>.</p>
 <hr>
 <h2 align="center">🎯 Nuestro Resultado</h2>
 <div align="center">
-<img src="https://github.com/user-attachments/assets/d4cc5d81-9722-4164-b2d6-937634832dbf" alt="BienestarPlus-Workflow" width="700" height="400">
+<img src="https://github.com/user-attachments/assets/ed308c94-86fc-4fc6-82be-0f52486e6206" alt="BienestarPlus-Workflow" width="700" height="400">
 </div>
 <hr>
 <h2> 📚 ¿Querés aprender más sobre Gitflow? <h2/>
