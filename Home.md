@@ -10,14 +10,17 @@ Nuestra misión es brindar a los usuarios una plataforma intuitiva, accesible y 
 
 ## 📚 Secciones de la Wiki
 
+- [📝 Backlog](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Backlog)  
+Cronograma de actividades, reuniones, decisiones y avances del equipo de trabajo.
+
 - [📄 Documento IEEE 830](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/documento-IEE830)  
 Especificación completa de requisitos de software del proyecto BienestarPlus.
 
 - [🧩 Historias de Usuario](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Historias-de-Usuario)  
 Listado y detalles de las historias de usuario que definen las funcionalidades del sistema.
 
-- [📝 Backlog del Equipo](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Registro-y-novedades-del-Equipo)  
-Cronograma de actividades, reuniones, decisiones y avances del equipo de trabajo.
+- [🌳 Branching y Workflow](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Worflow-y-Branching-%E2%80%90-Etapa-Maquetado)  
+Documento detallando el Flujo de Trabajo y el Sistema de Branching del proyecto.
 
 ---
 
