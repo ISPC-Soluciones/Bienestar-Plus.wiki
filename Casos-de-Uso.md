@@ -7,7 +7,7 @@ Diferentes casos de uso para el rol de Usuario Estándar en la app Bienestar Plu
 <h2 align:"center">🎯 #UC01: Iniciar Sesion<h2/>
 <br>
 <div align="center">
-<img src="https://github.com/user-attachments/assets/9a594bd0-a81c-4191-884d-7bb466a76d24" alt="caso 1" width="800" height="400">
+<img src="https://github.com/user-attachments/assets/9a594bd0-a81c-4191-884d-7bb466a76d24" alt="caso 1" width="600" height="300">
 </div>
 <br>
 <br>
