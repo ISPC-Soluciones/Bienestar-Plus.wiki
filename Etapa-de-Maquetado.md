@@ -1,0 +1,127 @@
+<h1 align="center"> 🧱 Etapa de Maquetado <h1/>
+<br>
+<br>
+Durante esta primera fase del proyecto Bienestar Plus, se desarrolló la maqueta estática del sitio web, aplicando conceptos fundamentales de diseño web, HTML5 y CSS3. El objetivo fue construir la estructura visual y la disposición de los elementos clave del sitio, sin funcionalidades dinámicas.
+
+El trabajo incluyó:
+
+- La creación de una estructura de carpetas organizada, separando correctamente recursos como estilos (`/styles`), imágenes (`/assets`) y páginas (`index.html`, `habitos.html`, etc.).
+
+- El diseño de una interfaz responsive utilizando **Flexbox** y **CSS Grid**, asegurando que el sitio se vea correctamente en dispositivos móviles y de escritorio.
+
+- La implementación de una navegación clara con menús, encabezados, secciones de contenido y pie de página.
+
+- La inclusión de componentes visuales representativos como imágenes, íconos y botones, alineados con el enfoque del proyecto en bienestar y hábitos saludables.
+
+- El uso de estilos personalizados, con una paleta de colores, tipografías y elementos visuales que transmiten una estética moderna, amigable y saludable.
+
+Esta etapa sentó las bases visuales del proyecto, permitiendo luego avanzar hacia la implementación funcional y dinámica del sitio.
+<br>
+<br>
+<h2 align="center">🔭 Alcance de Esta Etapa <h2/>
+El alcance del sistema está delimitado a funcionalidades básicas de interfaz y estructura visual, sin incluir lógica de backend ni persistencia de datos. A continuación, se detallan las funcionalidades incluidas y excluidas en esta etapa del desarrollo:
+
+Funcionalidades Incluidas:
+- Estructura básica de registro e inicio de sesión (formulario estático, sin funcionalidad).
+- Diseño y maquetado de la página principal (Home).
+- Página de registro de usuario (formulario visual).
+- Página de inicio de sesión (formulario visual).
+- Página de gestión de datos (solo vista estática, sin edición).
+- Dashboard con visualización general del usuario (vista maquetada).
+- Página institucional “Quiénes somos”.
+- Diseño responsivo básico utilizando HTML y CSS.
+- Maquetado visual coherente con la temática de bienestar y hábitos saludables.
+
+Funcionalidades Excluidas:
+- Autenticación funcional (ej. JWT).
+- Gestión de perfiles de usuario.
+- Conexión a bases de datos o APIs externas.
+- Lógica de backend para registro e inicio de sesión.
+- Interactividad dinámica mediante JavaScript.
+- Seguimiento de hábitos en tiempo real.
+- Cálculo automático de métricas o estadísticas.
+- Sistema de notificaciones o recordatorios.
+- Seguridad y cifrado de datos personales.
+<br>
+<br>
+<h2 align="center">🐞 Testing con Lighthouse  <a href="https://developer.chrome.com/docs/lighthouse/" target="_blank" rel="noreferrer"> <img src="https://api.iconify.design/logos:lighthouse.svg" alt="lighthouse" width="30" height="30"/> </a><h2/>
+<div align="center">
+<img src="https://github.com/user-attachments/assets/e39d6daf-a65a-41d4-986c-6d49acd08f54" alt="lighthouse-overall" width="800" height="400">
+</div>
+<br>
+<br>
+<h3 align="center">✅ Fortalezas principales<h3/>
+1. Rendimiento general alto
+
+Performance: 96 → Excelente tiempo de carga (FCP y LCP en solo 1 segundo), con un Total Blocking Time (TBT) de apenas 10 ms, lo que indica que la página es muy ágil.
+
+Speed Index de 1.3s, lo cual es ideal para una buena experiencia de usuario.
+
+2. Mejores prácticas: 100
+
+Tu sitio cumple con todos los estándares recomendados de seguridad, estabilidad y codificación moderna (uso de HTTPS, sin vulnerabilidades obvias, buena estructura).
+
+3. SEO: 91
+
+Está optimizado para motores de búsqueda, aunque hay pequeños detalles a mejorar (como la falta de una meta descripción).
+
+<br>
+<br>
+
+<h3 align="center">🔍 Oportunidades de mejora <h3/>
+1. Accesibilidad (86)
+
+Aunque es un buen puntaje, presenta errores como:
+
+Contraste de colores insuficiente en algunos textos.
+
+Algunos enlaces no tienen nombres discernibles, lo que afecta a los usuarios que usan lectores de pantalla.
+
+Se recomienda revisar manualmente componentes accesibles.
+
+2. CSS y JS no optimizados completamente
+
+Podés mejorar:
+
+Minificación de CSS (estilo.css y normalize.css).
+
+Reducción de CSS no utilizado (se podrían ahorrar 40 KiB).
+
+Minificación y reducción de JS no usado, aunque muchas advertencias provienen de extensiones del navegador y no de tu proyecto directamente.
+
+3. Imágenes: optimización sugerida
+
+Algunas imágenes no tienen dimensiones explícitas, lo que provoca CLS (layout shift).
+
+Podrías:
+
+Usar formatos modernos como WebP.
+
+Comprimir imágenes pesadas (Home-MujerBebiendoAgua.jpg, iconos, etc.).
+
+Agregar atributos width y height en tus etiquetas <img>.
+
+4. Recursos bloqueando el renderizado
+
+Hay CSS externos (ej. Font Awesome, Google Fonts) que bloquean el pintado inicial. Considérese:
+
+Usar preload para fuentes.
+
+Incrustar estilos críticos (Critical CSS) directamente en el HTML inicial.
+<br>
+<br>
+<h3 align="center">📌 Recomendaciones puntuales para el siguiente Sprint(2) <h3/>
+
+
+|Área | Mejora | Ahorro estimado |
+|---------------|----------------------------------------------|------------------------------------------|
+| CSS           | Minificar e identificar reglas no utilizadas | Hasta 40 KiB |
+| Imágenes      | Usar WebP, redimensionar, comprimir          | Hasta 48 KiB |
+| Accesibilidad | Corregir contraste y etiquetas en enlaces    | Mejora UX para usuarios con discapacidad |
+| SEO           | Agregar  al <head>                           | Mejora la visibilidad en buscadores |
+
+
+<br>
+<br>
+<h3 align="center">🧠 Conclusión general <h3/>
+La maqueta de Bienestar Plus demuestra un excelente nivel de rendimiento, buenas prácticas y estructura técnica, con una base sólida para evolucionar hacia una aplicación full-stack. Las mejoras sugeridas son optimizaciones finas para alcanzar la excelencia, especialmente en accesibilidad, carga inicial y eficiencia de recursos. Esto es ideal si se planea escalar la solución o mantener estándares profesionales.
