@@ -52,61 +52,70 @@ Funcionalidades Excluidas:
 <br>
 <h3 align="center">✅ Fortalezas principales<h3/>
 1. Rendimiento general alto
-
+<br>
 Performance: 96 → Excelente tiempo de carga (FCP y LCP en solo 1 segundo), con un Total Blocking Time (TBT) de apenas 10 ms, lo que indica que la página es muy ágil.
-
+<br>
 Speed Index de 1.3s, lo cual es ideal para una buena experiencia de usuario.
-
+<br>
+<br>
 2. Mejores prácticas: 100
-
+<br>
 Tu sitio cumple con todos los estándares recomendados de seguridad, estabilidad y codificación moderna (uso de HTTPS, sin vulnerabilidades obvias, buena estructura).
-
+<br>
+<br>
 3. SEO: 91
-
+<br>
 Está optimizado para motores de búsqueda, aunque hay pequeños detalles a mejorar (como la falta de una meta descripción).
-
 <br>
 <br>
 
 <h3 align="center">🔍 Oportunidades de mejora <h3/>
+<br>
+<br>
 1. Accesibilidad (86)
-
+<br>
 Aunque es un buen puntaje, presenta errores como:
-
+<br>
 Contraste de colores insuficiente en algunos textos.
-
+<br>
 Algunos enlaces no tienen nombres discernibles, lo que afecta a los usuarios que usan lectores de pantalla.
-
-Se recomienda revisar manualmente componentes accesibles.
-
+<br>
+Se recomienda, en futuros escalados, revisar manualmente componentes accesibles.
+<br>
+<br>
 2. CSS y JS no optimizados completamente
-
+<br>
+<br>
 Podés mejorar:
-
-Minificación de CSS (estilo.css y normalize.css).
-
+<br>
+Minificación de CSS -less- (estilo.css y normalize.css).
+<br>
 Reducción de CSS no utilizado (se podrían ahorrar 40 KiB).
-
+<br>
 Minificación y reducción de JS no usado, aunque muchas advertencias provienen de extensiones del navegador y no de tu proyecto directamente.
-
+<br>
+<br>
 3. Imágenes: optimización sugerida
-
+<br>
+<br>
 Algunas imágenes no tienen dimensiones explícitas, lo que provoca CLS (layout shift).
-
+<br>
 Podrías:
-
+<br>
 Usar formatos modernos como WebP.
-
+<br>
 Comprimir imágenes pesadas (Home-MujerBebiendoAgua.jpg, iconos, etc.).
-
+<br>
 Agregar atributos width y height en tus etiquetas <img>.
-
+<br>
+<br>
 4. Recursos bloqueando el renderizado
-
+<br>
+<br>
 Hay CSS externos (ej. Font Awesome, Google Fonts) que bloquean el pintado inicial. Considérese:
-
+<br>
 Usar preload para fuentes.
-
+<br>
 Incrustar estilos críticos (Critical CSS) directamente en el HTML inicial.
 <br>
 <br>
@@ -124,4 +133,6 @@ Incrustar estilos críticos (Critical CSS) directamente en el HTML inicial.
 <br>
 <br>
 <h3 align="center">🧠 Conclusión general <h3/>
+<br>
+<br>
 La maqueta de Bienestar Plus demuestra un excelente nivel de rendimiento, buenas prácticas y estructura técnica, con una base sólida para evolucionar hacia una aplicación full-stack. Las mejoras sugeridas son optimizaciones finas para alcanzar la excelencia, especialmente en accesibilidad, carga inicial y eficiencia de recursos. Esto es ideal si se planea escalar la solución o mantener estándares profesionales.
