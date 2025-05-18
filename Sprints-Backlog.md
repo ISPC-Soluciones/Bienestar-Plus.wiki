@@ -37,7 +37,7 @@ Fecha | Actividad | Integrante/s | Participación Activa
 07 de mayo de 2025 | Scrum: Gestión y revisión de asignación de Story Points a tareas y totales por User Story. Total reflejado en la Iteración actual del Proyecto. | Franco Miranda, Cristian Vellio | ✅
 08 de mayo de 2025 | Daily2 | Todo el Equipo | ✅
 13 de mayo de 2025 | Daily3 | Todo el Equipo | ✅
-
+18 de mayo de 2025 | Revisión/Corrección y Entrega de Documentación "Evidencia 2" | Todo el Equipo | ✅
 
 
 # 🗂️ Minutas de Dailys
