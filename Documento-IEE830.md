@@ -31,32 +31,30 @@ Desarrollar una aplicación web que permita a los usuarios registrar de manera s
 
 ## 1.5 Alcance
 
-El alcance del sistema está delimitado a funcionalidades básicas de interfaz y estructura visual, sin incluir lógica de backend ni persistencia de datos.
+Este documento describe el desarrollo de una aplicación web orientada al seguimiento de hábitos saludables. El alcance del proyecto Bienestar Plus contempla el desarrollo de una aplicación web dinámica full-stack orientada al seguimiento de hábitos saludables en jóvenes y adultos. El sistema estará compuesto por un frontend desarrollado en Angular (TypeScript) y un backend construido con Django (Python), garantizando una arquitectura robusta, escalable y segura.
 
 ### Funcionalidades Incluidas
 
-- Estructura básica de registro e inicio de sesión (formulario estático).
-- Diseño y maquetado de la página principal (Home).
-- Página de registro de usuario (formulario visual).
-- Página de inicio de sesión (formulario visual).
-- Página de gestión de datos (vista estática, sin edición).
-- Dashboard con visualización general del usuario.
-- Página "Quiénes somos".
-- Diseño responsivo básico utilizando HTML y CSS.
-- Maquetado visual coherente con la temática de bienestar y hábitos saludables.
+- Registro e inicio de sesión con autenticación segura (JWT).
+- Gestión de perfiles de usuario y personalización de preferencias.
+- Dashboard interactivo con métricas visuales del progreso del usuario.
+- Registro y seguimiento de hábitos diarios (alimentación, sueño, hidratación, ejercicio).
+- Edición y visualización del historial de hábitos.
+- Alertas y recordatorios configurables.
+- Interfaz adaptable y responsiva para múltiples dispositivos.
+- Persistencia de datos mediante base de datos relacional.
+- Seguridad en el manejo de datos personales (encriptación, validaciones).
+- Navegación fluida y experiencia de usuario optimizada (UX/UI).
+
 
 ### Funcionalidades Excluidas
 
-- Recuperación de contraseña.
-- Autenticación funcional (ej. JWT).
-- Gestión de perfiles de usuario.
-- Conexión a bases de datos o APIs externas.
-- Lógica backend para autenticación.
-- Interactividad dinámica mediante JavaScript.
-- Seguimiento de hábitos en tiempo real.
-- Cálculo automático de métricas.
-- Notificaciones automáticas.
-- Seguridad y cifrado de datos.
+- Integración con dispositivos externos (ej. wearables) no está contemplada en esta versión.
+- Funcionalidades premium o de pago.
+- Internacionalización (multilenguaje).
+
+El producto final está orientado a brindar una solución accesible y efectiva que promueva la adopción de hábitos saludables, a través de una plataforma tecnológica moderna y amigable con el usuario.
+
 
 ## 1.6 Personal Involucrado
 
