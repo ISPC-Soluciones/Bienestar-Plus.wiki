@@ -10,6 +10,9 @@ Nuestra misión es brindar a los usuarios una plataforma intuitiva, accesible y 
 
 ## 📚 Secciones de la Wiki
 
+- [👤 Casos de Uso](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Casos-de-Uso)  
+Diferentes casos de uso demtro de la app Bienestar Plus..
+
 - [📄 Documento IEEE 830](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/documento-IEE830)  
 Especificación completa de requisitos de software del proyecto BienestarPlus.
 
