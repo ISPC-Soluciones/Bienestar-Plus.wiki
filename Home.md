@@ -13,7 +13,7 @@ Nuestra misión es brindar a los usuarios una plataforma intuitiva, accesible y 
 - [📄 Documento IEEE 830](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/documento-IEE830)  
 Especificación completa de requisitos de software del proyecto BienestarPlus.
 
-- [[🧱 Etapa de Maquetado y Testing](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Etapa-de-Maquetado)  
+- [🧱 Etapa de Maquetado y Testing](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Etapa-de-Maquetado)  
 Informe general acerca de la etapa de maquetado.
 
 - [🧩 Historias de Usuario](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Historias-de-Usuario)  
