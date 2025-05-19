@@ -24,3 +24,17 @@ El Usuario Estándar inicia el proceso de Iniciar Sesión en la Aplicación Web 
 Si las credenciales son válidas (`<<extend>>`), el sistema Da acceso al Perfil personal del usuario.
 
 Si las credenciales son incorrectas (`<<extend>>`), el sistema activa el caso de uso Error de Inicio de sesión, informando al usuario del problema.
+<br>
+<br>
+<h2 align:"center">🎯 #UC02: Visualización del Dashboard<h2/>
+<br>
+<div align="center">
+<img src="https://github.com/user-attachments/assets/956611af-f485-4146-861a-db7f46ea0de8" alt="caso 1" width="600" height="300">
+</div>
+<br>
+<br>
+Actor principal:
+<br>
+El Usuario Estándar, que ya ha iniciado sesión y se encuentra en la aplicación, decide Acceder al Perfil. Una vez en su perfil, el usuario navega a la sección del Visualizar Dashboard de Progreso.
+<br>
+Para Visualizar Dashboard de Progreso, el sistema incluye (<<include>>), las funcionalidades de Mostrar Barras de Progreso y Mostrar Checklist Diaria, presentando así la información de seguimiento de hábitos al usuario.
