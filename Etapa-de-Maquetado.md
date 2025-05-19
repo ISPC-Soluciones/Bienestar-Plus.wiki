@@ -127,7 +127,7 @@ Incrustar estilos críticos (Critical CSS) directamente en el HTML inicial.
 | CSS           | Minificar e identificar reglas no utilizadas | Hasta 40 KiB |
 | Imágenes      | Usar WebP, redimensionar, comprimir          | Hasta 48 KiB |
 | Accesibilidad | Corregir contraste y etiquetas en enlaces    | Mejora UX para usuarios con discapacidad |
-| SEO           | Agregar  al <head>                           | Mejora la visibilidad en buscadores |
+| SEO           | Agregar `<meta description>` al  `<head>`                            | Mejora la visibilidad en buscadores |
 
 
 <br>
