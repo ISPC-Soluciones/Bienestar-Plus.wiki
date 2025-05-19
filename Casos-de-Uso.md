@@ -33,8 +33,6 @@ Si las credenciales son incorrectas (`<<extend>>`), el sistema activa el caso de
 </div>
 <br>
 <br>
-Actor principal:
-<br>
 El Usuario Estándar, que ya ha iniciado sesión y se encuentra en la aplicación, decide Acceder al Perfil. Una vez en su perfil, el usuario navega a la sección del Visualizar Dashboard de Progreso.
 <br>
 Para Visualizar Dashboard de Progreso, el sistema incluye (<< include >>), las funcionalidades de Mostrar Barras de Progreso y Mostrar Checklist Diaria, presentando así la información de seguimiento de hábitos al usuario.
