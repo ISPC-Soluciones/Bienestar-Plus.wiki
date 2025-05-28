@@ -6,6 +6,7 @@
 ---
 
 ## ✅ Sprint Review
+## 📆 Fecha: `19/05/2025`
 
 ### 👥 Participantes:
 - **Scrum Master:** `Miranda, Franco Rodrigo`
@@ -30,6 +31,7 @@
 
 
 ## 🔄 Sprint Retrospective
+## 📆 Fecha: `22/05/2025`
 
 ### 👥 Participantes:
 - **Scrum Master:** `Miranda, Franco Rodrigo`
