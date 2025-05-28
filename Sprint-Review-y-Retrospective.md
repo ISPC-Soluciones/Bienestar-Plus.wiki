@@ -1,65 +1,62 @@
 # 🌀 Sprint Review & Retrospective
 
-## 📅 Sprint: `Sprint N°X - Nombre (opcional)`
-## 📆 Fecha: `DD/MM/AAAA`
+## 📅 Sprint: `Sprint N°1`
+## 📆 Fecha: `19/05/2025`
 
 ---
 
 ## ✅ Sprint Review
 
 ### 👥 Participantes:
-- **Scrum Master:** `Nombre`
-- **Product Owner:** `Nombre`
-- **Dev Team:** `Nombres`
-- **Stakeholders (si aplica):** `Nombres`
+- **Scrum Master:** `Miranda, Franco Rodrigo`
+- **Product Owner:** `Rojas Corsico, Ivana`
+- **Dev Team:** `Bustos, Santiago Andres Roque`, `Heredia, Eric Victor Hugo`, `Ñañez, Nahir Nicolas`, `Ríos, Matías León Bordón`, `Vellio, Cristian Adrian`
+
 
 ### ✅ Historias completadas:
 
-| ID     | Título                 | Estado | Observaciones                |
-|--------|------------------------|--------|------------------------------|
-| US-01  | Login de usuario       | ✅ Done | Aprobado por PO              |
-| US-02  | Registro de cuenta     | ❌ Incompleto | Falta validación de email |
+| ID   | Historia de Usuario                                                                                                             | Prioridad | Estado    |
+|------|----------------------------------------------------------------------------------------------------------------------------------|-----------|-----------|
+| US01 | Como usuario, quiero poder ver al llegar al ingresar al sitio una landing page a la que volver como HOME del sitio.                             | ALTA      | Completada |
+| US02 | Como usuario, quiero poder ver una página informativa con la descripción del proyecto y el equipo de trabajo.                                                        | ALTA      | Completada |
+| US03 | Como usuario, quiero registrarme con mi correo electrónico y contraseña para poder crear una cuenta.      | ALTA      | Completada |
+| US04 | Como usuario, quiero ver una navbar que me permita navegar por las diferentes secciones del sitio de manera cómoda.                                         | ALTA     | Completada |
+| US05 | Como usuario, quiero ver un footer que contenga la información pertinente de la organización, como logo, ubicación, contacto, redes sociales.                                        | ALTA     | Completada |
+| US06 | Como usuario, quiero iniciar sesión para acceder a mis datos registrados.                             | BAJA     | Completada |
+| US07 | Como usuario, al iniciar sesión quiero poder ver la página de mi perfil, que muestre mis datos y la sección mis hábitos, con acceso a la sección de mi Tablero.                                                   | ALTA      | Completada |
+| US08 | Como usuario, quiero cargar, ver, editar, borrar, mis hábitos diarios de alimentación, sueño, ejercicio e hidratación para llevar un seguimiento en mi perfil.                                                 | ALTA      | Completada |
+ | US09 | Como usuario, quiero ver barras de progreso semanales/mensuales para motivarme a mejorar en mi Tablero.                                                 | BAJA      | Completada |
+| US12 | Como usuario, quiero ver un resumen general de mi rendimiento en el dashboard.                                                 | BAJA      | Completada |
 
-### 📊 Demostración / Resultados:
-- [ ] Se presentó el módulo de autenticación.
-- [ ] Se mostraron los flujos completos de usuario.
-- [ ] Feedback en tiempo real durante la demo.
-- Capturas o enlaces a demo: `[link o imagen]`
-
-### 💬 Feedback del Product Owner y stakeholders:
-- Se sugirió mejorar los textos de errores.
-- Pedidos de validación adicional (por ejemplo, SMS).
-
-### 📌 Decisiones tomadas:
-- Validación por SMS se agregará al siguiente sprint.
-- La US-02 queda pendiente con prioridad media.
-
----
 
 ## 🔄 Sprint Retrospective
 
 ### 👥 Participantes:
-- **Scrum Master:** `Nombre`
-- **Dev Team:** `Nombres`
+- **Scrum Master:** `Miranda, Franco Rodrigo`
+- **Dev Team:** `Bustos, Santiago Andres Roque`, `Heredia, Eric Victor Hugo`, `Ñañez, Nahir Nicolas`, `Ríos, Matías León Bordón`, `Vellio, Cristian Adrian`
 
 ### ✅ ¿Qué salió bien?
-- Ejemplo: Buena comunicación entre frontend y backend.
-- Ejemplo: Testing completo y sin bloqueos.
 
-### ⚠️ ¿Qué no salió tan bien?
-- Criterios de aceptación poco claros al inicio.
-- Merge conflicts frecuentes.
+- La entrega del proyecto fue en tiempo y forma
+
+- El tiempo de las tareas fue preciso
+
+- La distribucion del trabajo fue equitativa
+
+- Comunicación efectiva dentro del Equipo de Desarrollo, y buena sinergia de trabajo en equipo.
+
+- No hubo dificultades a la hora de realizar tareas
 
 ### 🚀 ¿Qué podemos mejorar?
-- Validar historias antes de empezar el sprint.
-- Mejorar estrategia de branching (usar feature branches).
+
+- Definir nomenclaturas propias para las confirmaciones
+
+- Organizacion personal, para que impacte y optimice el trabajo grupal.
 
 ### 🧠 Acciones para el próximo sprint:
 
-| Acción                                      | Responsable     | Estado        |
-|--------------------------------------------|------------------|----------------|
-| Crear checklist de validación de historias | Scrum Master     | 🔄 En proceso  |
-| Capacitación interna sobre Git             | Dev Team         | 🔜 Planificada |
-| Refinar historias junto al PO              | Todo el equipo   | ✅ Acordado     |
+- Crear un esquema de organizacion
 
----
+- Documentar la nomenclatura definida para las confirmaciones
+
+- Optimizar los plazos de entrega, de ser posible.
