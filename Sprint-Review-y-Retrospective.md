@@ -1,7 +1,6 @@
 # 🌀 Sprint Review & Retrospective
 
 ## 📅 Sprint: `Sprint N°1`
-## 📆 Fecha: `19/05/2025`
 
 ---
 
