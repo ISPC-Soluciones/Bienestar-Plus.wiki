@@ -38,7 +38,9 @@ Fecha | Actividad | Integrante/s | Participación Activa
 08 de mayo de 2025 | Daily2 | Todo el Equipo | ✅
 13 de mayo de 2025 | Daily3 | Todo el Equipo | ✅
 18 de mayo de 2025 | Revisión/Corrección y Entrega de Documentación "Evidencia 2" | Todo el Equipo | ✅
-
+19 de mayo de 2025 | Sprint 1 Review | Todo el Equipo + Cliente | ✅
+22 de mayo de 2025 | Sprint 1 Retrospective | Todo el Equipo | ✅
+26 de mayo de 2025 | Sprint 2 Planning | Todo el Equipo | ✅
 
 # 🗂️ Minutas de Dailys
 
