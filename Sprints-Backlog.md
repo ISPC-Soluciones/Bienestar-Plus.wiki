@@ -43,8 +43,11 @@ Fecha | Actividad | Integrante/s | Participación Activa
 19 de mayo de 2025 | Sprint 1 Review | Todo el Equipo + Cliente | ✅
 22 de mayo de 2025 | Sprint 1 Retrospective | Todo el Equipo | ✅
 27 de mayo de 2025 | Sprint 2 Planning | Todo el Equipo | ✅
+29 de mayo de 2025 | Daily 1 | Cristian Vellio, Nahir Ñañez, Franco Miranda, Santiago Bustos | ✅
 
 # 🗂️ Minutas de Dailys
+
+## 🏃 Sprint 1
 
 ## 🟢 Daily #1 - Martes 6 de Mayo de 2025
 - **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia, Santiago Bustos, Matías Ríos  
@@ -60,6 +63,14 @@ Fecha | Actividad | Integrante/s | Participación Activa
 
 ## 🟢 Daily #3 - Martes 13 de Mayo de 2025
 - **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia, Santiago Bustos  
+- **Impedimentos**: Ninguno
+
+---
+
+## 🏃 Sprint 2
+
+## 🟢 Daily #1 - Jueves 29 de Mayo de 2025
+- **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Santiago Bustos 
 - **Impedimentos**: Ninguno
 
 ---
