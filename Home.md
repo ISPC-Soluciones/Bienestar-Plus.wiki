@@ -16,6 +16,9 @@ Diferentes casos de uso demtro de la app Bienestar Plus.
 - [✅ Definition of Done](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Definition-of-Done-(Definici%C3%B3n-de-Completado))  
 Parámetros establecidos por el DevTeam sobre lo que se considera como estado "completado" de las tareas.
 
+- [📈 Diagrama de Clases ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Diagrama-de-Clases)  
+Diagrama de Clases para la aplicacion BienestarPlus.
+
 - [📄 Documento IEEE 830](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/documento-IEE830)  
 Especificación completa de requisitos de software del proyecto BienestarPlus.
 
