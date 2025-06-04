@@ -30,6 +30,9 @@
 
 
 ## 🔄 Sprint Retrospective
+
+- Para visualizar el documento visita [aquí](https://ideaboardz.com/for/Retrospectiva%20(sprint1)/5565165)
+
 ## 📆 Fecha: `22/05/2025`
 
 ### 👥 Participantes:
