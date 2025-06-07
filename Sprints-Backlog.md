@@ -46,6 +46,7 @@ Fecha | Actividad | Integrante/s | Participación Activa
 29 de mayo de 2025 | Daily 1 | Cristian Vellio, Nahir Ñañez, Franco Miranda, Santiago Bustos | ✅
 03 de junio de 2025 | Daily 2 | Cristian Vellio, Nahir Ñañez, Franco Miranda, Matias Rios | ✅
 05 de junio de 2025 | Daily 3 | Todo el Equipo | ✅
+07 de junio de 2025 | Cierre Milestone 2 -COMPLETADO; Review + Entrega Documentación: "Evidencia 3" | Cristian Vellio | ✅
 
 # 🗂️ Minutas de Dailys
 
