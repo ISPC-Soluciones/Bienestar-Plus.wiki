@@ -64,3 +64,56 @@
 - Documentar la nomenclatura definida para las confirmaciones
 
 - Optimizar los plazos de entrega, de ser posible.
+
+
+## 📅 Sprint: `Sprint N°2`
+
+---
+
+## ✅ Sprint Review
+## 📆 Fecha: `12/06/2025`
+
+### 👥 Participantes:
+- **Scrum Master:** `Miranda, Franco Rodrigo`
+- **Product Owner:** `Rojas Corsico, Ivana`
+- **Dev Team:** `Bustos, Santiago Andres Roque`, `Heredia, Eric Victor Hugo`, `Ñañez, Nahir Nicolas`, `Ríos, Matías León Bordón`, `Vellio, Cristian Adrian`
+
+
+### ✅ Historias completadas:
+
+| ID   | Historia de Usuario                                                                                                             | Prioridad | Estado    |
+|------|----------------------------------------------------------------------------------------------------------------------------------|-----------|-----------|
+| FEAT01 | Portafolio Santiago Bustos.                             | ALTA      | Completada |
+| FEAT02 | Portafolio Eric Heredia.                                                        | ALTA      | Completada |
+| FEAT03| Portafolio Franco Miranda.      | ALTA      | Completada |
+| FEAT04 | Portafolio Nahir Ñañez.                                         | ALTA     | Completada |
+| FEAT05 | Portafolio Matias Rios.                                        | ALTA     | Completada |
+| FEAT06 | Portafolio Cristian Vellio.                             | ALTA | Completada |
+
+
+
+## 🔄 Sprint Retrospective
+
+- Para visualizar el documento visita [aquí](https://ideaboardz.com/for/Retrospectiva%20(sprint1)/5565165)
+
+## 📆 Fecha: `12/06/2025`
+
+### 👥 Participantes:
+- **Scrum Master:** `Miranda, Franco Rodrigo`
+- **Dev Team:** `Bustos, Santiago Andres Roque`, `Heredia, Eric Victor Hugo`, `Ñañez, Nahir Nicolas`, `Ríos, Matías León Bordón`, `Vellio, Cristian Adrian`
+
+### ✅ ¿Qué salió bien?
+
+- La entrega del proyecto fue en tiempo y forma.
+
+- El tiempo de las tareas fue preciso.
+
+- No hubo dificultades a la hora de realizar tareas.
+
+### 🚀 ¿Qué podemos mejorar?
+
+- Personalización y originalidad de las producciones.
+
+### 🧠 Acciones para el próximo sprint:
+
+- Optimizar los plazos de entrega, de ser posible.
