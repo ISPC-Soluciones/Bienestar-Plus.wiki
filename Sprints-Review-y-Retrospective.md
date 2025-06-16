@@ -94,7 +94,7 @@
 
 ## 🔄 Sprint Retrospective
 
-- Para visualizar el documento visita [aquí](https://ideaboardz.com/for/Retrospectiva%20(sprint1)/5565165)
+- Para visualizar el documento visita [aquí](https://ideaboardz.com/for/Retrospectiva%20(Sprint2)/5578567)
 
 ## 📆 Fecha: `12/06/2025`
 
