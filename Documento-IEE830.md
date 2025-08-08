@@ -65,7 +65,7 @@ El producto final está orientado a brindar una solución accesible y efectiva q
 | Franco Rodrigo Miranda       | Developer        | Estudiante             | Desarrollo/QA Tester     | mirandafranco.ispc@gmail.com              |
 | Nahir Nicolas Ñañez          | Developer        | Estudiante             | Diseño/Desarrollo        | nahir1009@gmail.com                       |
 | Matías León Bordón Ríos      | Developer        | Estudiante             | Desarrollo               | matiasleon.br.2010@gmail.com              |
-| Cristian Adrian Vellio       | Scrum Master     | Estudiante             | Desarrollo/gestion    | cristianvellio86@gmail.com                |
+| Cristian Adrian Vellio       | Scrum Master     | Estudiante             | Desarrollo/Gestión       | velliocristian@gmail.com                  |
 
 ## 1.7 Definiciones, Acrónimos y Abreviaturas
 
