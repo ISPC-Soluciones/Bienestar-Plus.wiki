@@ -9,3 +9,5 @@ Diferentes casos de uso demtro de la app Bienestar Plus.
 
 - [📈 Diagrama de Clases ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Diagrama-de-Clases)  
 Diagrama de Clases para la aplicacion BienestarPlus.
+
+El objetivo de esta sección es que los diagramas sirvan como una referencia viva y actualizada que facilite el diseño, la implementación y el mantenimiento de nuestro sistema.
