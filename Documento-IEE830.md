@@ -62,10 +62,10 @@ El producto final está orientado a brindar una solución accesible y efectiva q
 |------------------------------|----------------- |------------------------|--------------------------|-------------------------------------------|
 | Santiago Andres Roque Bustos | Developer        | Estudiante             | Desarrollo               | sbustos12345@gmail.com                    |
 | Eric Victor Hugo Heredia     | Developer        | Estudiante             | Diseño/Desarrollo        | ericvheredia@gmail.com                    |
-| Franco Rodrigo Miranda       | Scrum Master     | Estudiante             | Desarrollo/Gestión       | mirandafranco.ispc@gmail.com              |
+| Franco Rodrigo Miranda       | Developer        | Estudiante             | Desarrollo/Gestión       | mirandafranco.ispc@gmail.com              |
 | Nahir Nicolas Ñañez          | Developer        | Estudiante             | Diseño/Desarrollo        | nahir1009@gmail.com                       |
 | Matías León Bordón Ríos      | Developer        | Estudiante             | Desarrollo               | matiasleon.br.2010@gmail.com              |
-| Cristian Adrian Vellio       | Developer        | Estudiante             | Desarrollo/QA Tester     | cristianvellio86@gmail.com                |
+| Cristian Adrian Vellio       | Scrum Master     | Estudiante             | Desarrollo/QA Tester     | cristianvellio86@gmail.com                |
 
 ## 1.7 Definiciones, Acrónimos y Abreviaturas
 
