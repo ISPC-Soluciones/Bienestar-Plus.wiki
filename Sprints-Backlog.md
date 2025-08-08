@@ -6,10 +6,10 @@
 |-----------------------------|----------------------------------------------------------|----------------------------|
 | Santiago Bustos             | [@santyagote](https://github.com/santyagote)             | Dev Team                     |
 | Eric Heredia                | [@Heredia-Eric](https://github.com/Heredia-Eric)         | Design Team                  |
-| Franco Rodrigo Miranda      | [@MirandaFrancoCBA](https://github.com/MirandaFrancoCBA) | Scrum Master / Documentacion |
+| Franco Rodrigo Miranda      | [@MirandaFrancoCBA](https://github.com/MirandaFrancoCBA) | Dev Team                     |
 | Nahir Nicolás Ñañez         | [@nahir1009](https://github.com/nahir1009)               | Design Team                  |
 | Matias Rios                 | [@LeonMatias22](https://github.com/LeonMatias22)         | Dev Team                     |
-| Cristian Vellio             | [@CristianVellio](https://github.com/CristianVellio)     | Testing Team                 |
+| Cristian Vellio             | [@CristianVellio](https://github.com/CristianVellio)     | Scrum Master/Testing Team                 |
 
 ---
 
