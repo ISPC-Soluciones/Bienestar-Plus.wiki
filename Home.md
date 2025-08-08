@@ -22,17 +22,11 @@ Diagrama de Clases para la aplicacion BienestarPlus.
 - [📄 Documento IEEE 830](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/documento-IEE830)  
 Especificación completa de requisitos de software del proyecto BienestarPlus.
 
-- [🧱 Etapa de Maquetado y Testing](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Etapa-de-Maquetado)  
+- [🧱 Etapa de Maquetado](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Etapa-de-Maquetado)  
 Informe general acerca de la etapa de maquetado.
 
-- [🧩 Historias de Usuario](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Historias-de-Usuario)  
-Listado y detalles de las historias de usuario que definen las funcionalidades del sistema.
-
-- [🏃 Sprints Reviews y Retrospectives](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Sprints-Review-y-Retrospective)  
-Documentación sobre las presentaciones con el PO y la retrospectiva de los Sprints del equipo.
-
-- [📝 Sprints Backlog](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Backlog)  
-Cronograma de actividades, reuniones, decisiones y avances del equipo de trabajo, durante cada Sprint.
+- [🤹🏻Scrum: Ceremonias y Artefactos](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Scrum:-Ceremonias-y-Artefactos)  
+Documentación para mostrar de forma clara y transparente nuestra Implementación del marco de trabajo Scrum en el proyecto BienestarPlus.
 
 - [🌳 Branching y Workflow](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Worflow-y-Branching-%E2%80%90-Etapa-Maquetado)  
 Documento detallando el Flujo de Trabajo y el Sistema de Branching del proyecto.
