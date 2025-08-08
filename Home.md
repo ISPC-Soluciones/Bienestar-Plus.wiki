@@ -13,11 +13,8 @@ Nuestra misión es brindar a los usuarios una plataforma intuitiva, accesible y 
 - [📄 Documento IEEE 830](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/documento-IEE830)  
 Especificación completa de requisitos de software del proyecto BienestarPlus.
 
-- [✅ Definition of Done](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Definition-of-Done-(Definici%C3%B3n-de-Completado))  
-Parámetros establecidos por el DevTeam sobre lo que se considera como estado "completado" de las tareas.
-
-- [🌳 Branching](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Worflow-y-Branching-%E2%80%90-Etapa-Maquetado)  
-Documento detallando el Flujo de Trabajo y el Sistema de Branching del proyecto.
+- [🌊 Workflow](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Workflow)  
+Guía de Workflow de Bienestar Plus: De la Idea a la Implementación.
 
 - [📈 Diagramas ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Diagramas)  
 Guía de Diagramas para Bienestar Plus: Un Lenguaje Visual para la Arquitectura del Sistema.
