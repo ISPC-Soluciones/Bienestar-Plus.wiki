@@ -49,6 +49,7 @@ Fecha | Actividad | Integrante/s | Participación Activa
 07 de junio de 2025 | Cierre Milestone 2 -COMPLETADO; Review + Entrega Documentación: "Evidencia 3" | Cristian Vellio | ✅
 12 de junio de 2025 | Sprint 2 Retrospective | Todo el Equipo | ✅
 07 de agosto de 2025 | Planning Sprint 3 | Todo el Equipo | ✅
+12 de agosto de 2025 | Daily 1 | Todo el Equipo | ✅
 
 # 🗂️ Minutas de Dailys
 
@@ -88,6 +89,14 @@ Fecha | Actividad | Integrante/s | Participación Activa
 
 ## 🟢 Daily #3 - Jueves 05 de Junio de 2025
 - **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Matias Rios, Santiago Bustos, Eric Heredia 
+- **Impedimentos**: Ninguno
+
+---
+
+## 🏃 Sprint 3
+
+## 🟢 Daily #1 - Martes 12 de Agosto de 2025
+- **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia, Santiago Bustos, Matías Ríos  
 - **Impedimentos**: Ninguno
 
 ---
