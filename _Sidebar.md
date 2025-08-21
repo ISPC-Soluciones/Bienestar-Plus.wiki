@@ -8,7 +8,7 @@
 * [✅ Definition of Done](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Definition-of-Done-(Definici%C3%B3n-de-Completado))
 * [🌳 Branching](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Branching) 
 
-## [📈 Diagramas ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Diagramas)  
+## [📈 Diseño y Arquitectura ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Dise%C3%B1o-del-Software)  
 * [👤 Casos de Uso](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Casos-de-Uso)  
 * [📈 Diagrama de Clases ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Diagrama-de-Clases)  
 
