@@ -2,16 +2,16 @@
 
 <h2> 📦 Módulos y Responsabilidades <h2/>
 
-| Modulo | Descripcion |
-|--------|-------------|
-| Usuario | Entidad principal. Contiene datos personales y su rol dentro del sistema.|
-| PerfilSalud | Almacena métricas de salud básicas del usuario. Permite calcular el IMC. |
-| Habito | Representa un hábito saludable, como ejercicio o sueño. |
-| SeguimientoHabito | Registro diario que indica si el hábito fue cumplido. |
-| RecursoBienestar | Recursos recomendados como artículos, videos o podcasts. |
-| Recomendacion | Generadas automáticamente o por profesionales para guiar al usuario. |
-| Notificacion | Mensajes enviados a usuarios (recordatorios, recomendaciones, etc.). |
-| Admin | Gestión de usuarios, recursos y control general del sistema. |
+| ModuloClase | Atributos | Métodos | Descripcion |
+|-------------|-----------|---------|-------------|
+| Usuario | id: UUID, nombre: string, email: string, passwordHash: string, rol: Rol, fechRegistro: DateTime, activo: Boolean | iniciarSesion(), cerrarSesion(), verNotificaciones(), verProgreso(), agregarHabito(), marcarRecomendacionComoLeida() |Entidad principal. Representa a una persona que usa la aplicación.|
+| Admin | - | publicarRecurso(), moderarContenido(), gestionarUsuarios() | Subclase de <code>Usuario</code>. Posee permisos adicionales para gestionar el sistema. |
+| PerfilSalud | id: UUID, pesoKg: Float, alturaM: Float, edad: Integer, genero?: String, createdAt: DateTime, updatedAt: DateTime, IMC: Float | calcularIMC() | Almacena métricas de salud básicas del usuario. Permite calcular el IMC. |
+| Habito | id: UUID, nombre: string, tipo: TipoHabito, metaDiaria?: Float, frecuenciaSemanal: Integer, activo: Boolean, createdAt: DateTime, updatedAt: DateTime | editar(), activar(), desactivar() | Representa un hábito saludable que se puede seguir, su tipo y metas. |
+| SeguimientoHabito | id: UUID, fecha: Date, cumplido: Boolean, valor: Float, notas: String, createdAt: DateTime | registrarCumplimiento(), calcularPorcentajeCumplimiento() | Un registro diario/fechado de un hábito y su cumplimiento. Se asocia a un solo hábito y a un usuario. |
+| RecursoBienestar | id: UUID, titulo: string, url: string, tipo: TipoRecurso, tags: List<String>, publicado: Boolean, createdAt: DateTime, updatedAt: DateTime | - | Recursos recomendados como artículos, videos o podcasts. |
+| Recomendacion | id: UUID, origen: String, titulo: String, mensaje: String, prioridad: Integer, createdAt: DateTime, leido: Boolean | generar(), aceptar(), descartar() | Sugerencias personalizadas para el usuario; automáticas o generadas por profesionales/admin. |
+| Notificacion | id: UUID, mensaje: String, estado: Boolean, programadaPara: DateTime, enviada: DateTime, leida: DateTime | enviar(), marcarComoLeida() | Recordatorios y mensajes del sistema hacia el usuario. (recordatorios, recomendaciones, etc.). |
 
 
 <h2> 🔁 Relaciones Clave <h2/>
