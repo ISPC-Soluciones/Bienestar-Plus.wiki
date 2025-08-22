@@ -50,6 +50,7 @@ Fecha | Actividad | Integrante/s | Participación Activa
 12 de junio de 2025 | Sprint 2 Retrospective | Todo el Equipo | ✅
 07 de agosto de 2025 | Planning Sprint 3 | Todo el Equipo | ✅
 12 de agosto de 2025 | Daily 1 | Todo el Equipo | ✅
+21 de agosto de 2025 | Daily 2 | Nahir Ñañez, Cristian Vellio, Santiago Bustos | ✅
 
 # 🗂️ Minutas de Dailys
 
@@ -100,3 +101,9 @@ Fecha | Actividad | Integrante/s | Participación Activa
 - **Impedimentos**: Ninguno
 
 ---
+
+---
+
+## 🟢 Daily #2 - Jueves 21 de Agosto de 2025
+- **Asistentes**: Cristian Vellio, Nahir Ñañez, Santiago Bustos 
+- **Impedimentos**: Ninguno
