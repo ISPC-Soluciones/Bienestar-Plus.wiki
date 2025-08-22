@@ -23,7 +23,7 @@ Esta Definition of Done representa los criterios mínimos que **toda tarea (issu
 - [ ] Se utilizaron clases reutilizables y estructura semántica clara.
 - [ ] El CSS se mantuvo modular y limpio.
 
-### 🧠 Lógica (JavaScript/TypeScript/Angular 20)
+### 🧠 Lógica (TypeScript/Angular 20)
 - [ ] Linter sin advertencias: Todo el código pasa por el linter (TSLint o ESLint) sin emitir errores ni advertencias.
 - [ ] Gestión del estado: Los datos fluyen de forma unidireccional (de padre a hijo) y se utilizan servicios para la lógica de negocio y la gestión de datos compartidos entre componentes.
 - [ ] Componentes Standalone: Las dependencias de cada componente <code>standalone</code> (como <code>CommonModule</code>, <code>RouterLink</code>, etc.) están explícitamente importadas en su archivo <code>.ts</code>.
