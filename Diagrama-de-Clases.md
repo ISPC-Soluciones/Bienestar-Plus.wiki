@@ -13,7 +13,8 @@
 | Recomendacion | id: UUID, origen: String, titulo: String, mensaje: String, prioridad: Integer, createdAt: DateTime, leido: Boolean | generar(), aceptar(), descartar() | Sugerencias personalizadas para el usuario; automáticas o generadas por profesionales/admin. |
 | Notificacion | id: UUID, mensaje: String, estado: Boolean, programadaPara: DateTime, enviada: DateTime, leida: DateTime | enviar(), marcarComoLeida() | Recordatorios y mensajes del sistema hacia el usuario. (recordatorios, recomendaciones, etc.). |
 
-
+<br>
+<br>
 <h2> 🔁 Relaciones y Cardinalidad<h2/>
 
 **Herencia**
@@ -37,6 +38,8 @@
 **Composicion**
 
 - <code>Habito</code> (1) ↔ <code>SeguimientoHabito</code> (0..*): Si un <code>Habito</code> es eliminado, todos sus <code>Seguimientos</code> asociados también se eliminan.
+<br>
+<br>
 
 <h2> 📐 Justificación Técnica <h2/>
 
@@ -45,12 +48,14 @@
 - La clase `SeguimientoHabito` permite futuras visualizaciones estadísticas.
 
 - La arquitectura admite crecimiento modular: se pueden integrar fácilmente módulos como comunidad, mensajería, o planes personalizados.
+<br>
+<br>
 
 <h2 align="center"> 📈 Diagrama de Clases <h2/>
 
 <br>
 <div align="center">
-<img src="" alt="Diagrama de Clases Bienestar Plus" width="800" height="500">
+<img src="https://github.com/user-attachments/assets/b1918139-e8d5-4359-ad66-a157f291980d" alt="Diagrama de Clases Bienestar Plus" width="800" height="500">
 </div>
 <br>
 
