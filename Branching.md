@@ -96,7 +96,7 @@ Realizarlo mediante un <strong>Pull Request (PR)</strong>.</p>
 </blockquote>
 <hr>
 <h2 align="center">❓ ¿En qué se diferencia nuestro flujo de trabajo del Gitflow tradicional?</h2>
-<p>En lugar de crear ramas separadas por <strong>feature</strong>, cada desarrollador utilizará una <strong>rama personal única</strong>, desde la cual trabajará todas sus tareas. Sin embargo, hemos incorporado la rama de <strong>release</strong> para formalizar el proceso de preparación de versiones.</p>
+<p>En lugar de crear ramas separadas por <strong>feature</strong>, cada desarrollador utilizará una <strong>rama personal única</strong>, desde la cual trabajará todas sus tareas. También, hemos incorporado la rama de <strong>release</strong> para formalizar el proceso de preparación de versiones.</p>
 
 <div align="center">
 <img src="https://github.com/user-attachments/assets/5bb8ae9b-d6ff-41d1-a443-4f67d472d1b6" alt="GitFlow" width="700" height="400">
