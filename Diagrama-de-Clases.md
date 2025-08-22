@@ -14,19 +14,31 @@
 | Notificacion | id: UUID, mensaje: String, estado: Boolean, programadaPara: DateTime, enviada: DateTime, leida: DateTime | enviar(), marcarComoLeida() | Recordatorios y mensajes del sistema hacia el usuario. (recordatorios, recomendaciones, etc.). |
 
 
-<h2> 🔁 Relaciones Clave <h2/>
+<h2> 🔁 Relaciones y Cardinalidad<h2/>
 
-- Usuario – PerfilSalud: relación 1:1. Cada usuario tiene su propio perfil de salud.
+**Herencia**
 
-- Usuario – Habito – SeguimientoHabito: relación 1:N. Un usuario puede tener múltiples hábitos, cada uno con múltiples seguimientos.
+- <code>Usuario</code> es la superclase de <code>Admin</code>. Esto modela la jerarquía donde <code>Admin</code> es un tipo especial de <code>Usuario</code>.
 
-- Usuario – Recomendacion / Notificacion / RecursoBienestar: un usuario puede recibir muchas recomendaciones, notificaciones y acceder a múltiples recursos.
+**Asociación**
 
-- Admin – RecursoBienestar: los administradores pueden cargar o moderar los contenidos.
+- <code>Usuario</code> (1) ↔ <code>PerfilSalud</code> (1): Una relación uno a uno.
+
+- <code>Usuario</code> (1) ↔ <code>Habito</code> (0..*): Un usuario puede tener cero o muchos hábitos.
+
+- <code>Usuario</code> (1) ↔ <code>Notificacion</code> (0..*): Un usuario puede recibir múltiples notificaciones.
+
+- <code>Usuario</code> (1) ↔ <code>Recomendacion</code> (0..*): Un usuario puede recibir múltiples recomendaciones.
+
+- <code>Usuario</code> (1) ↔ <code>RecursoBienestar</code> (0..*): Un usuario puede acceder a múltiples recursos.
+
+- <code>Admin</code> (1) ↔ <code>RecursoBienestar</code> (0..*): Un administrador puede gestionar varios recursos.
+
+**Composicion**
+
+- <code>Habito</code> (1) ↔ <code>SeguimientoHabito</code> (0..*): Si un <code>Habito</code> es eliminado, todos sus <code>Seguimientos</code> asociados también se eliminan.
 
 <h2> 📐 Justificación Técnica <h2/>
-
-- El uso de **enum** para `Rol`, `TipoHabito` y `TipoRecurso` mejora la semántica y control del dominio.
 
 - Las relaciones están diseñadas para permitir **fácil integración con bases de datos relacionales** (por ejemplo, usando claves foráneas).
 
@@ -38,7 +50,7 @@
 
 <br>
 <div align="center">
-<img src="https://github.com/user-attachments/assets/b11e8e29-14c0-418e-a860-ff58b9f45c46" alt="caso 3" width="800" height="500">
+<img src="" alt="Diagrama de Clases Bienestar Plus" width="800" height="500">
 </div>
 <br>
 
