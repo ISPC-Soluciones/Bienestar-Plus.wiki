@@ -51,6 +51,7 @@ Fecha | Actividad | Integrante/s | Participación Activa
 07 de agosto de 2025 | Planning Sprint 3 | Todo el Equipo | ✅
 12 de agosto de 2025 | Daily 1 | Todo el Equipo | ✅
 21 de agosto de 2025 | Daily 2 | Nahir Ñañez, Cristian Vellio, Santiago Bustos | ✅
+22 de agosto de 2025 | Daily 3 | Nahir Ñañez, Cristian Vellio, Franco Miranda, Eric Heredia | ✅
 
 # 🗂️ Minutas de Dailys
 
@@ -107,3 +108,11 @@ Fecha | Actividad | Integrante/s | Participación Activa
 ## 🟢 Daily #2 - Jueves 21 de Agosto de 2025
 - **Asistentes**: Cristian Vellio, Nahir Ñañez, Santiago Bustos 
 - **Impedimentos**: Ninguno
+
+---
+
+---
+
+## 🟢 Daily #3 - Viernes 22 de Agosto de 2025
+- **Asistentes**: Cristian Vellio, Nahir Ñañez, Eric Heredia, Franco Miranda 
+- **Impedimentos**: Ayuda con ruteo de Imágenes, y duplicado de componentes
