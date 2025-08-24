@@ -117,3 +117,54 @@
 ### 🧠 Acciones para el próximo sprint:
 
 - Optimizar los plazos de entrega, de ser posible.
+
+
+## 📅 Sprint: `Sprint N°3`
+
+---
+
+## ✅ Sprint Review
+## 📆 Fecha: `24/08/2025`
+
+### 👥 Participantes:
+- **Scrum Master:** `Miranda, Franco Rodrigo`
+- **Product Owner:** `Rojas Corsico, Ivana`
+- **Dev Team:** `Bustos, Santiago Andres Roque`, `Heredia, Eric Victor Hugo`, `Ñañez, Nahir Nicolas`, `Ríos, Matías León Bordón`, `Vellio, Cristian Adrian`
+
+
+### ✅ Historias completadas:
+
+| ID   | Historia de Usuario                                                                                                             | Prioridad | Estado    |
+|------|----------------------------------------------------------------------------------------------------------------------------------|-----------|-----------|
+| #TK25  | Perfil Usuario - Angular.                             | ALTA      | Completada |
+| #TK26 | Quienes Somos - Angular.                                                        | ALTA      | Completada |
+| #TK27| Mis Habitos - Angular.      | ALTA      | Completada |
+| #TK28 | Formulario de Inicio de Sesion - Angular.                                         | ALTA     | Completada |
+| #TK29 | Formulario de Registro - Angular.                                        | ALTA     | Completada |
+| #TK30 | NavBar - Angular.                             | ALTA | Completada |
+| #TK31 | Footer - Angular.                             | ALTA | Completada |
+| #TK32 | Home - Angular.                             | ALTA | Completada |
+
+
+
+## 🔄 Sprint Retrospective
+
+- Para visualizar el documento visita [aquí](https://ideaboardz.com/for/Retrospectiva%20(Sprint2)/5578567)
+
+## 📆 Fecha: `XX/08/2025`
+
+### 👥 Participantes:
+- **Scrum Master:** `Vellio, Cristian Adrian`
+- **Dev Team:** `Bustos, Santiago Andres Roque`, `Heredia, Eric Victor Hugo`, `Ñañez, Nahir Nicolas`, `Ríos, Matías León Bordón`, `Miranda, Franco Rodrigo`
+
+### ✅ ¿Qué salió bien?
+
+- 
+
+### 🚀 ¿Qué podemos mejorar?
+
+- 
+
+### 🧠 Acciones para el próximo sprint:
+
+- 
