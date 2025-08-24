@@ -1,4 +1,4 @@
-<h1 align="center"> 📈 Diagrama de Clases <h1/>
+
 
 <h2> 📦 Módulos y Responsabilidades <h2/>
 
