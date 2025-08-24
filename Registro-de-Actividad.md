@@ -52,6 +52,7 @@ Fecha | Actividad | Integrante/s | Participación Activa
 12 de agosto de 2025 | Daily 1 | Todo el Equipo | ✅
 21 de agosto de 2025 | Daily 2 | Nahir Ñañez, Cristian Vellio, Santiago Bustos | ✅
 22 de agosto de 2025 | Daily 3 | Nahir Ñañez, Cristian Vellio, Franco Miranda, Eric Heredia | ✅
+23 de agosto de 2025 | Deploy Bienestar+ v1.0.0-alpha + Entrega documentación Evidencia 4 | Cristian Vellio | ✅
 
 # 🗂️ Minutas de Dailys
 
