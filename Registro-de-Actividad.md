@@ -9,7 +9,7 @@
 | Franco Rodrigo Miranda      | [@MirandaFrancoCBA](https://github.com/MirandaFrancoCBA) | Dev Team                     |
 | Nahir Nicolás Ñañez         | [@nahir1009](https://github.com/nahir1009)               | Design Team                  |
 | Matias Rios                 | [@LeonMatias22](https://github.com/LeonMatias22)         | Dev Team                     |
-| Cristian Vellio             | [@CristianVellio](https://github.com/CristianVellio)     | Scrum Master/Testing Team                 |
+| Cristian Vellio             | [@CristianVellio](https://github.com/CristianVellio)     | Scrum Master/Dev Team                 |
 
 ---
 
