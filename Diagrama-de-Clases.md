@@ -53,7 +53,7 @@
 
 <h2 align="center"> 📈 Diagrama de Clases <h2/>
 
-- Para visualizar el Diagrama en Draw.io, StarUML o Lucidchart haga click [aquí](https://docs.google.com/spreadsheets/d/1TpnUzdSN9ahVm-3kN5u4k39vle1eRuLk/edit?gid=1014978083#gid=1014978083) 
+- Para visualizar el Diagrama en **Draw.io** haga click [aquí](https://drive.google.com/file/d/1QTMMkY7yzSxuk_2lNikI5JGKtqSYv_B2/view?usp=sharing) 
 <br>
 <div align="center">
 <img src="https://github.com/user-attachments/assets/97402522-4a7a-43b0-8798-db95e1b35f2d" alt="Diagrama de Clases Bienestar Plus" width="800" height="500">
