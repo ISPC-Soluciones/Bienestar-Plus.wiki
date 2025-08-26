@@ -148,9 +148,9 @@
 
 ## 🔄 Sprint Retrospective
 
-- Para visualizar el documento visita [aquí](https://ideaboardz.com/for/Retrospectiva%20(Sprint2)/5578567)
+- Para visualizar el documento visita [aquí](https://ideaboardz.com/for/Retrospectiva%20Sprint%203/5623916)
 
-## 📆 Fecha: `XX/08/2025`
+## 📆 Fecha: `26/08/2025`
 
 ### 👥 Participantes:
 - **Scrum Master:** `Vellio, Cristian Adrian`
@@ -158,12 +158,19 @@
 
 ### ✅ ¿Qué salió bien?
 
-- 
+- Entrega en tiempo y forma, cumpliendo con el Goal del sprint.
+- La estimación de las tareas fue correcta.
+- Migración exitosa de todos los componentes al framework de Angular (Frontend).
 
 ### 🚀 ¿Qué podemos mejorar?
 
-- 
+- Organización para las reuniones del Equipo.
+- No atrasarse con las tareas.
+- Reuniones certeras aprovechando el tiempo.
+- Comunicar si algun compañero tiene dificultades.
 
 ### 🧠 Acciones para el próximo sprint:
 
-- 
+- Planificación temprana entre el equipo para los horarios de las reuniones.
+- Organización Individual.
+- Ayudarnos mutuamente en caso de tener dificultades.
