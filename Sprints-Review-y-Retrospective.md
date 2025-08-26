@@ -5,11 +5,11 @@
 ---
 
 ## ✅ Sprint Review
-## 📆 Fecha: `25/08/2025`
+## 📆 Fecha: `15/05/2025`
 
 ### 👥 Participantes:
-- **Scrum Master:** `Carlos Balbastro`
-- **Dev Team:** `Eric Heredia, Rubén Darío Bosque, Kiara Fernandez, Santiago Javier Nievas, Maximino Moyano`
+- **Scrum Master:** `Miranda, Franco Rodrigo`
+- **Dev Team:** `Bustos, Santiago Andres Roque`, `Heredia, Eric Victor Hugo`, `Ñañez, Nahir Nicolas`, `Ríos, Matías León Bordón`, `Vellio, Cristian Adrian`
 
 
 ### ✅ Historias completadas:
@@ -35,8 +35,8 @@
 ## 📆 Fecha: `22/05/2025`
 
 ### 👥 Participantes:
-- **Scrum Master:** `Carlos Balbastro`
-- **Dev Team:** `Eric Heredia, Rubén Darío Bosque, Kiara Fernandez, Santiago Javier Nievas, Maximino Moyano`
+- **Scrum Master:** `Miranda, Franco Rodrigo`
+- **Dev Team:** `Bustos, Santiago Andres Roque`, `Heredia, Eric Victor Hugo`, `Ñañez, Nahir Nicolas`, `Ríos, Matías León Bordón`, `Vellio, Cristian Adrian`
 
 ### ✅ ¿Qué salió bien?
 
