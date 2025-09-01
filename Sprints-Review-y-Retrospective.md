@@ -126,9 +126,9 @@
 ## 📆 Fecha: `24/08/2025`
 
 ### 👥 Participantes:
-- **Scrum Master:** `Miranda, Franco Rodrigo`
+- **Scrum Master:** `Vellio, Cristian Adrian`
 - **Product Owner:** `Rojas Corsico, Ivana`
-- **Dev Team:** `Bustos, Santiago Andres Roque`, `Heredia, Eric Victor Hugo`, `Ñañez, Nahir Nicolas`, `Ríos, Matías León Bordón`, `Vellio, Cristian Adrian`
+- **Dev Team:** `Bustos, Santiago Andres Roque`, `Heredia, Eric Victor Hugo`, `Ñañez, Nahir Nicolas`, `Ríos, Matías León Bordón`, `Miranda, Franco Rodrigo`
 
 
 ### ✅ Historias completadas:
