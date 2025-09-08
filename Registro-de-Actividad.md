@@ -54,6 +54,7 @@ Fecha | Actividad | Integrante/s | Participación Activa
 22 de agosto de 2025 | Daily 3 | Nahir Ñañez, Cristian Vellio, Franco Miranda, Eric Heredia | ✅
 23 de agosto de 2025 | Deploy Bienestar+ v0.0.0-alpha + Entrega documentación Evidencia 4 | Cristian Vellio | ✅
 26 de agosto de 2025 | Retro Sprint 3 | Todo el Equipo | ✅
+05 de septiembre de 2025 | Planning Sprint 4 | Todo el Equipo | ✅
 
 # 🗂️ Minutas de Dailys
 
