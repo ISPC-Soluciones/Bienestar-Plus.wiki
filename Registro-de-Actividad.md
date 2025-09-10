@@ -55,6 +55,7 @@ Fecha | Actividad | Integrante/s | Participación Activa
 23 de agosto de 2025 | Deploy Bienestar+ v0.0.0-alpha + Entrega documentación Evidencia 4 | Cristian Vellio | ✅
 26 de agosto de 2025 | Retro Sprint 3 | Todo el Equipo | ✅
 05 de septiembre de 2025 | Planning Sprint 4 | Todo el Equipo | ✅
+09 de septiembre de 2025 | Daily 1 | Todo el Equipo | ✅
 
 # 🗂️ Minutas de Dailys
 
@@ -119,3 +120,14 @@ Fecha | Actividad | Integrante/s | Participación Activa
 ## 🟢 Daily #3 - Viernes 22 de Agosto de 2025
 - **Asistentes**: Cristian Vellio, Nahir Ñañez, Eric Heredia, Franco Miranda 
 - **Impedimentos**: Ayuda con ruteo de Imágenes, y duplicado de componentes
+---
+
+## 🏃 Sprint 4
+
+## 🟢 Daily #1 - Martes 09 de Septiembre de 2025
+- **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia, Santiago Bustos, Matías Ríos  
+- **Impedimentos**: Ninguno
+
+---
+
+---
