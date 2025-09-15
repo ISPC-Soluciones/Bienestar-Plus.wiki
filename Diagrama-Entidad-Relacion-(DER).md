@@ -6,21 +6,21 @@ DIAGRAMA ENTIDAD RELACION :[DER](https://drive.google.com/file/d/1JhCnh019Dz84SK
 
 Tabla usuario
 
-id: UUID (Llave Primaria, autogenerada)
+id: UUID (Llave Primaria)
 
-nombre: VARCHAR(100) (No Nulo)
+nombre: VARCHAR(100) 
 
-email: VARCHAR(150) (Único, No Nulo)
+email: VARCHAR(150) 
 
-password: VARCHAR(200) (No Nulo)
+password: VARCHAR(200)
 
-rol: VARCHAR(50) (No Nulo)
+rol: VARCHAR(50) 
 
 Tabla perfil_salud
 
-id: UUID (Llave Primaria, autogenerada)
+id: UUID (Llave Primaria)
 
-usuario_id: UUID (Llave Foránea a usuario.id, No Nulo, con ON DELETE CASCADE)
+usuario_id: UUID (Llave Foránea )
 
 peso: FLOAT
 
@@ -36,7 +36,7 @@ composicionCorporal: VARCHAR(150)
 
 Tabla habito
 
-id: UUID (Llave Primaria, autogenerada)
+id: UUID (Llave Primaria)
 
 usuario_id: UUID (Llave Foránea a usuario.id, No Nulo, con ON DELETE CASCADE)
 
@@ -92,7 +92,7 @@ Tabla recurso_bienestar
 
 id: UUID (Llave Primaria, autogenerada)
 
-usuario_id: UUID (Llave Foránea a usuario.id, No Nulo, con ON DELETE CASCADE)
+usuario_id: UUID (Llave Foránea )
 
 titulo: VARCHAR(150)
 
