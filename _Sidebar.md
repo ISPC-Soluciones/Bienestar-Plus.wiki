@@ -12,7 +12,7 @@
 * [👤 Casos de Uso](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Casos-de-Uso)  
 * [📈 Diagrama de Clases ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Diagrama-de-Clases)
 * [📈 Diagrama de Paquetes y Clases ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Diagrama-de-Paquetes-y-Clases-del-Sistema)  
-* [📈 Diagrama Entidad Relacion ]()  
+* [📈 Diagrama Entidad Relacion ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Diagrama-Entidad-Relacion-(DER))  
 
 ## [🤹🏻Scrum: Ceremonias y Artefactos](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Scrum:-Ceremonias-y-Artefactos) 
 * [🧩 Historias de Usuario](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Historias-de-Usuario)  
