@@ -1,6 +1,105 @@
 DIAGRAMA ENTIDAD RELACION :[DER](https://drive.google.com/file/d/1JhCnh019Dz84SK29afZfn8fGsV-EbFYt/view)
 [BienestarPlus-DER (3).drawio](https://github.com/user-attachments/files/22325904/BienestarPlus-DER.3.drawio)
 
+# Diagrama relacional (logico)
+USUARIO:
+
+id (PK)
+
+nombre
+
+email
+
+password
+
+rol
+
+PERFIL_SALUD: relacion 1 a 1 con USUARIO. Un usuario tiene un perfil de salud.
+
+id (PK)
+
+usuario_id (FK)
+
+peso
+
+estatura
+
+genero
+
+fechaNacimiento
+
+imc
+
+composicionCorporal
+
+HABITO:  1 a N con USUARIO. Un usuario puede tener varios hábitos.
+
+id (PK)
+
+usuario_id (FK)
+
+nombre
+
+tipoHabito
+
+minutosHorasRepeticiones
+
+objetivoDeDiasPorSemana
+
+activo
+
+SEGUIMIENTO_HABITO:  relacion 1 a N con HABITO. Un hábito puede tener múltiples seguimientos.
+
+id (PK)
+
+habito_id (FK)
+
+fecha
+
+cumplido
+
+descripcion
+
+minutos
+
+veces
+
+horas
+
+NOTIFICACION:  relacion 1 a N con USUARIO. Un usuario puede recibir varias notificaciones.
+
+id (PK)
+
+usuario_id (FK)
+
+estado
+
+programadaPara
+
+RECOMENDACION:  relacion 1 a N con USUARIO. Un usuario puede tener varias recomendaciones.
+
+id (PK)
+
+usuario_id (FK)
+
+titulo
+
+descripcion
+
+RECURSO_BIENESTAR: relación 1 a N con USUARIO. Un usuario puede acceder a múltiples recursos.
+
+id (PK)
+
+usuario_id (FK)
+
+titulo
+
+descripcion
+
+tipoRecurso
+
+enlace
+
 
 # Diagrama Físico
 
