@@ -98,6 +98,8 @@ _titulo_
 _tipoRecurso_
 
 
+***
+
 
 # Diagrama Físico
 
@@ -197,6 +199,9 @@ descripcion: TEXT
 
 tipoRecurso: VARCHAR(100)
 
+
+
+***
 
 
 **ARCHIVO SCRIPT**: [script ql](https://drive.google.com/file/d/1yB0J3W6rDO1lkGnvAPc4yOQWlUOwP79r/view?usp=sharing)
