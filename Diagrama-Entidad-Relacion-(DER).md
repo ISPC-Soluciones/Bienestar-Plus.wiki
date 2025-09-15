@@ -4,101 +4,99 @@ DIAGRAMA ENTIDAD RELACION :[DER](https://drive.google.com/file/d/1JhCnh019Dz84SK
 ##  Diagrama relacional (logico)
 **USUARIO**:
 
-id (PK)
+_id (PK)_
 
-nombre
+_nombre_
 
-email
+_email_
 
-password
+_password_
 
-rol
+_rol_
 
 **PERFIL_SALUD**: relacion 1 a 1 con USUARIO. Un usuario tiene un perfil de salud.
 
-id (PK)
+_id (PK)_
 
-usuario_id (FK)
+_usuario_id (FK)_
 
-peso
+_peso_
 
-estatura
+_estatura_
 
-genero
+_genero_
 
-fechaNacimiento
+_fechaNacimiento_
 
-imc
+_imc_
 
-composicionCorporal
+_composicionCorporal_
 
 **HABITO**:  1 a N con USUARIO. Un usuario puede tener varios hábitos.
 
-id (PK)
+_id (PK)_
 
-usuario_id (FK)
+_usuario_id (FK)_
 
-nombre
+_nombre_
 
-tipoHabito
+_tipoHabito_
 
-minutosHorasRepeticiones
+_minutosHorasRepeticiones_
 
-objetivoDeDiasPorSemana
+_objetivoDeDiasPorSemana_
 
-activo
+_activo_
 
 **SEGUIMIENTO_HABITO**:  relacion 1 a N con HABITO. Un hábito puede tener múltiples seguimientos.
 
-id (PK)
+_id (PK)_
 
-habito_id (FK)
+_habito_id (FK)_
 
-fecha
+_fecha_
 
-cumplido
+_cumplido_
 
-descripcion
+_descripcion_
 
-minutos
+_minutos_
 
-veces
+_veces_
 
-horas
+_horas_
 
 **NOTIFICACION**:  relacion 1 a N con USUARIO. Un usuario puede recibir varias notificaciones.
 
-id (PK)
+_id (PK)_
 
-usuario_id (FK)
+_usuario_id (FK)_
 
-estado
+_estado_
 
-programadaPara
+_programadaPara_
 
 **RECOMENDACION**:  relacion 1 a N con USUARIO. Un usuario puede tener varias recomendaciones.
 
-id (PK)
+_id (PK)_
 
-usuario_id (FK)
+_usuario_id (FK)_
 
-titulo
+_titulo_
 
-descripcion
+_descripcion_
 
 **RECURSO_BIENESTAR**: relación 1 a N con USUARIO. Un usuario puede acceder a múltiples recursos.
 
-id (PK)
+_id (PK)_
 
-usuario_id (FK)
+_usuario_id (FK)_
 
-titulo
+_titulo_
+`_descripcion_
 
-descripcion
+_tipoRecurso_
 
-tipoRecurso
-
-enlace
 
 
 # Diagrama Físico
