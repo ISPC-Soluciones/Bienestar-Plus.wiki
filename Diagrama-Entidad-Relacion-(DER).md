@@ -2,7 +2,7 @@ DIAGRAMA ENTIDAD RELACION :[DER](https://drive.google.com/file/d/1JhCnh019Dz84SK
 
 
 ##  Diagrama relacional (logico)
-USUARIO:
+**USUARIO**:
 
 id (PK)
 
@@ -14,7 +14,7 @@ password
 
 rol
 
-PERFIL_SALUD: relacion 1 a 1 con USUARIO. Un usuario tiene un perfil de salud.
+**PERFIL_SALUD**: relacion 1 a 1 con USUARIO. Un usuario tiene un perfil de salud.
 
 id (PK)
 
@@ -32,7 +32,7 @@ imc
 
 composicionCorporal
 
-HABITO:  1 a N con USUARIO. Un usuario puede tener varios hábitos.
+**HABITO**:  1 a N con USUARIO. Un usuario puede tener varios hábitos.
 
 id (PK)
 
@@ -48,7 +48,7 @@ objetivoDeDiasPorSemana
 
 activo
 
-SEGUIMIENTO_HABITO:  relacion 1 a N con HABITO. Un hábito puede tener múltiples seguimientos.
+**SEGUIMIENTO_HABITO**:  relacion 1 a N con HABITO. Un hábito puede tener múltiples seguimientos.
 
 id (PK)
 
@@ -66,7 +66,7 @@ veces
 
 horas
 
-NOTIFICACION:  relacion 1 a N con USUARIO. Un usuario puede recibir varias notificaciones.
+**NOTIFICACION**:  relacion 1 a N con USUARIO. Un usuario puede recibir varias notificaciones.
 
 id (PK)
 
@@ -76,7 +76,7 @@ estado
 
 programadaPara
 
-RECOMENDACION:  relacion 1 a N con USUARIO. Un usuario puede tener varias recomendaciones.
+**RECOMENDACION**:  relacion 1 a N con USUARIO. Un usuario puede tener varias recomendaciones.
 
 id (PK)
 
@@ -86,7 +86,7 @@ titulo
 
 descripcion
 
-RECURSO_BIENESTAR: relación 1 a N con USUARIO. Un usuario puede acceder a múltiples recursos.
+**RECURSO_BIENESTAR**: relación 1 a N con USUARIO. Un usuario puede acceder a múltiples recursos.
 
 id (PK)
 
@@ -103,7 +103,7 @@ enlace
 
 # Diagrama Físico
 
-Tabla usuario
+**Tabla usuario**
 
 id: UUID (Llave Primaria)
 
@@ -115,7 +115,7 @@ password: VARCHAR(200)
 
 rol: VARCHAR(50) 
 
-Tabla perfil_salud
+**Tabla perfil_salud**
 
 id: UUID (Llave Primaria)
 
@@ -133,7 +133,7 @@ imc: FLOAT
 
 composicionCorporal: VARCHAR(150)
 
-Tabla habito
+**Tabla habito**
 
 id: UUID (Llave Primaria)
 
@@ -167,7 +167,7 @@ veces: INT
 
 horas: INT
 
-Tabla notificacion
+**Tabla notificacion**
 
 id: UUID (Llave Primaria, autogenerada)
 
@@ -187,7 +187,7 @@ titulo: VARCHAR(150)
 
 descripcion: TEXT
 
-Tabla recurso_bienestar
+**Tabla recurso_bienestar**
 
 id: UUID (Llave Primaria, autogenerada)
 
