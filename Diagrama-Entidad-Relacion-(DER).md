@@ -2,7 +2,7 @@ DIAGRAMA ENTIDAD RELACION :[DER](https://drive.google.com/file/d/1JhCnh019Dz84SK
 
 
 ##  Diagrama relacional (logico)
-**USUARIO**:
+### **USUARIO**:
 
 _id (PK)_
 
@@ -14,7 +14,7 @@ _password_
 
 _rol_
 
-**PERFIL_SALUD**: relacion 1 a 1 con USUARIO. Un usuario tiene un perfil de salud.
+### **PERFIL_SALUD**: relacion 1 a 1 con USUARIO. Un usuario tiene un perfil de salud.
 
 _id (PK)_
 
@@ -32,7 +32,7 @@ _imc_
 
 _composicionCorporal_
 
-**HABITO**:  1 a N con USUARIO. Un usuario puede tener varios hábitos.
+### **HABITO**:  1 a N con USUARIO. Un usuario puede tener varios hábitos.
 
 _id (PK)_
 
@@ -48,7 +48,7 @@ _objetivoDeDiasPorSemana_
 
 _activo_
 
-**SEGUIMIENTO_HABITO**:  relacion 1 a N con HABITO. Un hábito puede tener múltiples seguimientos.
+### **SEGUIMIENTO_HABITO**:  relacion 1 a N con HABITO. Un hábito puede tener múltiples seguimientos.
 
 _id (PK)_
 
@@ -66,7 +66,7 @@ _veces_
 
 _horas_
 
-**NOTIFICACION**:  relacion 1 a N con USUARIO. Un usuario puede recibir varias notificaciones.
+### **NOTIFICACION**:  relacion 1 a N con USUARIO. Un usuario puede recibir varias notificaciones.
 
 _id (PK)_
 
@@ -76,7 +76,7 @@ _estado_
 
 _programadaPara_
 
-**RECOMENDACION**:  relacion 1 a N con USUARIO. Un usuario puede tener varias recomendaciones.
+### **RECOMENDACION**:  relacion 1 a N con USUARIO. Un usuario puede tener varias recomendaciones.
 
 _id (PK)_
 
@@ -86,7 +86,7 @@ _titulo_
 
 _descripcion_
 
-**RECURSO_BIENESTAR**: relación 1 a N con USUARIO. Un usuario puede acceder a múltiples recursos.
+### **RECURSO_BIENESTAR**: relación 1 a N con USUARIO. Un usuario puede acceder a múltiples recursos.
 
 _id (PK)_
 
@@ -103,7 +103,7 @@ _tipoRecurso_
 
 # Diagrama Físico
 
-**Tabla usuario**
+### **Tabla usuario**
 
 id: UUID (Llave Primaria)
 
@@ -115,7 +115,7 @@ password: VARCHAR(200)
 
 rol: VARCHAR(50) 
 
-**Tabla perfil_salud**
+### **Tabla perfil_salud**
 
 id: UUID (Llave Primaria)
 
@@ -129,15 +129,15 @@ genero: VARCHAR(20)
 
 fechaNacimiento: DATE
 
-imc: FLOAT
+imC: FLOAT
 
 composicionCorporal: VARCHAR(150)
 
-**Tabla habito**
+### **Tabla habito**
 
 id: UUID (Llave Primaria)
 
-usuario_id: UUID (Llave Foránea a usuario.id, No Nulo, con ON DELETE CASCADE)
+usuario_id: UUID (Llave Foránea a usuario.id, No Nulo)
 
 nombre: VARCHAR(100) (No Nulo)
 
@@ -153,7 +153,7 @@ Tabla seguimiento_habito
 
 id: UUID (Llave Primaria, autogenerada)
 
-habito_id: UUID (Llave Foránea a habito.id, No Nulo, con ON DELETE CASCADE)
+habito_id: UUID (Llave Foránea a habito.id, No Nulo)
 
 fecha: DATE (No Nulo)
 
@@ -167,11 +167,11 @@ veces: INT
 
 horas: INT
 
-**Tabla notificacion**
+### **Tabla notificacion**
 
 id: UUID (Llave Primaria, autogenerada)
 
-usuario_id: UUID (Llave Foránea a usuario.id, No Nulo, con ON DELETE CASCADE)
+usuario_id: UUID (Llave Foránea a usuario.id, No Nulo
 
 estado: VARCHAR(50)
 
@@ -181,7 +181,7 @@ Tabla recomendacion
 
 id: UUID (Llave Primaria, autogenerada)
 
-usuario_id: UUID (Llave Foránea a usuario.id, No Nulo, con ON DELETE CASCADE)
+usuario_id: UUID (Llave Foránea a usuario.id, No Nulo)
 
 titulo: VARCHAR(150)
 
