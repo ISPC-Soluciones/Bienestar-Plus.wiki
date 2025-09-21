@@ -199,7 +199,6 @@
 | #TK38 | Integración Formulario Registro con API                                       | ALTA     | Completada |
 | #TK39 | Corregir colores de los inputs en validación                             | ALTA | Completada |
 | #TK47 | Servicio Login                             | ALTA | Completada |
-| #TK16 | Formulario de inicio de Sesion                             | ALTA | Completada |
 | #TK46 | Navegacion Post-Login                             | ALTA | Completada |
 | #TK43 | Servicio Perfil (API)                             | ALTA | Completada |
 | #TK44 | Renderizado Perfil                             | ALTA | Completada |
