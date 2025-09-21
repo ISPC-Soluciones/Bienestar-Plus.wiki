@@ -174,3 +174,62 @@
 - Planificación temprana entre el equipo para los horarios de las reuniones.
 - Organización Individual.
 - Ayudarnos mutuamente en caso de tener dificultades.
+
+## 📅 Sprint: `Sprint N°4`
+
+---
+
+## ✅ Sprint Review
+## 📆 Fecha: `17/09/2025`
+
+### 👥 Participantes:
+- **Scrum Master:** `Vellio, Cristian Adrian`
+- **Product Owner:** `Rojas Corsico, Ivana`
+- **Dev Team:** `Bustos, Santiago Andres Roque`, `Heredia, Eric Victor Hugo`, `Ñañez, Nahir Nicolas`, `Ríos, Matías León Bordón`, `Miranda, Franco Rodrigo`
+
+
+### ✅ Historias completadas:
+
+| ID   | Historia de Usuario                                                                                                             | Prioridad | Estado    |
+|------|----------------------------------------------------------------------------------------------------------------------------------|-----------|-----------|
+| #TK17  | Renderizado Notificaciones                            | ALTA      | Completada |
+| #TK16 | Servicio Notificaciones                                                        | ALTA      | Completada |
+| #TK37| Servicio Registro      | ALTA      | Completada |
+| #TK40 | Ajuste de Datos Requeridos                                         | ALTA     | Completada |
+| #TK38 | Integración Formulario Registro con API                                       | ALTA     | Completada |
+| #TK39 | Corregir colores de los inputs en validación                             | ALTA | Completada |
+| #TK47 | Servicio Login                             | ALTA | Completada |
+| #TK16 | Formulario de inicio de Sesion                             | ALTA | Completada |
+| #TK46 | Navegacion Post-Login                             | ALTA | Completada |
+| #TK43 | Servicio Perfil (API)                             | ALTA | Completada |
+| #TK44 | Renderizado Perfil                             | ALTA | Completada |
+| #TK50 | Renderizado CRUD                            | ALTA | Completada |
+| #TK42 | Servicio Crear Habito                            | ALTA | Completada |
+| #TK41 | Servicio Listar Habito                             | ALTA | Completada |
+| #TK49 | Servicio Eliminar Habito                             | ALTA | Completada |
+| #TK48 | Servicio Editar Habito                             | ALTA | Completada |
+| #TK45 | Test Integracion CRUD                             | ALTA | Completada |
+
+
+
+## 🔄 Sprint Retrospective
+
+- Para visualizar el documento visita [aquí](https://ideaboardz.com/for/Retrospectiva%20Sprint%203/5623916)
+
+## 📆 Fecha: `//2025`
+
+### 👥 Participantes:
+- **Scrum Master:** `Vellio, Cristian Adrian`
+- **Dev Team:** `Bustos, Santiago Andres Roque`, `Heredia, Eric Victor Hugo`, `Ñañez, Nahir Nicolas`, `Ríos, Matías León Bordón`, `Miranda, Franco Rodrigo`
+
+### ✅ ¿Qué salió bien?
+
+- .
+
+### 🚀 ¿Qué podemos mejorar?
+
+- .
+
+### 🧠 Acciones para el próximo sprint:
+
+- .
