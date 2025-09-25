@@ -25,6 +25,9 @@ Diferentes casos de uso demtro de la app Bienestar Plus.
 Diagrama de Clases para la aplicacion BienestarPlus.
 
 - [📈 Diagrama de Paquetes y Clases ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/%F0%9F%93%88-Diagrama-de-Paquetes-y-Clases-del-Sistema)  
-Diagrama de Paquetes y Clases para la aplicacion BienestarPlus.
+Diagrama de Paquetes y Clases para la aplicación BienestarPlus.
+
+- [📈 DER ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Diagrama-Entidad-Relacion-(DER))  
+Diagrama de Entidad Relacion para la aplicacion BienestarPlus.
 
 El objetivo de esta sección es que los diagramas sirvan como una referencia viva y actualizada que facilite el diseño, la implementación y el mantenimiento de nuestro sistema.
