@@ -39,8 +39,10 @@ El Diagrama Conceptual es el punto de partida y la fuente de verdad para los mod
 1. De Conceptual a Lógico: El modelo conceptual se traduce en el modelo lógico, donde las entidades abstractas se refinan en tablas con claves primarias y foráneas bien definidas.
 
 2. De Lógico a Físico: El modelo lógico se traduce finalmente en el modelo físico, incorporando los detalles del SGBD específico.
-
-<h3> Bienestar Plus </h3>
+<br>
+<br>
+<h3 align="center"> Bienestar Plus </h3>
+<br>
 
 El modelo se basa en cinco entidades clave que representan los pilares de la aplicación y están todas ligadas directamente a la entidad central.
 
