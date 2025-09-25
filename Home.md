@@ -16,7 +16,7 @@ Especificación completa de requisitos de software del proyecto BienestarPlus.
 - [🌊 Workflow](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Workflow)  
 Guía de Workflow de Bienestar Plus: De la Idea a la Implementación.
 
-- [📈 Diseño del Software ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Dise%C3%B1o-del-Software)  
+- [📈 Modelado y Diseño del Software ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Modelado-y-Dise%C3%B1o)  
 Guía de Diagramas para Bienestar Plus: Un Lenguaje Visual para la Arquitectura del Sistema.
 
 - [🤹🏻Scrum: Ceremonias y Artefactos](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Scrum:-Ceremonias-y-Artefactos)  
