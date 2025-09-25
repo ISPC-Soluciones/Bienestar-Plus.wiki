@@ -141,7 +141,19 @@ A diferencia del modelo lógico, que se centra en las reglas de negocio y las es
 | Detalles Técnicos | Solo se definen las claves y restricciones de negocio. | Se definen los Tipos de Datos (ej. <code>VARCHAR(50)</code>, <code>INT</code>, <code>BOOLEAN</code>), Índices y Estrategias de Almacenamiento. |
 | Optimización | Se enfoca en la Normalización (reducir redundancia). | Puede incluir Desnormalización para mejorar el rendimiento de las consultas. |
 
-A
+<h3> Componentes Específicos </h3>
+
+En el Diagrama Físico, los elementos del modelo lógico se refinan con la información técnica:
+
+1. **Tablas y Columnas**: Se definen los nombres exactos de las tablas y sus columnas según las convenciones de nombramiento del SGBD (por ejemplo, el uso de mayúsculas/minúsculas y la gestión de espacios).
+
+2. **Tipos de Datos**: Se asigna un tipo de dato preciso a cada columna (ej. un atributo "Edad" en el lógico se convierte en un <code>INT</code> en el físico; un atributo "Nombre" se convierte en un <code>VARCHAR(100)</code>).
+
+3. **Índices**: Se especifican los índices (además de las claves primarias) para acelerar la búsqueda y recuperación de datos.
+
+4. **Vistas, Procedimientos y Triggers**: Se pueden incluir detalles sobre otros objetos de la base de datos necesarios para la implementación.
+
+5. **Particiones**: En bases de datos muy grandes, se puede definir cómo se distribuirán físicamente las tablas en el disco.
 
 
 ### **Tabla usuario**
