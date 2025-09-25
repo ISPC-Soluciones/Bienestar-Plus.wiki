@@ -33,10 +33,13 @@ Esta Definition of Done representa los criterios mínimos que **toda tarea (issu
 - [ ] No se dejaron `console.log` innecesarios.
 - [ ] El código no presenta vulnerabilidades básicas (ej. validaciones mínimas, manejo de errores).
 
-### 🔐 Backend/API (cuando esté implementado)
-- [ ] La API responde correctamente con los datos esperados.
-- [ ] Se validan entradas/salidas y se maneja el control de errores.
-- [ ] Se garantiza seguridad básica (auth, CORS, sanitización de inputs).
+### 🔐 Backend/API (Django/Django DRF)
+- [ ] Modelos y Migraciones: Los modelos están correctamente definidos en <code>models.py</code> y las migraciones (<code>makemigrations</code>) han sido creadas y aplicadas (<code>migrate</code>) sin errores.
+- [ ] Serialización de Datos: Los serializadores (<code>serializers.py</code>) están correctamente definidos para mapear modelos a representaciones JSON.
+- [ ] API Responde Correctamente: La API responde con los códigos de estado HTTP correctos (<code>200 OK</code>, <code>201 Created</code>, <code>400 Bad Request</code>, <code>404 Not Found</code>, etc.).
+- [ ] Validación de Entradas: Se implementó validación en los serializadores para asegurar que los datos recibidos son correctos.
+- [ ] Seguridad: Se han implementado las clases de autenticación y permisos (<code>authentication_classes</code>, <code>permission_classes</code>) necesarias para proteger los endpoints. (SI y SOLO SI se llega a SEGURIDAD)
+- [ ] Control de Errores: Se manejan los errores de forma adecuada, devolviendo mensajes claros en las respuestas de la API.
 
 ---
 
