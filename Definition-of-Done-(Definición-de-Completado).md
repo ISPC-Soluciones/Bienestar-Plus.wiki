@@ -40,6 +40,7 @@ Esta Definition of Done representa los criterios mínimos que **toda tarea (issu
 - [ ] Validación de Entradas: Se implementó validación en los serializadores para asegurar que los datos recibidos son correctos.
 - [ ] Seguridad: Se han implementado las clases de autenticación y permisos (<code>authentication_classes</code>, <code>permission_classes</code>) necesarias para proteger los endpoints. (SI y SOLO SI se llega a SEGURIDAD)
 - [ ] Control de Errores: Se manejan los errores de forma adecuada, devolviendo mensajes claros en las respuestas de la API.
+- [ ] Documentación: Si se ha añadido un nuevo endpoint, se ha documentado su uso.
 
 ---
 
