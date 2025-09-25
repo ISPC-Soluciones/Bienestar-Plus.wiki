@@ -215,7 +215,7 @@
 
 - Para visualizar el documento visita [aquí](https://ideaboardz.com/for/Retrospectiva%20Sprint%204/5643756)
 
-## 📆 Fecha: `//2025`
+## 📆 Fecha: `24/09/2025`
 
 ### 👥 Participantes:
 - **Scrum Master:** `Vellio, Cristian Adrian`
