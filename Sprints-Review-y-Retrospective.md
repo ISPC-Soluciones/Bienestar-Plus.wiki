@@ -223,12 +223,38 @@
 
 ### ✅ ¿Qué salió bien?
 
-- .
+- Tiempo de Entrega, dentro de los limites.
+
+- La estimación de las tareas fue correcta.
+
+- Se realizaron API de prueba de manera exitosa con Json Server (Frontend).
+
+- Entrega en tiempo y forma.
+
+- Comunicación efectiva entre las partes.
 
 ### 🚀 ¿Qué podemos mejorar?
 
-- .
+- Organización para las reuniones del Equipo.
+
+- Dailys que demuestren progreso real en el trabajo en las ramas individuales.
+
+- Comunicar si algun compañero tiene dificultades.
+
+- Entregar con más tiempo.
+
+- Entregar con más tiempo para probar todo.
+
+- Hacer un testing con más tiempo para corregir errores.
 
 ### 🧠 Acciones para el próximo sprint:
 
-- .
+- Establecer un periodo de Verificacion-Revision-Correcciones previo a la Entrega no menor de 6 días.
+
+- Revisiones  de los compañeros antes del merge a main.
+
+- Organización Individual.
+
+- Organizarse y empezar desde el inicio.
+
+- Organización con tiempos.
