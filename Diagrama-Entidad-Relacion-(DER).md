@@ -1,5 +1,38 @@
 DIAGRAMA ENTIDAD RELACION :[DER](https://drive.google.com/file/d/1JhCnh019Dz84SK29afZfn8fGsV-EbFYt/view)[BienestarPlus-DER (3).drawio](https://github.com/user-attachments/files/22325904/BienestarPlus-DER.3.drawio)**
 
+<h2> 💭 Diagrama Conceptual </h2>
+
+El Modelo Conceptual se enfoca en "qué" necesita almacenar la empresa o el sistema, en lugar de en "cómo" se almacenará.
+
+Su objetivo principal es describir la realidad del negocio, identificando los conceptos clave (entidades) y cómo se relacionan entre sí, sin hacer referencia a ningún detalle técnico de implementación.
+
+<h3> Características Clave </h3> 
+
+1. **Visión de Alto Nivel**: Es la vista más simplificada y abstracta de los datos. Se utiliza para establecer el alcance, los conceptos principales y las reglas de negocio, siendo una herramienta de comunicación esencial entre analistas de negocio, usuarios y diseñadores de bases de datos.
+
+2. **Independencia Total**: Es completamente independiente de la tecnología (no le importa si será SQL, NoSQL, etc.) y del SGBD que se utilizará.
+
+3. **Componentes Fundamentales**: Sus elementos principales son los bloques de construcción básicos que capturan los requisitos del negocio:
+
+* Entidades: Objetos o conceptos del mundo real (ej. <code>Cliente</code>, <code>Producto</code>, <code>Pedido</code>). Se representan con rectángulos.
+
+* Relaciones: Asociaciones significativas entre las entidades (ej. un <code>Cliente</code> realiza un <code>Pedido</code>). Se representan con rombos (en la notación de Chen, la notación más común para el DER conceptual).
+
+* Atributos: Las propiedades clave que describen una entidad o una relación (ej. <code>Nombre</code> del cliente, <code>Fecha</code> del pedido). No necesariamente se especifican todos los atributos, sino solo los más relevantes.
+
+* Cardinalidad: Describe cuántas instancias de una entidad se relacionan con cuántas instancias de otra (ej. 1 a Muchos, Muchos a Muchos).
+
+<h3> El Rol en el Modelado de Datos </h3>
+
+El Diagrama Conceptual es el punto de partida y la fuente de verdad para los modelos posteriores:
+
+1. De Conceptual a Lógico: El modelo conceptual se traduce en el modelo lógico, donde las entidades abstractas se refinan en tablas con claves primarias y foráneas bien definidas.
+
+2. De Lógico a Físico: El modelo lógico se traduce finalmente en el modelo físico, incorporando los detalles del SGBD específico.
+
+<h3> Bienestar Plus </h3>
+
+
 
 <h2>  🧠 Diagrama relacional (lógico) </h2>
 
