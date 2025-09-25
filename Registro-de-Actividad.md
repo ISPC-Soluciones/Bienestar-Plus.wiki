@@ -145,7 +145,7 @@ Fecha | Actividad | Integrante/s | Participación Activa
 
 ## 🟢 Planning #0 - Lunes 22 de Septiembre de 2025
 - **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia, Santiago Bustos, Matías Ríos  
-- **Impedimentos**: Ninguno
+- **Impedimentos**: Merge faltante de rama dev individual a Develop --> Main
 
 ---
 
