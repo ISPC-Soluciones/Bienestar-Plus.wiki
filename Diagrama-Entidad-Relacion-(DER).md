@@ -71,7 +71,7 @@ Todas las relaciones en nuestro esquema son de dependencia directa con la entida
 
 <br>
 <div>
-<img src="https://github.com/user-attachments/assets/5f7dfbc9-9253-4b42-8479-2506e89e75d4" alt="Diagrama Simplificado Bienestar Plus" width="400" height="400">
+<img src="https://github.com/user-attachments/assets/5f7dfbc9-9253-4b42-8479-2506e89e75d4" alt="Diagrama Simplificado Bienestar Plus" width="300" height="300">
 </div>
 <br>
 
