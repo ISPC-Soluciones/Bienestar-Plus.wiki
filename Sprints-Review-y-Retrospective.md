@@ -213,7 +213,7 @@
 
 ## 🔄 Sprint Retrospective
 
-- Para visualizar el documento visita [aquí](https://ideaboardz.com/for/Retrospectiva%20Sprint%203/5623916)
+- Para visualizar el documento visita [aquí](https://ideaboardz.com/for/Retrospectiva%20Sprint%204/5643756)
 
 ## 📆 Fecha: `//2025`
 
