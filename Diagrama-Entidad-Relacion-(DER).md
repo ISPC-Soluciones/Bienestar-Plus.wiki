@@ -1,4 +1,14 @@
-DIAGRAMA ENTIDAD RELACION :[DER](https://drive.google.com/file/d/1JhCnh019Dz84SK29afZfn8fGsV-EbFYt/view)[BienestarPlus-DER (3).drawio](https://github.com/user-attachments/files/22325904/BienestarPlus-DER.3.drawio)**
+<h2 align="center"> 📈 Diagrama de Entidad Relación <h2/>
+
+- Para visualizar el Diagrama en **Draw.io** haga click [aquí](https://drive.google.com/file/d/1JhCnh019Dz84SK29afZfn8fGsV-EbFYt/view) 
+<br>
+<div align="center">
+<img src="https://github.com/user-attachments/assets/05da9a66-0468-4c5d-93d2-87fae6ffcd3a" alt="Diagrama DER Bienestar Plus" width="800" height="500">
+</div>
+<br>
+
+<br>
+<br>
 
 <h2> 💭 Diagrama Conceptual </h2>
 
@@ -32,6 +42,36 @@ El Diagrama Conceptual es el punto de partida y la fuente de verdad para los mod
 
 <h3> Bienestar Plus </h3>
 
+El modelo se basa en cinco entidades clave que representan los pilares de la aplicación y están todas ligadas directamente a la entidad central.
+
+**1. Entidades Principales**
+
+| Entidad | Descripción Conceptual |
+|---------|------------------------|
+| Usuario | La entidad central del sistema. Representa a la persona que usa la aplicación y a la que pertenecen todos los demás datos. |
+| Perfil Salud | Almacena los datos biométricos y de estado físico del usuario (peso, altura, género, IMC). |
+| Recurso | 	Contenido externo o interno (enlaces, artículos, videos) que se le proporciona al usuario para su bienestar. |
+| Recomendación | Consejos personalizados o mensajes dirigidos a un usuario específico. |
+| Notificación | Mensajes de alerta o información del sistema dirigidos al usuario. |
+
+**2. Relaciones Conceptuales (Altas)**
+
+Todas las relaciones en nuestro esquema son de dependencia directa con la entidad Usuario.
+
+| Relación | Tipo | Justificación |
+|----------|------|---------------|
+| Usuario → Perfil Salud | Uno a Uno (1:1) | Un <code>Usuario</code> tiene un único <code>Perfil Salud</code>. |
+| Usuario → Recurso | Uno a Muchos (1:N) | Un <code>Usuario</code> puede acceder a Muchos <code>Recursos</code>. |
+| Usuario → Recomendación | Uno a Muchos (1:N) | Un <code>Usuario</code> puede recibir Muchas <code>Recomendaciones</code>.|
+| Usuario → Notificación | Uno a Muchos (1:N) | Un <code>Usuario</code> puede tener Muchas <code>Notificaciones</code> pendientes o leídas.|
+
+<h3> Diagrama Conceptual Simplificado </h3>
+
+<br>
+<div>
+<img src="https://github.com/user-attachments/assets/5f7dfbc9-9253-4b42-8479-2506e89e75d4" alt="Diagrama Simplificado Bienestar Plus" width="400" height="400">
+</div>
+<br>
 
 
 <h2>  🧠 Diagrama relacional (lógico) </h2>
