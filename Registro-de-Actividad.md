@@ -57,6 +57,8 @@ Fecha | Actividad | Integrante/s | Participación Activa
 05 de septiembre de 2025 | Planning Sprint 4 | Todo el Equipo | ✅
 09 de septiembre de 2025 | Daily 1 | Todo el Equipo | ✅
 12 de septiembre de 2025 | Daily 2 | Todo el Equipo | ✅
+22 de septiembre de 2025 | Retro Sprint 4 | Todo el Equipo | ✅
+23 de septiembre de 2025 | Planning Sprint 5 | Todo el Equipo | ✅
 
 # 🗂️ Minutas de Dailys
 
@@ -133,6 +135,15 @@ Fecha | Actividad | Integrante/s | Participación Activa
 
 ---
 ## 🟢 Daily #2 - Viernes 12 de Septiembre de 2025
+- **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia, Santiago Bustos, Matías Ríos  
+- **Impedimentos**: Ninguno
+
+---
+
+---
+## 🏃 Sprint 5
+
+## 🟢 Planning #0 - Lunes 22 de Septiembre de 2025
 - **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia, Santiago Bustos, Matías Ríos  
 - **Impedimentos**: Ninguno
 
