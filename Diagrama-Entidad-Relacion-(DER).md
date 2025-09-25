@@ -1,7 +1,30 @@
 DIAGRAMA ENTIDAD RELACION :[DER](https://drive.google.com/file/d/1JhCnh019Dz84SK29afZfn8fGsV-EbFYt/view)[BienestarPlus-DER (3).drawio](https://github.com/user-attachments/files/22325904/BienestarPlus-DER.3.drawio)**
 
 
-##  Diagrama relacional (logico)
+<h2>  🧠 Diagrama relacional (lógico) </h2>
+
+El diagrama lógico actúa como un puente entre la descripción de alto nivel de los datos (el Modelo Conceptual, que es el DER original) y la implementación técnica final (el Modelo Físico).
+
+1. **Independencia Tecnológica**: Describe los datos con el mayor detalle posible, pero sin vincularse a un Sistema Gestor de Base de Datos (SGBD) específico (como MySQL, Oracle o PostgreSQL). No incluye detalles de implementación específicos de la tecnología.
+
+2. **Estructura Detallada**: Define elementos clave necesarios para un diseño de base de datos relacional:
+
+* Entidades (que en un modelo relacional se transforman en Tablas).
+
+* Atributos (que se convierten en Columnas de las tablas), incluyendo la especificación de todos los atributos para cada entidad.
+
+* Claves Primarias para cada entidad.
+
+* Claves Foráneas para establecer las relaciones entre las entidades (tablas).
+
+* Relaciones entre las entidades, incluyendo la cardinalidad (uno a uno, uno a muchos, muchos a muchos) y las restricciones de nulidad (si un atributo puede ser nulo o no).
+
+3. Refinamiento del Modelo Conceptual: Toma las entidades y relaciones identificadas en el modelo conceptual y las refina, eliminando ambigüedades y preparando la estructura para ser traducida a un esquema de base de datos. En esta fase, a menudo se aplica la normalización para reducir la redundancia de datos.
+
+4. Enfoque en las Reglas de Negocio: Se utiliza para visualizar los flujos de información y las interconexiones de los objetos de datos, asegurando que el diseño cumpla con todas las reglas de negocio establecidas.
+
+
+
 ### **USUARIO**:
 
 _id (PK)_
@@ -100,8 +123,26 @@ _tipoRecurso_
 
 ***
 
+<h2> 💻 Diagrama Físico </h2>
 
-# Diagrama Físico
+El Diagrama Físico transforma el modelo lógico (que es independiente de la tecnología) en un esquema de base de datos concreto y ejecutable. Este modelo incluye todas las especificaciones necesarias para crear la base de datos real en un entorno de software particular (como MySQL, SQL Server, Oracle, etc.).
+
+Es el modelo utilizado directamente por los desarrolladores y administradores de bases de datos (DBAs) para la implementación final.
+
+<h3> Elementos y Características Clave </h3>
+
+A diferencia del modelo lógico, que se centra en las reglas de negocio y las estructuras relacionales, el modelo físico se centra en los detalles técnicos y el rendimiento.
+
+| Característica | M. Lógico | M. Fisico |
+|-------------|-----------|--------------|
+| Dependencia | Independiente del SGBD (Sistema Gestor de Base de Datos). | Dependiente del SGBD. |
+| Entidades/Tablas | 	Entidades y Relaciones (conceptuales). | Tablas con nombres que cumplen las restricciones del SGBD. |
+| Atributos/Columnas | Atributos. | Columnas con nombres que respetan la sintaxis (ej. se usan guiones bajos <code>_</code> en lugar de espacios, como <code>fecha_nacimiento</code>). |
+| Detalles Técnicos | Solo se definen las claves y restricciones de negocio. | Se definen los Tipos de Datos (ej. <code>VARCHAR(50)</code>, <code>INT</code>, <code>BOOLEAN</code>), Índices y Estrategias de Almacenamiento. |
+| Optimización | Se enfoca en la Normalización (reducir redundancia). | Puede incluir Desnormalización para mejorar el rendimiento de las consultas. |
+
+A
+
 
 ### **Tabla usuario**
 
