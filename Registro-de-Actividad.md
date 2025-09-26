@@ -151,3 +151,12 @@ Fecha | Actividad | Integrante/s | Participación Activa
 ---
 
 ---
+## 🏃 Sprint 5
+
+## 🟢 Daily #1 - Viernes 29 de Septiembre de 2025
+- **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia, Santiago Bustos, Matías Ríos  
+- **Impedimentos**: Ninguno
+
+---
+
+---
