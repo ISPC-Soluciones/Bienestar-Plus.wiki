@@ -59,6 +59,7 @@ Fecha | Actividad | Integrante/s | Participación Activa
 12 de septiembre de 2025 | Daily 2 | Todo el Equipo | ✅
 22 de septiembre de 2025 | Retro Sprint 4 | Todo el Equipo | ✅
 23 de septiembre de 2025 | Planning Sprint 5 | Todo el Equipo | ✅
+26 de septiembre de 2025 | Daily 1 | Todo el Equipo | ✅
 
 # 🗂️ Minutas de Dailys
 
