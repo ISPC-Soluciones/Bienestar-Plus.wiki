@@ -1,6 +1,6 @@
 <h2 align="center"> 📈 Diagrama de Entidad Relación <h2/>
 
-- Para visualizar el Diagrama en **Draw.io** haga click [aquí](https://drive.google.com/file/d/1JhCnh019Dz84SK29afZfn8fGsV-EbFYt/view) 
+- Para visualizar el Diagrama en **Draw.io** haga click [aquí](https://app.diagrams.net/#G1JhCnh019Dz84SK29afZfn8fGsV-EbFYt#%7B%22pageId%22%3A%22hIC15rWyIWTKWZVdJYnW%22%7D) 
 <br>
 <div align="center">
 <img src="https://github.com/user-attachments/assets/05da9a66-0468-4c5d-93d2-87fae6ffcd3a" alt="Diagrama DER Bienestar Plus" width="800" height="500">
