@@ -61,6 +61,7 @@ Fecha | Actividad | Integrante/s | Participación Activa
 23 de septiembre de 2025 | Planning Sprint 5 | Todo el Equipo | ✅
 27 de septiembre de 2025 | Daily 1 | Todo el Equipo | ✅
 30 de septiembre de 2025 | Daily 2 | Nahir Ñañez, Cristian Vellio | ✅
+03 de octubre de 2025 | Daily 3 | Todo el Equipo | ✅
 
 # 🗂️ Minutas de Dailys
 
@@ -164,6 +165,14 @@ Fecha | Actividad | Integrante/s | Participación Activa
 ## 🟢 Daily #2 - Martes 30 de Septiembre de 2025
 - **Asistentes**: Cristian Vellio, Nahir Ñañez 
 - **Impedimentos**: Acceso a Vista de la BD por parte de los miembros del equipo de desarrollo
+
+---
+
+---
+
+## 🟢 Daily #3 - Viernes 03 de Octubre de 2025
+- **Asistentes**: Cristian Vellio, Nahir Ñañez, Eric Heredia, Santiago Bustos, Matías Ríos  
+- **Impedimentos**: Invitaciones expiradas para la visualización del Schema de la BD.
 
 ---
 
