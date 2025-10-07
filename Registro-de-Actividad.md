@@ -62,6 +62,7 @@ Fecha | Actividad | Integrante/s | Participación Activa
 27 de septiembre de 2025 | Daily 1 | Todo el Equipo | ✅
 30 de septiembre de 2025 | Daily 2 | Nahir Ñañez, Cristian Vellio | ✅
 03 de octubre de 2025 | Daily 3 | Todo el Equipo | ✅
+07 de octubre de 2025 | Daily 4 | Nahir Ñañez, Cristian Vellio, Santiago Bustos, Eric Heredia | ✅
 
 # 🗂️ Minutas de Dailys
 
@@ -173,6 +174,14 @@ Fecha | Actividad | Integrante/s | Participación Activa
 ## 🟢 Daily #3 - Viernes 03 de Octubre de 2025
 - **Asistentes**: Cristian Vellio, Nahir Ñañez, Eric Heredia, Santiago Bustos, Matías Ríos  
 - **Impedimentos**: Invitaciones expiradas para la visualización del Schema de la BD.
+
+---
+
+---
+
+## 🟢 Daily #4 - Martes 07 de Octubre de 2025
+- **Asistentes**: Cristian Vellio, Nahir Ñañez, Eric Heredia, Santiago Bustos  
+- **Impedimentos**: Baja de un miembro del Dev Team Matias Rios.
 
 ---
 
