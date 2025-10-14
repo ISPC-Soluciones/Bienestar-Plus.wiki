@@ -63,6 +63,7 @@ Fecha | Actividad | Integrante/s | Participación Activa
 30 de septiembre de 2025 | Daily 2 | Nahir Ñañez, Cristian Vellio | ✅
 03 de octubre de 2025 | Daily 3 | Todo el Equipo | ✅
 07 de octubre de 2025 | Daily 4 | Nahir Ñañez, Cristian Vellio, Santiago Bustos, Eric Heredia | ✅
+13 de octubre de 2025 | Daily 5 | Nahir Ñañez, Cristian Vellio, Franco Miranda, Matias Rios | ✅
 
 # 🗂️ Minutas de Dailys
 
@@ -180,6 +181,13 @@ Fecha | Actividad | Integrante/s | Participación Activa
 ---
 
 ## 🟢 Daily #4 - Martes 07 de Octubre de 2025
+- **Asistentes**: Cristian Vellio, Nahir Ñañez, Eric Heredia, Santiago Bustos  
+- **Impedimentos**: Baja de un miembro del Dev Team Matias Rios.
+
+---
+
+---
+## 🟢 Daily #5 - Lunes 13 de Octubre de 2025
 - **Asistentes**: Cristian Vellio, Nahir Ñañez, Eric Heredia, Santiago Bustos  
 - **Impedimentos**: Baja de un miembro del Dev Team Matias Rios.
 
