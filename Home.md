@@ -10,8 +10,8 @@ Nuestra misión es brindar a los usuarios una plataforma intuitiva, accesible y 
 
 ## 📚 Secciones de la Wiki
 
-- [📄 Documento IEEE 830](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/documento-IEE830)  
-Especificación completa de requisitos de software del proyecto BienestarPlus.
+- [📑 Requerimientos del Software](hhttps://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/%F0%9F%93%91-Requerimientos-del-Software)  
+Especificación completa de requerimientos de software del proyecto BienestarPlus.
 
 - [🌊 Workflow](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Workflow)  
 Guía de Workflow de Bienestar Plus: De la Idea a la Implementación.
