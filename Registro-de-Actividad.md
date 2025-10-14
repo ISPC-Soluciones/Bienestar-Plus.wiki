@@ -182,14 +182,14 @@ Fecha | Actividad | Integrante/s | Participación Activa
 
 ## 🟢 Daily #4 - Martes 07 de Octubre de 2025
 - **Asistentes**: Cristian Vellio, Nahir Ñañez, Eric Heredia, Santiago Bustos  
-- **Impedimentos**: Baja de un miembro del Dev Team Matias Rios.
+- **Impedimentos**: Ninguno.
 
 ---
 
 ---
 ## 🟢 Daily #5 - Lunes 13 de Octubre de 2025
 - **Asistentes**: Cristian Vellio, Nahir Ñañez, Eric Heredia, Santiago Bustos  
-- **Impedimentos**: Baja de un miembro del Dev Team Matias Rios.
+- **Impedimentos**: Organización.
 
 ---
 
