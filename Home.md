@@ -10,11 +10,11 @@ Nuestra misión es brindar a los usuarios una plataforma intuitiva, accesible y 
 
 ## 📚 Secciones de la Wiki
 
-- [📑 Requerimientos del Software](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/%F0%9F%93%91-Requerimientos-del-Software) <br> 
-Especificación completa de requerimientos de software del proyecto BienestarPlus.
-
 - [🌊 Workflow](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Workflow)  
 Guía de Workflow de Bienestar Plus: De la Idea a la Implementación.
+
+- [📑 Requerimientos del Software](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/%F0%9F%93%91-Requerimientos-del-Software) <br> 
+Especificación completa de requerimientos de software del proyecto BienestarPlus.
 
 - [📈 Modelado y Diseño del Software ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Modelado-y-Dise%C3%B1o)  
 Guía de Diagramas para Bienestar Plus: Un Lenguaje Visual para la Arquitectura del Sistema.
