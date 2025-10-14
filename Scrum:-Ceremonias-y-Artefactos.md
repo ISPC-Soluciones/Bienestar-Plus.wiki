@@ -7,7 +7,7 @@ En las siguientes secciones, exploraremos los elementos clave que nos permiten t
 - [🏃 Sprints Reviews y Retrospectives](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Sprints-Review-y-Retrospective)  
 Documentación sobre las presentaciones con el PO y la retrospectiva de los Sprints del equipo.
 
-- [📝 Sprints Backlog](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Sprints-Backlog)  
+* [📝 Registro de Actividad](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Registro-de-Actividad)  
 Cronograma de actividades, reuniones, decisiones y avances del equipo de trabajo, durante cada Sprint.
 
 Nuestro objetivo es mantener un proceso claro y transparente que nos permita entregar valor de forma constante a nuestros usuarios.
