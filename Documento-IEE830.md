@@ -123,10 +123,12 @@ Este documento especifica los requisitos del sistema **BienestarPlus**, orientad
 
 ## 2.3 Restricciones
 
-- La aplicación será exclusivamente web y requerirá conexión a Internet.
-- Compatible con navegadores modernos (Chrome, Firefox, Edge).
-- Se utilizarán tecnologías como HTML, CSS, JavaScript, y posiblemente Angular.
-- No se incluirán bases de datos, autenticación segura ni cálculos en tiempo real en esta versión inicial.
+* El sistema estará disponible únicamente como una aplicación web, por lo que requiere acceso a Internet para su uso. No se contempla el desarrollo de una versión de escritorio o móvil nativa en esta etapa.
+* El diseño debe ser compatible con navegadores modernos (Chrome, Firefox, Edge) y con dispositivos móviles mediante diseño responsivo.
+* El desarrollo del sistema se realizará utilizando tecnologías como HTML, CSS, JavaScript y frontend con Framework Angular; backend con Django Rest Framework.
+* No se implementarán funcionalidades avanzadas como autenticación segura.
+
+
 
 # 3. Requisitos Específicos
 
@@ -134,27 +136,38 @@ Este documento especifica los requisitos del sistema **BienestarPlus**, orientad
 
 ### Módulo de Visualización de Interfaz
 
-- **RF-01:** El sistema debe mostrar la siguiente sección: landing Page (HOME).
-- **RF-02:** El sistema debe mostrar la siguiente sección: Perfil de Usuario Estándar (Visualización únicamente de Funcionalidades CRUD). 
-- **RF-03:** El sistema debe mostrar la siguiente sección: Dashboard dentro del Perfil de Usuario Estándar (Visualización únicamente, gráficos y estadísticas).
-- **RF-04:** El sistema debe mostrar la siguiente sección: Quienes Somos.
-- **RF-05:** El sistema debe mostrar barras de progreso semanales y mensuales de cada hábito.
+* RF-01: El sistema debe mostrar la siguiente sección: landing Page (HOME).
+* RF-02: El sistema debe mostrar la sección: Perfil de Usuario Estándar (Gestión de Perfil y Rutina). 
+* RF-03: El sistema debe mostrar la sección: Dashboard de Usuario (Visualización de gráficos, estadísticas y progreso).
+* RF-04: El sistema debe mostrar la siguiente sección: Quienes Somos.
+* RF-05: El sistema debe mostrar barras de progreso Diarias, sobre la rutina de ejercicios (Hábito Ejercicios).
+* RF-06: El sistema debe mostrar la siguiente sección: Página de Inicio de Sesión y Registro.
 
 ### Módulo de Autenticación
 
-- **RF-06:** Permitir el registro de nuevos usuarios mediante formulario.
-- **RF-07:** Permitir inicio de sesión de usuarios registrados.
-- **RF-08:** Validar credenciales e informar errores de inicio de sesión.
+* RF-07: El sistema debe permitir el registro de nuevos usuarios mediante un formulario de alta.
+* RF-08: El sistema debe permitir el inicio de sesión de usuarios Estándar y Administradores mediante credenciales.
+* RF-09: El sistema debe validar las credenciales ingresadas y notificar en caso de error.
+
+### Módulo de Gestión de Contenido y Bienestar
+* RF-10: El sistema debe calcular el Índice de Masa Corporal (IMC) del usuario basado en los datos de PerfilSalud.
+* RF-11: El sistema debe gestionar (CRUD) las entidades de Recursos de Bienestar.
 
 ### Módulo de Registro de Hábitos
 
-- **RF-09:** Permitir el registro diario de alimentación, sueño, ejercicio e hidratación.
-- **RF-10:** Almacenar cada registro con fecha y hora.
+* RF-12: El sistema debe permitir al usuario configurar (CRUD) sus hábitos (ej. editar ejercicios).
+* RF-13: El sistema debe permitir el registro de cumplimiento diario (SeguimientoHabito) y almacenar cada entrada con su fecha y valor
 
 ### Módulo de Notificaciones
 
-- **RF-11:** Enviar recordatorios diarios para completar registros.
-- **RF-12:** Permitir al usuario activar o desactivar notificaciones.
+* RF-14: El sistema debe enviar recomendaciones al usuario.
+* RF-15: El sistema debe permitir visualizar las notificaciones desde el perfil del usuario.
+
+### Módulo de Administración
+
+* RF-16: El sistema debe proveer una interfaz de Dashboard de Administrador.
+* RF-17: El sistema debe permitir al Administrador realizar operaciones CRUD sobre el catálogo de Ejercicios..
+* RF-18: El sistema debe permitir al Administrador gestionar (CRUD) los recursos educativos (RecursoBienestar).
 
 ## 3.1.1 Product Backlog
 
