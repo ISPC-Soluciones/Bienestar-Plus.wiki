@@ -35,23 +35,30 @@ Este documento describe el desarrollo de una aplicación web orientada al seguim
 
 ### Funcionalidades Incluidas
 
-- Registro e inicio de sesión con autenticación segura (JWT).
-- Gestión de perfiles de usuario y personalización de preferencias.
-- Dashboard interactivo con métricas visuales del progreso del usuario.
-- Registro y seguimiento de hábitos diarios (alimentación, sueño, hidratación, ejercicio).
-- Edición y visualización del historial de hábitos.
-- Alertas y recordatorios configurables.
-- Interfaz adaptable y responsiva para múltiples dispositivos.
-- Persistencia de datos mediante base de datos relacional.
-- Seguridad en el manejo de datos personales (encriptación, validaciones).
-- Navegación fluida y experiencia de usuario optimizada (UX/UI).
+* Registro e inicio de sesión con autenticación segura (JWT).
+* Gestión de perfiles de usuario y personalización de preferencias.
+* Dashboard interactivo con métricas visuales del progreso del usuario.
+* Registro y seguimiento de hábitos diarios (alimentación, sueño, hidratación, ejercicio).
+* Edición y visualización del historial de hábitos.
+* Alertas y recordatorios configurables.
+* Interfaz adaptable y responsiva para múltiples dispositivos.
+* Persistencia de datos mediante base de datos relacional.
+* Seguridad en el manejo de datos personales (encriptación, validaciones).
+* Navegación fluida y experiencia de usuario optimizada (UX/UI).
+
 
 
 ### Funcionalidades Excluidas
 
-- Integración con dispositivos externos (ej. wearables) no está contemplada en esta versión.
-- Funcionalidades premium o de pago.
-- Internacionalización (multilenguaje).
+* Integración con dispositivos externos (ej. wearables) no está contemplada en esta versión.
+* Funcionalidades premium o de pago.
+* Internacionalización (multilenguaje).
+* Seguridad.
+* Ruta única y protegida (Angular Guard) para el Admin.
+* Perfil Admin (CRUD Datos).
+* Métricas de Progreso de Usuario y sus Estadísticas para saber su progreso semanal/mensual (#US:12).
+* Manejo de Recursos Bienestar.
+* Otros hábitos que no sean Ejercicio.
 
 El producto final está orientado a brindar una solución accesible y efectiva que promueva la adopción de hábitos saludables, a través de una plataforma tecnológica moderna y amigable con el usuario.
 
