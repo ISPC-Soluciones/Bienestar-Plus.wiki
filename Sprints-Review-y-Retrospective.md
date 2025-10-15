@@ -260,7 +260,7 @@
 - Organización con tiempos.
 
 
-## 📅 Sprint: `Sprint N°4`
+## 📅 Sprint: `Sprint N°5`
 
 ---
 
@@ -306,7 +306,7 @@
 
 - Para visualizar el documento visita [aquí](https://ideaboardz.com/for/)
 
-## 📆 Fecha: `15/10/2025`
+## 📆 Fecha: `16/10/2025`
 
 ### 👥 Participantes:
 - **Scrum Master:** `Vellio, Cristian Adrian`
