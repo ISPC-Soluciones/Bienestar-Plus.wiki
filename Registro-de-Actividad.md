@@ -199,7 +199,7 @@ Fecha | Actividad | Integrante/s | Participación Activa
 
 ## 🟢 Daily #6 - Martes 14 de Octubre de 2025
 - **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia, Santiago Bustos, Matías Ríos.
-- **Impedimentos**: Organización.
+- **Impedimentos**: Ninguno.
 
 ---
 
