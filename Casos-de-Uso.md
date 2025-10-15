@@ -9,6 +9,8 @@ En el contexto de desarrollo de software, define el "viaje" completo de un dato 
 <h2 align:"center">🎯 Gestión Completa del Ejercicio Diario<h2/>
 
 Por ejemplo en nuestra app Bienestar Plus el flujo de negocio seleccionado es: "Gestión Completa del Ejercicio Diario". Este flujo integra las acciones del Administrador (Creación de Contenido) con las acciones del Usuario Estándar (Consumo y Seguimiento del Progreso).
+<br>
+<br>
 
 ### Actores Involucrados
 
@@ -17,10 +19,16 @@ Por ejemplo en nuestra app Bienestar Plus el flujo de negocio seleccionado es: "
 | Administrador | Gestiona el catálogo de ejercicios. |
 | Usuario Estándar | Consume contenido, registra hábitos y visualiza progreso. |
 | Sistema (Backend/API) | Realiza cálculos de progreso, almacena datos y auténtica. |
+<br>
+<br>
 
 <img width="700" height="350" alt="Flujo de negocio BienestarPlus" src="https://github.com/user-attachments/assets/d44dc1b3-fce5-4299-b334-86f2dbf8d30f" />
+<br>
+<br>
 
 Este diagrama se enfoca en los casos de uso principales asociados a la gestión del ejercicio. La "Gestión Completa del Ejercicio Diario" es el circuito de negocio fundamental de Bienestar Plus. Explica cómo se crea el contenido (por el Administrador) y cómo ese contenido se consume y se utiliza para medir el progreso del usuario.
+<br>
+<br>
 
 | ACTORES / MODULO | PASO | CASO DE USO (CU) | DESCRIPCIÓN |
 |------------------|------|------------------|-------------|
@@ -30,3 +38,5 @@ Este diagrama se enfoca en los casos de uso principales asociados a la gestión 
 | Usuario Estándar | 4. Registro de la Acción Diaria | CU04: Registrar Cumplimiento Diario | Durante el día, el usuario realiza el ejercicio. Desde la interfaz, marca el ejercicio "Flexiones" como Completado. El Frontend envía la solicitud al Backend, el cual crea o actualiza un registro en la base de datos (entidad SeguimientoHabito) con la fecha actual y la marca cumplido=True. |
 | Usuario Estándar | 5. Cálculo y Respuesta | CU04 / CU05 | Tras el registro (paso 4), el Backend recalcula automáticamente el progreso total del día (ej., si la meta era 10 y ahora completó 1, el progreso es 1/10). Envía este nuevo valor de progreso como parte de la respuesta a la solicitud del Frontend. |
 | Usuario Estándar | 6. Feedback Visual | CU05: Visualizar Progreso Diario | El Frontend recibe el nuevo valor de progreso e actualiza en tiempo real la Barra de Progreso Diario (US:09) en el Dashboard. Esto motiva al usuario al mostrar el avance de su meta inmediatamente después de la acción. |
+<br>
+<br>
