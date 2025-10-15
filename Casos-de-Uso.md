@@ -18,5 +18,5 @@ Por ejemplo en nuestra app Bienestar Plus el flujo de negocio seleccionado es: "
 | Usuario Estándar | Consume contenido, registra hábitos y visualiza progreso. |
 | Sistema (Backend/API) | Realiza cálculos de progreso, almacena datos y auténtica. |
 
-<img width="800" height="446" alt="Flujo de negocio BienestarPlus" src="https://github.com/user-attachments/assets/d44dc1b3-fce5-4299-b334-86f2dbf8d30f" />
+<img width="900" height="350" alt="Flujo de negocio BienestarPlus" src="https://github.com/user-attachments/assets/d44dc1b3-fce5-4299-b334-86f2dbf8d30f" />
 
