@@ -17,3 +17,6 @@ Por ejemplo en nuestra app Bienestar Plus el flujo de negocio seleccionado es: "
 | Administrador | Gestiona el catálogo de ejercicios. |
 | Usuario Estándar | Consume contenido, registra hábitos y visualiza progreso. |
 | Sistema (Backend/API) | Realiza cálculos de progreso, almacena datos y auténtica. |
+
+<img width="1118" height="446" alt="Flujo de negocio BienestarPlus" src="https://github.com/user-attachments/assets/d44dc1b3-fce5-4299-b334-86f2dbf8d30f" />
+
