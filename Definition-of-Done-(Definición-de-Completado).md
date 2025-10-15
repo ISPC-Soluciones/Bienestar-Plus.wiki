@@ -6,7 +6,7 @@ Esta Definition of Done representa los criterios mínimos que **toda tarea (issu
 
 - [ ] El código fue **desarrollado en una rama propia** partiendo de `develop`, siguiendo la convención `dev/nombre-tarea`.
 - [ ] Se realizaron **commits claros y descriptivos**, y se creó un **Pull Request (PR)** hacia `develop`.
-- [ ] El código fue **testeado localmente** y **no presenta errores** en consola.
+- [ ] El código fue testeado localmente (incluyendo pruebas manuales con **Postman/navegador**) y no presenta errores en consola.
 - [ ] Se realizó una **revisión cruzada** (peer review) por otro integrante del equipo.
 - [ ] Se integró a la rama `develop` sin conflictos.
 - [ ] El cambio fue **documentado si aplica** (README, comentarios, changelog).
@@ -38,9 +38,9 @@ Esta Definition of Done representa los criterios mínimos que **toda tarea (issu
 - [ ] Serialización de Datos: Los serializadores (<code>serializers.py</code>) están correctamente definidos para mapear modelos a representaciones JSON.
 - [ ] API Responde Correctamente: La API responde con los códigos de estado HTTP correctos (<code>200 OK</code>, <code>201 Created</code>, <code>400 Bad Request</code>, <code>404 Not Found</code>, etc.).
 - [ ] Validación de Entradas: Se implementó validación en los serializadores para asegurar que los datos recibidos son correctos.
-- [ ] Seguridad: Se han implementado las clases de autenticación y permisos (<code>authentication_classes</code>, <code>permission_classes</code>) necesarias para proteger los endpoints. (SI y SOLO SI se llega a SEGURIDAD)
+- [ ] Seguridad: Se han implementado **validaciones básicas** de entrada y se han definido los niveles de permiso (si aplica el endpoint, ej. IsAuthenticated).
 - [ ] Control de Errores: Se manejan los errores de forma adecuada, devolviendo mensajes claros en las respuestas de la API.
-- [ ] Documentación: Si se ha añadido un nuevo endpoint, se ha documentado su uso.
+- [ ] Documentación: Si se ha añadido un nuevo endpoint, se ha documentado su uso en el Pull Request.
 
 ---
 
