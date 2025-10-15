@@ -40,3 +40,8 @@ Este diagrama se enfoca en los casos de uso principales asociados a la gestión 
 | Usuario Estándar | 6. Feedback Visual | CU05: Visualizar Progreso Diario | El Frontend recibe el nuevo valor de progreso e actualiza en tiempo real la Barra de Progreso Diario (US:09) en el Dashboard. Esto motiva al usuario al mostrar el avance de su meta inmediatamente después de la acción. |
 <br>
 <br>
+
+El flujo de Negocio completo se veria algo similar a:
+<br>
+<br>
+<img width="1397" height="684" alt="Flujo de negocio _COMPLETO_  BienestarPlus" src="https://github.com/user-attachments/assets/cdb82b79-8864-4f6c-aae9-529f69c49cbd" />
