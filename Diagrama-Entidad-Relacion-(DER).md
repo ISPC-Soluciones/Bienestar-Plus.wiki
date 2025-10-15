@@ -1,16 +1,17 @@
 <h2 align="center"> 📈 Diagrama de Entidad Relación <h2/>
 
-- Para visualizar el Diagrama en **Draw.io** haga click [aquí](https://app.diagrams.net/#G1JhCnh019Dz84SK29afZfn8fGsV-EbFYt#%7B%22pageId%22%3A%22hIC15rWyIWTKWZVdJYnW%22%7D) 
-<br>
-<div align="center">
-<img src="https://github.com/user-attachments/assets/05da9a66-0468-4c5d-93d2-87fae6ffcd3a" alt="Diagrama DER Bienestar Plus" width="800" height="500">
-</div>
-<br>
+- Para visualizar el Diagrama en **Draw.io** haga click [aquí](https://drive.google.com/file/d/1-WmyDBkABj5ZORbNEtiLclkc7XtZOTDN/view) 
 
 <br>
 <br>
 
 <h2> 💭 Diagrama Conceptual </h2>
+<br>
+<div align="center">
+<img src="https://github.com/user-attachments/assets/4c226d79-c149-407a-96b9-6d70cc4006bc" alt="Diagrama DER Bienestar Plus" width="800" height="500">
+</div>
+<br>
+
 
 El Modelo Conceptual se enfoca en "qué" necesita almacenar la empresa o el sistema, en lugar de en "cómo" se almacenará.
 
@@ -77,6 +78,11 @@ Todas las relaciones en nuestro esquema son de dependencia directa con la entida
 
 
 <h2>  🧠 Diagrama relacional (lógico) </h2>
+<br>
+<div align="center">
+<img src="https://github.com/user-attachments/assets/e436e189-59fe-4d86-bcf1-a7c04ac2b1dd" alt="Diagrama DER Bienestar Plus" width="600" height="1200">
+</div>
+<br>
 
 El diagrama lógico actúa como un puente entre la descripción de alto nivel de los datos (el Modelo Conceptual, que es el DER original) y la implementación técnica final (el Modelo Físico).
 
