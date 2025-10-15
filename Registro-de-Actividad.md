@@ -64,6 +64,7 @@ Fecha | Actividad | Integrante/s | Participación Activa
 03 de octubre de 2025 | Daily 3 | Todo el Equipo | ✅
 07 de octubre de 2025 | Daily 4 | Nahir Ñañez, Cristian Vellio, Santiago Bustos, Eric Heredia | ✅
 13 de octubre de 2025 | Daily 5 | Nahir Ñañez, Cristian Vellio, Franco Miranda, Matias Rios | ✅
+14 de octubre de 2025 | Daily 5 | Todo el Equipo | ✅
 
 # 🗂️ Minutas de Dailys
 
@@ -187,8 +188,17 @@ Fecha | Actividad | Integrante/s | Participación Activa
 ---
 
 ---
+
 ## 🟢 Daily #5 - Lunes 13 de Octubre de 2025
 - **Asistentes**: Cristian Vellio, Nahir Ñañez, Eric Heredia, Franco Miranda.
+- **Impedimentos**: Organización.
+
+---
+
+---
+
+## 🟢 Daily #6 - Martes 14 de Octubre de 2025
+- **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia, Santiago Bustos, Matías Ríos.
 - **Impedimentos**: Organización.
 
 ---
