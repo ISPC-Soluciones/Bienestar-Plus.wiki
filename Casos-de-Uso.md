@@ -20,3 +20,9 @@ Por ejemplo en nuestra app Bienestar Plus el flujo de negocio seleccionado es: "
 
 <img width="700" height="350" alt="Flujo de negocio BienestarPlus" src="https://github.com/user-attachments/assets/d44dc1b3-fce5-4299-b334-86f2dbf8d30f" />
 
+Este diagrama se enfoca en los casos de uso principales asociados a la gestión del ejercicio. La "Gestión Completa del Ejercicio Diario" es el circuito de negocio fundamental de Bienestar Plus. Explica cómo se crea el contenido (por el Administrador) y cómo ese contenido se consume y se utiliza para medir el progreso del usuario.
+
+| ACTORES / MODULO | PASO | CASO DE USO (CU) | DESCRIPCIÓN |
+|------------------|------|------------------|-------------|
+| Administrador | 1. Creación del Contenido | CU01: Gestionar Catálogo de Ejercicios | El Administrador inicia sesión (CU02: Autenticarse) y utiliza el Dashboard Admin (Frontend) para acceder al módulo CRUD de ejercicios. Crea un nuevo ejercicio (ej., "Flexiones") definiendo sus atributos (nombre, tipo, descripción) y lo publica en el catálogo. Este dato se guarda en la base de datos (entidad Ejercicio). |
+
