@@ -299,6 +299,8 @@
 | #TK58 | Migración del Backend de JSON Server a Django (LIMPIEZA CARPETA FRONTEND)                            | ALTA | Completada |
 | #TK65 | Correccion DER (WIK)                           | BAJA | Completada |
 | #TK51 | Creacion BD PostgreSQL y Configuración del entorno Django                            | ALTA | Completada |
+| #TK:75 | Bugfix: Estabilización de la API de Perfil de Usuario                           | ALTA | Completada |
+| #TK:76 | BugFix: Estabilización de la Gestión de Rutinas de Hábitos                           | ALTA | Completada |
 
 
 
