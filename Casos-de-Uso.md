@@ -44,4 +44,4 @@ Este diagrama se enfoca en los casos de uso principales asociados a la gestión 
 El flujo de Negocio completo se veria algo similar a:
 <br>
 <br>
-<img width="1397" height="684" alt="Flujo de negocio _COMPLETO_  BienestarPlus" src="https://github.com/user-attachments/assets/cdb82b79-8864-4f6c-aae9-529f69c49cbd" />
+<img width="800" height="350" alt="Flujo de negocio _COMPLETO_  BienestarPlus" src="https://github.com/user-attachments/assets/cdb82b79-8864-4f6c-aae9-529f69c49cbd" />
