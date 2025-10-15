@@ -258,3 +258,68 @@
 - Organizarse y empezar desde el inicio.
 
 - Organización con tiempos.
+
+
+## 📅 Sprint: `Sprint N°4`
+
+---
+
+## ✅ Sprint Review
+## 📆 Fecha: `15/10/2025`
+
+### 👥 Participantes:
+- **Scrum Master:** `Vellio, Cristian Adrian`
+- **Product Owner:** `Rojas Corsico, Ivana`
+- **Dev Team:** `Bustos, Santiago Andres Roque`, `Heredia, Eric Victor Hugo`, `Ñañez, Nahir Nicolas`, `Ríos, Matías León Bordón`, `Miranda, Franco Rodrigo`
+
+
+### ✅ Historias completadas:
+
+| ID   | Historia de Usuario                                                                                                             | Prioridad | Estado    |
+|------|----------------------------------------------------------------------------------------------------------------------------------|-----------|-----------|
+| #TK55 | Contenido dinámico en Landing Page                            | BAJA | Completada |
+| #TK66 | Conectar Formulario de registro con Api Django                                                       | ALTA      | Completada |
+| #TK67 | Implementar API de Registro de Usuario      | ALTA      | Completada |
+| #TK57 | NavBar Dinámica                                         | ALTA     | Completada |
+| #TK68 | Conectar formulario de login con API de Django                                       | ALTA     | Completada |
+| #TK69 | Implementar API de Login Django                            | ALTA | Completada |
+| #TK53 | Datos Usuario                           | ALTA | Completada |
+| #TK59 | Rediseño Frontend Perfil Usuario                            | MEDIA | Completada |
+| #TK74 | Visualización de Ejercicios Seleccionados en Perfil de Usuario (Frontend)                              | ALTA | Completada |
+| #TK56 | crear formulario Perfil Salud                             | ALTA | Completada |
+| #TK73 | Integración de Ejercicios de Administrador en Hábitos de Usuario (Frontend + Actualizacion Backend)                             | ALTA | Completada |
+| N/A (US09) | Barra de Progreso                            | ALTA | Completada |
+| #TK70 | Modelo ProgresoDiario y logica diaria                           | ALTA | Completada |
+| #TK60 | Admin CRUD (Back)                           | ALTA | Completada |
+| #TK72 | Dashboard Admin (Frontend)                             | ALTA | Completada |
+| #TK64 | Dashboard de Estadísticas (Front)                            | ALTA | Completada |
+| #TK63 | API de Métricas de Ejercicio (Back)                            | ALTA | Completada |
+| #TK62 | Interfaz de Gestión de Ejercicios (Front)                            | ALTA | Completada |
+| #TK52 | Corrección CSS -Global-.                           | MEDIA | Completada |
+| #TK58 | Migración del Backend de JSON Server a Django (LIMPIEZA CARPETA FRONTEND)                            | ALTA | Completada |
+| #TK65 | Correccion DER (WIK)                           | BAJA | Completada |
+| #TK51 | Creacion BD PostgreSQL y Configuración del entorno Django                            | ALTA | Completada |
+
+
+
+## 🔄 Sprint Retrospective
+
+- Para visualizar el documento visita [aquí](https://ideaboardz.com/for/)
+
+## 📆 Fecha: `15/10/2025`
+
+### 👥 Participantes:
+- **Scrum Master:** `Vellio, Cristian Adrian`
+- **Dev Team:** `Bustos, Santiago Andres Roque`, `Heredia, Eric Victor Hugo`, `Ñañez, Nahir Nicolas`, `Ríos, Matías León Bordón`, `Miranda, Franco Rodrigo`
+
+### ✅ ¿Qué salió bien?
+
+- 
+
+### 🚀 ¿Qué podemos mejorar?
+
+- 
+
+### 🧠 Acciones para el próximo sprint:
+
+- 
