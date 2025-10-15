@@ -190,7 +190,7 @@ Fecha | Actividad | Integrante/s | Participación Activa
 ---
 
 ## 🟢 Daily #5 - Lunes 13 de Octubre de 2025
-- **Asistentes**: Cristian Vellio, Nahir Ñañez, Eric Heredia, Franco Miranda.
+- **Asistentes**: Cristian Vellio, Nahir Ñañez, Matias Rios, Franco Miranda.
 - **Impedimentos**: Organización.
 
 ---
