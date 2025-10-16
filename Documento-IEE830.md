@@ -185,4 +185,4 @@ Este documento especifica los requisitos del sistema **BienestarPlus**, orientad
 | US10 | Como usuario, quiero recibir recordatorios diarios para no olvidar completar mis hábitos.                                                 | BAJA      | Pendiente |
 | US11 | Como usuario, quiero ver una checklist diaria del progreso de mis objetivos de bienestar completados.                                                 | BAJA      | Pendiente |
 | US12 | Como usuario, quiero ver un resumen general de mi rendimiento en el dashboard.                                                 | BAJA      | Completada |
-| US13 | Como administrador, quiero visualizar estadísticas generales de uso del sistema                                                 | BAJA | COMPLETADA |
+| US13 | Como administrador, quiero visualizar estadísticas generales de uso del sistema                                                 | BAJA | Completada |
