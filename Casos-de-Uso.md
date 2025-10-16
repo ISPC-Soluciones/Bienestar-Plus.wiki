@@ -8,7 +8,7 @@ En el contexto de desarrollo de software, define el "viaje" completo de un dato 
 
 <h2 align:"center">🎯 Gestión Completa del Ejercicio Diario<h2/>
 
-Por ejemplo en nuestra app Bienestar Plus el flujo de negocio seleccionado es: "Gestión Completa del Ejercicio Diario". Este flujo integra las acciones del Administrador (Creación de Contenido) con las acciones del Usuario Estándar (Consumo y Seguimiento del Progreso).
+Por ejemplo en nuestra app Bienestar Plus podemos demostrar parte del flujo de negocio en cuanto a la "Gestión Completa del Ejercicio Diario". Este flujo integra las acciones del Administrador (Creación de Contenido) con las acciones del Usuario Estándar (Consumo y Seguimiento del Progreso).
 <br>
 <br>
 
