@@ -285,11 +285,12 @@
 | #TK69 | Implementar API de Login Django                            | ALTA | Completada |
 | #TK53 | Datos Usuario                           | ALTA | Completada |
 | #TK59 | Rediseño Frontend Perfil Usuario                            | MEDIA | Completada |
-| #TK74 | Visualización de Ejercicios Seleccionados en Perfil de Usuario (Frontend)                              | ALTA | Completada |
+| #TK74 | Visualización de Ejercicios Seleccionados en Perfil de Usuario (Frontend)                              | ALTA | INCOMPLETA |
 | #TK56 | crear formulario Perfil Salud                             | ALTA | Completada |
-| #TK73 | Integración de Ejercicios de Administrador en Hábitos de Usuario (Frontend + Actualizacion Backend)                             | ALTA | Completada |
+| #TK73 | Integración de Ejercicios de Administrador en Hábitos de Usuario (Frontend + Actualizacion Backend)                             | ALTA | INCOMPLETA  |
 | N/A (US09) | Barra de Progreso                            | ALTA | Completada |
-| #TK70 | Modelo ProgresoDiario y logica diaria                           | ALTA | Completada |
+| #TK70 | Modelo ProgresoDiario y logica diaria                           | ALTA | INCOMPLETA |
+| #TK71 | Endpoints API para progreso diario                           | ALTA | INCOMPLETA |
 | #TK60 | Admin CRUD (Back)                           | ALTA | Completada |
 | #TK72 | Dashboard Admin (Frontend)                             | ALTA | Completada |
 | #TK64 | Dashboard de Estadísticas (Front)                            | ALTA | Completada |
@@ -299,8 +300,9 @@
 | #TK58 | Migración del Backend de JSON Server a Django (LIMPIEZA CARPETA FRONTEND)                            | ALTA | Completada |
 | #TK65 | Correccion DER (WIK)                           | BAJA | Completada |
 | #TK51 | Creacion BD PostgreSQL y Configuración del entorno Django                            | ALTA | Completada |
-| #TK:75 | Bugfix: Estabilización de la API de Perfil de Usuario                           | ALTA | Completada |
-| #TK:76 | BugFix: Estabilización de la Gestión de Rutinas de Hábitos                           | ALTA | Completada |
+| #TK75 | Bugfix: Estabilización de la API de Perfil de Usuario                           | ALTA | Completada |
+| #TK76 | BugFix: Estabilización de la Gestión de Rutinas de Hábitos                           | ALTA | INCOMPLETA |
+| #TK54| Gestión de Rutinas de Hábito                           | ALTA | INCOMPLETA |
 
 
 
