@@ -64,7 +64,7 @@ Fecha | Actividad | Integrante/s | Participación Activa
 03 de octubre de 2025 | Daily 3 | Todo el Equipo | ✅
 07 de octubre de 2025 | Daily 4 | Nahir Ñañez, Cristian Vellio, Santiago Bustos, Eric Heredia | ✅
 13 de octubre de 2025 | Daily 5 | Nahir Ñañez, Cristian Vellio, Franco Miranda, Matias Rios | ✅
-14 de octubre de 2025 | Daily 5 | Todo el Equipo | ✅
+14 de octubre de 2025 | Daily 6 | Todo el Equipo | ✅
 15 de octubre de 2025 | Cierre Sprint 5 + Entrega Documentacion | Todo el Equipo | ✅
 
 # 🗂️ Minutas de Dailys
