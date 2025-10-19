@@ -131,8 +131,54 @@ Este Caso de Uso define el proceso de inicio de sesión (login), permitiendo que
 
 <br>
 <br>
+<h2 align:"center">🎯 CU03: Seleccionar Rutina/Hábito<h2/>
+Este Caso de Uso define el proceso mediante el cual el Usuario Estándar interactúa con el catálogo de ejercicios (creado por el Administrador) para construir y guardar su rutina de hábitos personalizados.
+<br>
+<br>
 
+| ATRIBUTO             | DETALLE              |
+|----------------------|----------------------|
+| ID                   | CU03                 |
+| Nombre               | Seleccionar Rutina/Hábito |
+| Actor Principal | Usuario Estándar |
+| Actor Secundario | Sistema (Backend/BD), CU01 (Gestionar Catálogo) |
+| Propósito | Permitir al usuario crear y guardar su plan de seguimiento diario de hábitos, seleccionando ejercicios del catálogo y estableciendo metas personales. |
+| Módulos Involucrados | Módulo de Gestión de Contenido y Bienestar. |
 
+<br>
+<img width="691" height="400" alt="CU03" src="https://github.com/user-attachments/assets/66465642-bf43-46fc-ae7d-bc0181ae08fb" />
+
+<br>
+<br>
+
+| Paso | Actor | Acción |
+|------|-------|--------|
+| 1    | Usuario Estándar | Navega a la sección de Gestión de Hábitos o Selección de Rutina desde su Dashboard. |
+| 2    | Sistema | El Frontend realiza una petición <code>GET</code> al Backend para obtener el Catálogo de Ejercicios disponibles (contenido provisto por el CU01) |
+| 3    | Usuario Estándar | Visualiza la lista de ejercicios disponibles (con nombre, tipo e imagen de referencia). |
+| 4    | Usuario Estándar | Selecciona uno o más ejercicios que desea incluir en su rutina diaria/semanal. |
+| 5    | Usuario Estándar | Para cada ejercicio seleccionado, configura una Meta Personal (ej. 10 repeticiones, 5 litros de agua, etc.. |
+| 6    | Usuario Estándar | Confirma y guarda su selección (botón "Guardar Rutina"). |
+| 7    | Sistema | El Frontend envía una petición <code>POST</code> o <code>PUT</code> al endpoint de <code>Rutinas/Hábitos</code> del Backend con los IDs de los ejercicios seleccionados y sus respectivas metas. | 
+| 8    | Sistema | El Backend crea o actualiza entradas en la Base de Datos (entidad <code>Habito</code>), vinculando al <code>Usuario</code> con los <code>Ejercicio</code> seleccionados y persistiendo la <code>Meta Diaria</code>. |
+| 9    | Sistema | Envía confirmación de éxito al Frontend. |
+| 10    | Usuario Estándar | El Frontend muestra un mensaje de confirmación, y el usuario es redirigido a su Dashboard o Perfil. |
+
+<br>
+<br>
+
+**Precondiciones**
+
+* El Usuario Estándar debe estar autenticado (CU02).
+* Debe existir al menos un ejercicio disponible en el Catálogo (resultado del CU01).
+
+**Postcondiciones**
+
+* Se crea o actualiza la entidad <code>Habito</code>) en la base de datos con los ejercicios y metas seleccionadas por el usuario.
+* El usuario tiene una Rutina Activa lista para iniciar el seguimiento diario (CU04).
+
+<br>
+<br>
 
 <h2 align:"center">🎯 Flujo de Negocio Completo <h2/>
 <br>
