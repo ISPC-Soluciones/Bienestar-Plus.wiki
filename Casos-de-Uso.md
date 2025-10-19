@@ -56,6 +56,23 @@ Este Caso de Uso define las funcionalidades que el Administrador utiliza para cr
 | Módulos Involucrados | Módulo de Autenticación, Módulo de Gestión de Contenido.|
 <br>
 <img width="529" height="300" alt="CU01" src="https://github.com/user-attachments/assets/bc633598-f9df-4575-be7c-3f7377176007" />
+<br>
+<br>
+
+| Paso | Actor | Acción |
+|------|-------|--------|
+| 1    | Administrador | nicia sesión en el sistema (CU02). |
+| 2    | Administrador | Navega a la sección del Dashboard de Administración (Gestión de Contenido). |
+| 3    | Sistema | Presenta la interfaz de Gestión de Ejercicios (CRUD). |
+| 4    | Administrador | Selecciona la acción a realizar: Crear, Editar, Eliminar o Ver un ejercicio. |
+| 5    | Administrador | [Si es Crear] Ingresa el nombre, tipo (Cardio, Fuerza, etc.), descripción y la URL de la imagen. |
+| 6    | Sistema  | Valida los datos ingresados y realiza la operación CRUD en la Base de Datos. |
+| 7    | Sistema | [Si es Crear/Editar] Persiste la información en la tabla <code>Ejercicio</code>.| 
+| 8    | Sistema | Notifica al Administrador si la operación fue exitosa o si hubo errores de validación. |
+| 9    | Sistema | El ejercicio queda disponible para ser consultado por los usuarios estándar (a través del endpoint del catálogo). |
+<br>
+<br>
+
 
 
 El flujo de Negocio completo se veria algo similar a:
