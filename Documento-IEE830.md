@@ -43,7 +43,7 @@ Este documento describe el desarrollo de una aplicación web orientada al seguim
 * Alertas y recordatorios configurables.
 * Interfaz adaptable y responsiva para múltiples dispositivos.
 * Persistencia de datos mediante base de datos relacional.
-* Seguridad en el manejo de datos personales (encriptación, validaciones).
+* Seguridad en el manejo de datos personales (validaciones).
 * Navegación fluida y experiencia de usuario optimizada (UX/UI).
 
 
