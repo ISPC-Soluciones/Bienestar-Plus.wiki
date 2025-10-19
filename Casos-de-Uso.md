@@ -45,15 +45,17 @@ Este diagrama se enfoca en los casos de uso principales asociados a la gestión 
 Este Caso de Uso define las funcionalidades que el Administrador utiliza para crear, mantener y publicar la lista de ejercicios disponibles que los usuarios estándar pueden seleccionar para sus rutinas.
 <br>
 <br>
-| ATRIBUTO | DETALLE |
-|----------|---------|
-| ID | CU01 |
-| Nombre | Gestionar Catálogo de Ejercicios |
+
+| ATRIBUTO             | DETALLE              |
+|----------------------|----------------------|
+| ID                   | CU01                 |
+| Nombre               | Gestionar Catálogo de Ejercicios |
 | Actor Principal | Administrador |
 | Actor Secundario | Sistema (Backend/BD) |
 | Propósito | Permitir al Administrador mantener la base de datos de ejercicios actualizada y disponible para la selección de rutinas por parte de los usuarios. |
 | Módulos Involucrados | Módulo de Autenticación, Módulo de Gestión de Contenido.|
 <br>
+<img width="529" height="300" alt="CU01" src="https://github.com/user-attachments/assets/bc633598-f9df-4575-be7c-3f7377176007" />
 
 
 El flujo de Negocio completo se veria algo similar a:
