@@ -14,7 +14,7 @@ Por ejemplo en nuestra app Bienestar Plus podemos demostrar parte del flujo de n
 
 ### Actores Involucrados
 
-| ACTOR | ROL DEL SISTEMA |
+| ACTOR | ROL DEL SISTEMA         |
 |---------------|-----------------|
 | Administrador | Gestiona el catálogo de ejercicios. |
 | Usuario Estándar | Consume contenido, registra hábitos y visualiza progreso. |
@@ -47,7 +47,7 @@ Este Caso de Uso define las funcionalidades que el Administrador utiliza para cr
 <br>
 | ATRIBUTO | DETALLE |
 |----------|---------|
-| ID | CU01 |
+| ID | CU01          |
 | Nombre | Gestionar Catálogo de Ejercicios |
 | Actor Principal | Administrador |
 | Actor Secundario | Sistema (Backend/BD) |
