@@ -61,7 +61,7 @@ Este Caso de Uso define las funcionalidades que el Administrador utiliza para cr
 
 | Paso | Actor | Acción |
 |------|-------|--------|
-| 1    | Administrador | nicia sesión en el sistema (CU02). |
+| 1    | Administrador | inicia sesión en el sistema (CU02). |
 | 2    | Administrador | Navega a la sección del Dashboard de Administración (Gestión de Contenido). |
 | 3    | Sistema | Presenta la interfaz de Gestión de Ejercicios (CRUD). |
 | 4    | Administrador | Selecciona la acción a realizar: Crear, Editar, Eliminar o Ver un ejercicio. |
@@ -72,8 +72,14 @@ Este Caso de Uso define las funcionalidades que el Administrador utiliza para cr
 | 9    | Sistema | El ejercicio queda disponible para ser consultado por los usuarios estándar (a través del endpoint del catálogo). |
 <br>
 <br>
+ 
+**Precondiciones**
+* El Administrador debe estar autenticado en el sistema con el rol correcto.
+* El modelo de datos (Ejercicio) debe estar correctamente migrado en la base de datos.
 
-
+**Postcondiciones**
+* El catálogo de ejercicios en la base de datos se encuentra actualizado con la nueva información.
+* Si se creó un nuevo ejercicio, este está disponible para ser listado en la sección de Hábitos del usuario.
 
 El flujo de Negocio completo se veria algo similar a:
 <br>
