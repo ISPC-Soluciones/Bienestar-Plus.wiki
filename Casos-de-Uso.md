@@ -273,7 +273,53 @@ Este Caso de Uso define la lógica interna del sistema responsable de calcular e
 
 <br>
 <br>
+<h2 align:"center">🎯 CU06: Visualizar Feedback de Progreso Diario<h2/>
+Este Caso de Uso define la acción del Frontend de consumir los datos calculados por el Backend (CU05) y presentarlos de forma interactiva e inmediata al usuario. Es la capa de presentación que cierra el ciclo de seguimiento del día.
+<br>
+<br>
 
+| ATRIBUTO             | DETALLE              |
+|----------------------|----------------------|
+| ID                   | CU06                 |
+| Nombre               | Visualizar Feedback de Progreso Diario |
+| Actor Principal | Usuario Estándar |
+| Actor Secundario | Frontend (Módulo de Visualización) |
+| Propósito | Mostrar el estado actual de cumplimiento de la rutina diaria (ej. Barra de Progreso N/M) y proveer motivación visual al usuario en tiempo real. |
+| Módulos Involucrados | Módulo de Visualización (Frontend). |
+
+<br>
+<img width="843" height="282" alt="CU06" src="https://github.com/user-attachments/assets/3885f113-3242-4550-838f-027744c67e27" />
+
+<br>
+<br>
+
+| Paso | Actor | Acción |
+|------|-------|--------|
+| 1    | Frontend | Recibe la respuesta exitosa del CU04: Registrar Cumplimiento Diario, la cual contiene los nuevos datos de progreso (generados por CU05). |
+| 2    | Frontend | Extrae los valores <code>completados</code> (N) y <code>total</code> (M) del objeto JSON. |
+| 3    | Frontend | Actualiza el estado local (<code>Signal<c/ode>/<code>Service</code>) de los datos del Dashboard. |
+| 4    | Frontend | [Barra de Progreso] Renderiza la Barra de Progreso Diario (componente US:09) para mostrar el nuevo ratio (N/M). |
+| 5    | Frontend | [Control de Estado] Si $N = M$ (progreso completado), aplica la clase CSS que cambia el color de la barra a verde brillante y, opcionalmente, muestra una animación de felicitación. |
+| 6    | Frontend | Observa el cambio inmediato y el feedback visual en la interfaz. |
+| 7    | Usuario Estándar | El componente espera la siguiente interacción del usuario. | 
+
+<br>
+<br>
+
+
+**Precondiciones**
+
+* El Usuario Estándar debe estar en la vista del Dashboard o Perfil.
+* El Frontend debe haber recibido los datos de progreso actualizados del Backend (resultado del CU05).
+* El componente de la barra de progreso (US:09) debe estar implementado.
+
+**Postcondiciones**
+
+* El Dashboard del usuario refleja las métricas de progreso actualizadas.
+* El usuario recibe confirmación visual inmediata de la acción de registro.
+
+<br>
+<br>
 <h2 align:"center">🎯 Flujo de Negocio Completo <h2/>
 <br>
 <br>
