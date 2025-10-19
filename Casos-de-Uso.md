@@ -118,13 +118,17 @@ Este Caso de Uso define el proceso de inicio de sesión (login), permitiendo que
 
 <br>
 <br>
+
 **Precondiciones**
+
 * El Actor debe tener una cuenta registrada previamente en el sistema.
 * El endpoint de autenticación en el Backend debe estar activo.
 
 **Postcondiciones**
+
 * El Actor es autenticado y se le otorga un Token de Sesión.
 * El Actor es redirigido a la interfaz de usuario adecuada para su rol.
+
 <br>
 <br>
 
