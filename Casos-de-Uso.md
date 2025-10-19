@@ -47,7 +47,7 @@ Este Caso de Uso define las funcionalidades que el Administrador utiliza para cr
 <br>
 | ATRIBUTO | DETALLE |
 |----------|---------|
-| ID | CU01          |
+| ID | CU01 |
 | Nombre | Gestionar Catálogo de Ejercicios |
 | Actor Principal | Administrador |
 | Actor Secundario | Sistema (Backend/BD) |
