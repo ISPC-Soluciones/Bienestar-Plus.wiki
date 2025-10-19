@@ -111,7 +111,7 @@ Este Caso de Uso define el proceso de inicio de sesión (login), permitiendo que
 | 3    | Actor | Presiona el botón "Iniciar Sesión" (o similar). |
 | 4    | Sistema | Envía una petición <code>POST</code> al endpoint de login del Backend con las credenciales. |
 | 5    | Sistema | Valida las credenciales con la información de la Base de Datos (entidad <code>Usuario</code>). |
-| 6    | Sistema | [Éxito] Genera un Token de Autenticación (JWT) y lo devuelve al Frontend junto con el rol del usuario. |
+| 6    | Sistema | [Éxito] Genera un Token de Autenticación (JWT) -A IMPLEMENTARSE- y lo devuelve al Frontend junto con el rol del usuario. |
 | 7    | Sistema | [Fallo] Devuelve un error <code>401 Unauthorized</code> o <code>400 Bad Request</code> con un mensaje de credenciales inválidas. | 
 | 8    | Actor | [Éxito] El Frontend almacena el Token y redirecciona al usuario a su Dashboard o a la ruta protegida correspondiente a su rol (<code>/usuario/dashboard</code> o <code>/admin/dashboard</code>). |
 | 9    | Actor | [Fallo] El Frontend muestra el mensaje de error de autenticación. |
@@ -227,6 +227,53 @@ Este Caso de Uso define la acción esencial de la aplicación: el registro diari
 
 <br>
 <br>
+<h2 align:"center">🎯 CU05: Calcular y Enviar Progreso Diario<h2/>
+Este Caso de Uso define la lógica interna del sistema responsable de calcular el avance del usuario hacia sus metas diarias de hábitos y empaquetar esa información para ser consumida por el frontend.
+<br>
+<br>
+
+| ATRIBUTO             | DETALLE              |
+|----------------------|----------------------|
+| ID                   | CU05                 |
+| Nombre               | Calcular y Enviar Progreso Diario |
+| Actor Principal | Sistema (Backend) |
+| Actor Secundario | Usuario Estándar (como solicitante), CU04 (Registro de Cumplimiento) |
+| Propósito | Determinar el estado actual del cumplimiento de la rutina diaria del usuario y devolver métricas (<code>completados/total</code>) de forma eficiente. |
+| Módulos Involucrados | Módulo de Gestión de Contenido y Bienestar (Progreso y Lógica Diaria). |
+
+<br>
+<img width="893" height="283" alt="CU05" src="https://github.com/user-attachments/assets/9699bea6-79c4-4fa6-b0be-1f51c96e53e4" />
+
+<br>
+<br>
+
+| Paso | Actor | Acción |
+|------|-------|--------|
+| 1    | Sistema | Recibe la solicitud para calcular el progreso (activada por el CU04 o por una petición <code>GET</code> directa). |
+| 2    | Sistema | [Meta Total] Consulta la Base de Datos para determinar el número total de hábitos en la rutina activa del <code>Usuario</code> para el día de hoy. |
+| 3    | Sistema | [Completados] Consulta la Base de Datos para contar cuántos registros de <code>SeguimientoHabito</code> están marcados como <code>cumplido = True</code> para la misma fecha y el mismo <code>Usuario</code>. |
+| 4    | Sistema | [Cálculo] Realiza el cálculo del progreso: $\text{Progreso} = \frac{\text{Completados}}{\text{Total}}$. |
+| 5    | Sistema | Empaqueta los resultados en un objeto JSON con el formato: <code>{ "completados": N, "total": M }</code>. |
+| 6    | Sistema | Envía el objeto JSON como respuesta al frontend (junto con el código <code>200 OK</code>). |
+| 7    | Sistema | Finaliza el procesamiento de la lógica. | 
+
+<br>
+<br>
+
+**Precondiciones**
+
+* El usuario debe estar autenticado.
+* El sistema debe poder consultar la rutina activa del usuario para establecer el Total de Hábitos (M).
+* Los registros de <code>SeguimientoHabito</code> deben existir (o ser inicializados por la lógica de la TK70) para contar los Completados (N).
+
+**Postcondiciones**
+
+* El frontend recibe los datos necesarios para visualizar la barra de progreso (la métrica N/M).
+* El estado de cumplimiento del día ha sido verificado y cuantificado.
+
+<br>
+<br>
+
 <h2 align:"center">🎯 Flujo de Negocio Completo <h2/>
 <br>
 <br>
