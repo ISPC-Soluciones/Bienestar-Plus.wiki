@@ -70,6 +70,7 @@ Este Caso de Uso define las funcionalidades que el Administrador utiliza para cr
 | 7    | Sistema | [Si es Crear/Editar] Persiste la información en la tabla <code>Ejercicio</code>.| 
 | 8    | Sistema | Notifica al Administrador si la operación fue exitosa o si hubo errores de validación. |
 | 9    | Sistema | El ejercicio queda disponible para ser consultado por los usuarios estándar (a través del endpoint del catálogo). |
+
 <br>
 <br>
  
@@ -81,7 +82,55 @@ Este Caso de Uso define las funcionalidades que el Administrador utiliza para cr
 * El catálogo de ejercicios en la base de datos se encuentra actualizado con la nueva información.
 * Si se creó un nuevo ejercicio, este está disponible para ser listado en la sección de Hábitos del usuario.
 
-El flujo de Negocio completo se veria algo similar a:
+<br>
+<br>
+
+<h2 align:"center">🎯 CU02: Autenticarse<h2/>
+Este Caso de Uso define el proceso de inicio de sesión (login), permitiendo que tanto el Usuario Estándar como el Administrador accedan al sistema con los permisos correspondientes.
+<br>
+<br>
+
+| ATRIBUTO             | DETALLE              |
+|----------------------|----------------------|
+| ID                   | CU02                 |
+| Nombre               | Autenticarse (Iniciar Sesión) |
+| Actor Principal | Usuario Estándar, Administrador |
+| Actor Secundario | Sistema (Backend/BD) |
+| Propósito | Verificar la identidad de un actor para otorgarle acceso seguro a las funcionalidades del sistema según su rol. |
+| Módulos Involucrados | Módulo de Autenticación y Usuarios. |
+<br>
+<img width="675" height="396" alt="CU02" src="https://github.com/user-attachments/assets/eb43470a-0992-4a8c-aacb-bb2fbd6b11d3" />
+
+<br>
+<br>
+
+| Paso | Actor | Acción |
+|------|-------|--------|
+| 1    | Actor | Accede a la pantalla de inicio de sesión. |
+| 2    | Actor | Ingresa sus credenciales (correo electrónico y contraseña). |
+| 3    | Actor | Presiona el botón "Iniciar Sesión" (o similar). |
+| 4    | Sistema | Envía una petición <code>POST</code> al endpoint de login del Backend con las credenciales. |
+| 5    | Sistema | Valida las credenciales con la información de la Base de Datos (entidad <code>Usuario</code>). |
+| 6    | Sistema | [Éxito] Genera un Token de Autenticación (JWT) y lo devuelve al Frontend junto con el rol del usuario. |
+| 7    | Sistema | [Fallo] Devuelve un error <code>401 Unauthorized</code> o <code>400 Bad Request</code> con un mensaje de credenciales inválidas. | 
+| 8    | Actor | [Éxito] El Frontend almacena el Token y redirecciona al usuario a su Dashboard o a la ruta protegida correspondiente a su rol (<code>/usuario/dashboard</code> o <code>/admin/dashboard</code>). |
+| 9    | Actor | [Fallo] El Frontend muestra el mensaje de error de autenticación. |
+
+<br>
+<br>
+**Precondiciones**
+* El Actor debe tener una cuenta registrada previamente en el sistema.
+* El endpoint de autenticación en el Backend debe estar activo.
+
+**Postcondiciones**
+* El Actor es autenticado y se le otorga un Token de Sesión.
+* El Actor es redirigido a la interfaz de usuario adecuada para su rol.
+<br>
+<br>
+
+
+
+<h2 align:"center">🎯 Flujo de Negocio Completo <h2/>
 <br>
 <br>
 <img width="800" height="350" alt="Flujo de negocio _COMPLETO_  BienestarPlus" src="https://github.com/user-attachments/assets/cdb82b79-8864-4f6c-aae9-529f69c49cbd" />
