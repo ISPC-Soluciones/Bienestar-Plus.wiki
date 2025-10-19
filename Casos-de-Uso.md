@@ -174,7 +174,7 @@ Este Caso de Uso define el proceso mediante el cual el Usuario Estándar interac
 
 **Postcondiciones**
 
-* Se crea o actualiza la entidad <code>Habito</code>) en la base de datos con los ejercicios y metas seleccionadas por el usuario.
+* Se crea o actualiza la entidad <code>Habito</code> en la base de datos con los ejercicios y metas seleccionadas por el usuario.
 * El usuario tiene una Rutina Activa lista para iniciar el seguimiento diario (CU04).
 
 <br>
