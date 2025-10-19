@@ -53,7 +53,7 @@ Este documento describe el desarrollo de una aplicación web orientada al seguim
 * Integración con dispositivos externos (ej. wearables) no está contemplada en esta versión.
 * Funcionalidades premium o de pago.
 * Internacionalización (multilenguaje).
-* Seguridad.
+* Seguridad (encriptaciones).
 * Ruta única y protegida (Angular Guard) para el Admin.
 * Perfil Admin (CRUD Datos).
 * Métricas de Progreso de Usuario y sus Estadísticas para saber su progreso semanal/mensual (#US:12).
