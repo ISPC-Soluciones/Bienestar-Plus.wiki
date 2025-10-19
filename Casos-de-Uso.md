@@ -157,7 +157,7 @@ Este Caso de Uso define el proceso mediante el cual el Usuario Estándar interac
 | 2    | Sistema | El Frontend realiza una petición <code>GET</code> al Backend para obtener el Catálogo de Ejercicios disponibles (contenido provisto por el CU01) |
 | 3    | Usuario Estándar | Visualiza la lista de ejercicios disponibles (con nombre, tipo e imagen de referencia). |
 | 4    | Usuario Estándar | Selecciona uno o más ejercicios que desea incluir en su rutina diaria/semanal. |
-| 5    | Usuario Estándar | Para cada ejercicio seleccionado, configura una Meta Personal (ej. 10 repeticiones, 5 litros de agua, etc.. |
+| 5    | Usuario Estándar | Para cada ejercicio seleccionado, configura una Meta Personal (ej. 10 repeticiones, 5 litros de agua, etc..) |
 | 6    | Usuario Estándar | Confirma y guarda su selección (botón "Guardar Rutina"). |
 | 7    | Sistema | El Frontend envía una petición <code>POST</code> o <code>PUT</code> al endpoint de <code>Rutinas/Hábitos</code> del Backend con los IDs de los ejercicios seleccionados y sus respectivas metas. | 
 | 8    | Sistema | El Backend crea o actualiza entradas en la Base de Datos (entidad <code>Habito</code>), vinculando al <code>Usuario</code> con los <code>Ejercicio</code> seleccionados y persistiendo la <code>Meta Diaria</code>. |
@@ -179,7 +179,54 @@ Este Caso de Uso define el proceso mediante el cual el Usuario Estándar interac
 
 <br>
 <br>
+<h2 align:"center">🎯 CU04: Registrar Cumplimiento Diario<h2/>
+Este Caso de Uso define la acción esencial de la aplicación: el registro diario del progreso en un hábito. Al completarse, impacta directamente la base de datos y desencadena la actualización del progreso del usuario.
+<br>
+<br>
 
+| ATRIBUTO             | DETALLE              |
+|----------------------|----------------------|
+| ID                   | CU04                 |
+| Nombre               | Registrar Cumplimiento Diario |
+| Actor Principal | Usuario Estándar |
+| Actor Secundario | Sistema (Backend/BD), CU05 (Visualizar Progreso) |
+| Propósito | Registrar de forma persistente la finalización de un hábito o ejercicio en la rutina del usuario para un día específico. |
+| Módulos Involucrados | Módulo de Gestión de Contenido y Bienestar (Seguimiento). |
+
+<br>
+<img width="777" height="330" alt="CU04" src="https://github.com/user-attachments/assets/0d20e1ec-0846-4f5d-bfaf-62e0a0b289d7" />
+
+<br>
+<br>
+
+| Paso | Actor | Acción |
+|------|-------|--------|
+| 1    | Usuario Estándar | Accede a su Rutina Activa o Checklist Diario (desde Perfil o Dashboard). |
+| 2    | Usuario Estándar | Realiza el hábito o ejercicio (ej., 30 minutos de cardio). |
+| 3    | Usuario Estándar | Marca el elemento correspondiente en la interfaz como "Completado". |
+| 4    | Sistema | El Frontend envía una petición <code>PATCH</code> (actualización) o <code>POST</code> al endpoint de <code>Seguimiento</code> del Backend, incluyendo el ID del hábito y la fecha actual. |
+| 5    | Sistema | El Backend verifica la autenticación del usuario y la existencia del registro <code>SeguimientoHabito</code> para ese hábito y ese día. |
+| 6    | Sistema | [Registro/Actualización] Crea o actualiza la entidad <code>SeguimientoHabito</code> en la Base de Datos, estableciendo el campo <code>cumplido = True.</code> |
+| 7    | Sistema | [Inclusión] El Backend activa automáticamente el CU05: Visualizar Progreso Diario para recalcular el progreso total del día (ej., 2/5 a 3/5). | 
+| 8    | Sistema | Devuelve una respuesta exitosa (<code>200 OK</code> o <code>201 Created</code>) con los datos del nuevo progreso calculado. |
+| 9    | Usuario Estándar | El Frontend actualiza la lista y la Barra de Progreso Diario reflejando el cambio de forma inmediata. |
+
+<br>
+<br>
+
+**Precondiciones**
+
+* El Usuario Estándar debe estar autenticado (CU02).
+* El usuario debe tener una Rutina Activa definida (CU03).
+* Debe existir un registro de <code>SeguimientoHabito</code> para el día en curso o el sistema debe crearlo (TK70).
+
+**Postcondiciones**
+
+* El estado <code>cumplido</code> del hábito en la base de datos se establece como <code>True</code> para el día en curso.
+* El progreso total del usuario para el día se actualiza y está listo para ser visualizado.
+
+<br>
+<br>
 <h2 align:"center">🎯 Flujo de Negocio Completo <h2/>
 <br>
 <br>
