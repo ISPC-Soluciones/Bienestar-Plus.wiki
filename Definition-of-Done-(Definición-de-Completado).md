@@ -22,6 +22,7 @@ Esta Definition of Done representa los criterios mínimos que **toda tarea (issu
 - [ ] Se logró fidelidad visual con la maqueta en Figma o diseño base.
 - [ ] Se utilizaron clases reutilizables y estructura semántica clara.
 - [ ] El CSS se mantuvo modular y limpio.
+- [ ] Vistas: Mínimo 8 pantallas diferenciadas.
 
 ### 🧠 Lógica (TypeScript/Angular 20)
 - [ ] Linter sin advertencias: Todo el código pasa por el linter (TSLint o ESLint) sin emitir errores ni advertencias.
@@ -32,8 +33,10 @@ Esta Definition of Done representa los criterios mínimos que **toda tarea (issu
 - [ ] Las funciones están correctamente comentadas.
 - [ ] No se dejaron `console.log` innecesarios.
 - [ ] El código no presenta vulnerabilidades básicas (ej. validaciones mínimas, manejo de errores).
+- [ ] Funcionalidades de Lista: Si el listado supera los 10 registros, implementa paginación obligatoria y filtros activos.
+- [ ] Búsqueda: Implementa búsqueda avanzada (combinación de criterios: texto + fecha + estado).
 
-### 🔐 Backend/API (Django/Django DRF)
+### 🔐 Backend/API/BBDD (Django/Django DRF/PostgreSQL/MongoDB)
 - [ ] Modelos y Migraciones: Los modelos están correctamente definidos en <code>models.py</code> y las migraciones (<code>makemigrations</code>) han sido creadas y aplicadas (<code>migrate</code>) sin errores.
 - [ ] Serialización de Datos: Los serializadores (<code>serializers.py</code>) están correctamente definidos para mapear modelos a representaciones JSON.
 - [ ] API Responde Correctamente: La API responde con los códigos de estado HTTP correctos (<code>200 OK</code>, <code>201 Created</code>, <code>400 Bad Request</code>, <code>404 Not Found</code>, etc.).
@@ -41,6 +44,26 @@ Esta Definition of Done representa los criterios mínimos que **toda tarea (issu
 - [ ] Seguridad: Se han implementado **validaciones básicas** de entrada y se han definido los niveles de permiso (si aplica el endpoint, ej. IsAuthenticated).
 - [ ] Control de Errores: Se manejan los errores de forma adecuada, devolviendo mensajes claros en las respuestas de la API.
 - [ ] Documentación: Si se ha añadido un nuevo endpoint, se ha documentado su uso en el Pull Request.
+- [ ] Estructura: Mínimo 10 endpoints funcionales documentados.
+- [ ] Persistencia: Mínimo 6 modelos relacionales. Uso justificado de MongoDB para logs o contenido dinámico.
+- [ ] Emails: Implementación de al menos 2 flujos transaccionales (ej. bienvenida/recupero de pass) vía SMTP.
+- [ ] Tiempo Real: Implementación de WebSockets (Django Channels) para notificaciones.
+- [ ] API Externa: Integración funcional con al menos un servicio de terceros (Maps, pagos, etc.).
+- [ ] Exportación: Módulo operativo para exportar datos (CSV/PDF/Excel) respetando filtros de usuario.
+
+### 🛡️ Seguridad y Protección de Datos (Criterios Transversales)
+- [ ] Autenticación: Integración funcional con OAuth/JWT. Las rutas protegidas validan correctamente el rol del usuario.
+- [ ]  Protección contra inyecciones: Todas las consultas a bases de datos (SQL y NoSQL) utilizan parámetros parametrizados; queda estrictamente prohibida la concatenación de strings para construir queries.
+- [ ] Gestión de Credenciales: Ninguna credencial, API Key, secreto de entorno o token de conexión está "hardcodeado" en el código fuente; todo se gestiona a través de variables de entorno (.env).
+- [ ] Protección de Rutas (Frontend): Implementación efectiva de AuthGuards en Angular para restringir el acceso a rutas según el rol y el estado de autenticación del usuario.
+- [ ] Validación de Permisos (Backend): Todos los endpoints protegidos cuentan con decoradores de permisos (ej. IsAuthenticated, IsAdminUser) verificando la propiedad del recurso (el usuario solo puede editar su propia información o la de sus subordinados, si aplica).
+- [ ] CORS y Cabeceras de Seguridad: Configuración estricta de las políticas de CORS en el backend, limitando el acceso solo al origen permitido del frontend.
+- [ ] Sanitización de Archivos: Toda carga de archivos (imágenes/documentos) incluye validación de tipo MIME, límite de tamaño y renombrado automático para evitar ataques de ejecución de código remoto.
+- [ ] Protección ante XSS y CSRF: Implementación de las protecciones nativas que proveen Django (middleware CSRF) y Angular (sanitización automática de templates).
+- [ ] Auditoría y Logs: Se registran eventos críticos de seguridad (login fallido, cambios de rol, acceso a recursos restringidos) en la base de datos NoSQL (MongoDB).
+
+### 🐳 Infraestructura (DevOps)
+- [ ] Contenerización: Todo el entorno (Frontend + Backend + BDs) es desplegable mediante docker compose up.
 
 ---
 
