@@ -66,6 +66,7 @@ Fecha | Actividad | Integrante/s | Participación Activa
 13 de octubre de 2025 | Daily 5 | Nahir Ñañez, Cristian Vellio, Franco Miranda, Matias Rios | ✅
 14 de octubre de 2025 | Daily 6 | Todo el Equipo | ✅
 15 de octubre de 2025 | Cierre Sprint 5 + Entrega Documentacion | Todo el Equipo | ✅
+21 de mayo de 2026    | Planning Sprint 6 + Documentacion | Nahir Ñañez, Cristian Vellio, Eric Heredia, Franco Miranda, Matias Rios | ✅
 
 # 🗂️ Minutas de Dailys
 
