@@ -40,6 +40,7 @@ Esta Definition of Done representa los criterios mínimos que **toda tarea (issu
 - [ ] Modelos y Migraciones: Los modelos están correctamente definidos en <code>models.py</code> y las migraciones (<code>makemigrations</code>) han sido creadas y aplicadas (<code>migrate</code>) sin errores.
 - [ ] Serialización de Datos: Los serializadores (<code>serializers.py</code>) están correctamente definidos para mapear modelos a representaciones JSON.
 - [ ] API Responde Correctamente: La API responde con los códigos de estado HTTP correctos (<code>200 OK</code>, <code>201 Created</code>, <code>400 Bad Request</code>, <code>404 Not Found</code>, etc.).
+- [ ] Autenticación: Integración funcional con OAuth/JWT. Las rutas protegidas validan correctamente el rol del usuario.
 - [ ] Validación de Entradas: Se implementó validación en los serializadores para asegurar que los datos recibidos son correctos.
 - [ ] Seguridad: Se han implementado **validaciones básicas** de entrada y se han definido los niveles de permiso (si aplica el endpoint, ej. IsAuthenticated).
 - [ ] Control de Errores: Se manejan los errores de forma adecuada, devolviendo mensajes claros en las respuestas de la API.
@@ -52,7 +53,6 @@ Esta Definition of Done representa los criterios mínimos que **toda tarea (issu
 - [ ] Exportación: Módulo operativo para exportar datos (CSV/PDF/Excel) respetando filtros de usuario.
 
 ### 🛡️ Seguridad y Protección de Datos (Criterios Transversales)
-- [ ] Autenticación: Integración funcional con OAuth/JWT. Las rutas protegidas validan correctamente el rol del usuario.
 - [ ]  Protección contra inyecciones: Todas las consultas a bases de datos (SQL y NoSQL) utilizan parámetros parametrizados; queda estrictamente prohibida la concatenación de strings para construir queries.
 - [ ] Gestión de Credenciales: Ninguna credencial, API Key, secreto de entorno o token de conexión está "hardcodeado" en el código fuente; todo se gestiona a través de variables de entorno (.env).
 - [ ] Protección de Rutas (Frontend): Implementación efectiva de AuthGuards en Angular para restringir el acceso a rutas según el rol y el estado de autenticación del usuario.
