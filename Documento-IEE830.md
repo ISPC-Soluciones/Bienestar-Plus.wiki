@@ -140,34 +140,100 @@ Este documento especifica los requisitos del sistema **BienestarPlus**, orientad
 * RF-02: El sistema debe mostrar la sección: Perfil de Usuario Estándar (Gestión de Perfil y Rutina). 
 * RF-03: El sistema debe mostrar la sección: Dashboard de Usuario (Visualización de gráficos, estadísticas y progreso).
 * RF-04: El sistema debe mostrar la siguiente sección: Quienes Somos.
-* RF-05: El sistema debe mostrar barras de progreso Diarias, sobre la rutina de ejercicios (Hábito Ejercicios).
+* RF-05: El sistema debe mostrar barra de progreso diaria, sobre la rutina de ejercicios (Hábito Ejercicios).
 * RF-06: El sistema debe mostrar la siguiente sección: Página de Inicio de Sesión y Registro.
+* RF-07: El sistema debe permitir cambiar entre modo claro y modo nocturno.
 
 ### Módulo de Autenticación
 
-* RF-07: El sistema debe permitir el registro de nuevos usuarios mediante un formulario de alta.
-* RF-08: El sistema debe permitir el inicio de sesión de usuarios Estándar y Administradores mediante credenciales.
-* RF-09: El sistema debe validar las credenciales ingresadas y notificar en caso de error.
+* RF-08: El sistema debe permitir el registro de nuevos usuarios mediante un formulario de alta.
+* RF-09: El sistema debe permitir el inicio de sesión de usuarios Estándar y Administradores mediante credenciales.
+* RF-10: El sistema debe validar las credenciales ingresadas y notificar en caso de error.
+* RF-11: El sistema debe permitir la recuperación de contraseña mediante envío automático de correo electrónico.
+* RF-12: El sistema debe enviar automáticamente un correo de bienvenida luego del registro exitoso de un usuario.
+
 
 ### Módulo de Gestión de Contenido y Bienestar
-* RF-10: El sistema debe calcular el Índice de Masa Corporal (IMC) del usuario basado en los datos de PerfilSalud.
-* RF-11: El sistema debe gestionar (CRUD) las entidades de Recursos de Bienestar.
+
+* RF-13: El sistema debe calcular el Índice de Masa Corporal (IMC) del usuario basado en los datos de PerfilSalud.
+* RF-14: El sistema debe gestionar (CRUD) las entidades de Recursos de Bienestar.
+* RF-15: El sistema debe permitir la subida y visualización de imágenes de perfil de usuario.
+* RF-16: El sistema debe consumir una API externa para mostrar noticias relacionadas con bienestar y salud.
+* RF- 17: El sistema debe permitir al usuario visualizar, editar y eliminar sus datos personales.
+* RF-18: El sistema debe permitir al usuario exportar y descargar hábitos y estadísticas filtradas en formato CSV o Excel.
 
 ### Módulo de Registro de Hábitos
 
-* RF-12: El sistema debe permitir al usuario configurar (CRUD) sus hábitos (ej. editar ejercicios).
-* RF-13: El sistema debe permitir el registro de cumplimiento diario (SeguimientoHabito) y almacenar cada entrada con su fecha y valor
+* RF-19: El sistema debe permitir al usuario configurar (CRUD) sus hábitos (ej. editar ejercicios).
+* RF-20: El sistema debe permitir el registro de cumplimiento diario (SeguimientoHabito) y almacenar cada entrada con su fecha y valor
+* RF-21: El sistema debe almacenar persistentemente los hábitos y registros del usuario para mantener historial y estadísticas.
+* RF-22: El sistema debe permitir al usuario crear, visualizar, editar y eliminar planes nutricionales.
+* RF-23: El sistema debe permitir registrar hábitos nutricionales mediante checkboxes diarios.
+* RF-24: El sistema debe permitir registrar ingesta de agua mediante checkboxes diarios.
+* RF-25: El sistema debe permitir registrar horas de sueño mediante checkboxes diarios.
+* RF-26: El sistema debe mostrar un resumen general del rendimiento y progreso del usuario en el dashboard.
 
 ### Módulo de Notificaciones
 
-* RF-14: El sistema debe enviar recomendaciones al usuario.
-* RF-15: El sistema debe permitir visualizar las notificaciones desde el perfil del usuario.
+* RF-27: El sistema debe enviar recomendaciones al usuario.
+* RF-28:  El sistema debe permitir visualizar las notificaciones desde el perfil del usuario.
+* RF-29: El sistema debe enviar recordatorios automáticos al usuario para completar hábitos pendientes.
 
 ### Módulo de Administración
 
-* RF-16: El sistema debe proveer una interfaz de Dashboard de Administrador.
-* RF-17: El sistema debe permitir al Administrador realizar operaciones CRUD sobre el catálogo de Ejercicios..
-* RF-18: El sistema debe permitir al Administrador gestionar (CRUD) los recursos educativos (RecursoBienestar).
+* RF-30: El sistema debe proveer una interfaz de Dashboard de Administrador.
+* RF-31: El sistema debe permitir al Administrador realizar operaciones CRUD sobre el catálogo de Ejercicios..
+* RF-32: El sistema debe permitir al Administrador gestionar (CRUD) los recursos educativos (RecursoBienestar).
+* RF-33: Exportación de métricas filtradas. El sistema debe permitir al usuario Administrador descargar las métricas y estadísticas del dashboard en un archivo local. 
+* RF-34: El sistema debe permitir al administrador subir imágenes descriptivas para ejercicios.
+* RF-35: El sistema debe permitir al administrador eliminar usuarios inactivos o que incumplan las políticas del sistema.
+
+## 3.2 Requerimientos No Funcionales
+
+### Módulo de Visualización de Interfaz
+
+* RNF-01: El sistema debe mostrar una interfaz intuitiva y fácil de navegar.
+* RNF-02: El sistema debe mostrar una interfaz responsive que se adapte a cualquier pantalla. 
+* RNF-03: El sistema debe mostrar una interfaz cuyo aspecto sea consistente en aspecto en enteridad de la aplicación.
+* RNF-04: El sistema debe cumplir criterios básicos de accesibilidad (contraste de colores, fuentes, tamaños).
+* RNF-05: El sistema debe mostrar mensajes visuales estandarizados para las acciones correctas/permitidas o incorrectas/no permitidas.
+* RNF-06: El sistema debe mantener tiempos de carga reducidos entre pantallas.
+* RNF-07: El sistema debe mantener compatibilidad entre navegadores.
+
+### Módulo de Autenticación
+
+* RNF-08: El sistema debe contener formularios que validen datos en tiempo real y muestran mensajes claros de error.
+* RNF-09: El sistema debe implementar autenticación mediante JWT para proteger las sesiones de usuario.
+* RNF-10: El sistema debe almacenar las contraseñas de los usuarios cifradas utilizando mecanismos seguros de encriptación.
+* RNF-11: El sistema debe permitir la comunicación entre cliente y servidor mediante https.
+* RNF-12: El sistema debe manejar control de acceso basado en roles y permisos.
+
+### Módulo de Gestión de Contenido y Bienestar
+
+* RNF-13: El sistema debe compartir con los usuarios contenido que tenga solo un impacto psicológico positivo (motivacional).
+* RNF-14: El cálculo del IMC y la actualización de la interfaz gráfica deben realizarse en un tiempo menor a 500 milisegundos tras la confirmación de los datos de peso y altura por parte del usuario. 
+
+### Módulo de Registro de Hábitos
+
+* RNF-15: La interfaz del registro de hábitos debe ser fácil de utilizar.
+* RNF-16: El registro de hábitos debe completarse en pocos pasos para mejorar la experiencia de usuario.
+* RFN - 17 El sistema debe mantener consistencia visual en formularios y botones del módulo.
+* RFN - 18 La información registrada debe almacenarse en forma segura y persistente.
+* RFN - 19 Los registros de hábitos deben sincronizarse correctamente con dashboard y métricas.
+
+### Módulo de Notificaciones
+
+* RNF-20: El sistema debe priorizar las notificaciones más recientes sin necesidad de navegación adicional.
+* RNF-21: El sistema debe enviar notificaciones/alertas en tiempo real.
+* RNF-22: El sistema debe mostrar una interfaz de notificaciones/alertas claras, intuitivas y fácilmente reconocibles. 
+
+### Módulo de Administración
+
+* RNF-23: El sistema debe proveer gráficos intuitivos y de fácil comprensión.
+* RNF-24: El sistema debe solo  permitir la visualización del dashboard de Administrador al usuario con dicho rol.
+* RNF-25: El sistema debe solicitar confirmación ante acciones críticas.
+* RNF-26: El sistema debe reflejar los cambios en las métricas/estadísticas en tiempo real con la menor dilación.
+
 
 ## 3.1.1 Product Backlog
 
