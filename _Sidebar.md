@@ -8,7 +8,7 @@
 
 ## [📑 Requerimientos del Software](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/%F0%9F%93%91-Requerimientos-del-Software)
 * [📄 Documento IEEE 830](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/documento-IEE830)
-* [🧩 Historias de Usuario](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Historias-de-Usuario)  
+* [🧩 Product Backlog](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Historias-de-Usuario)  
 
 ## [📈 Modelado y Diseño del Software ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Modelado-y-Dise%C3%B1o)  
 * [👤 Casos de Uso](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Casos-de-Uso)  
