@@ -23,3 +23,6 @@
 ## [🏅 Metricas y Optimización del Proyecto](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Metricas) 
 
 ## [🧱 Etapa de Maquetado](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Etapa-de-Maquetado)  
+
+## [🧱 Gestión de la Configuración y Desarrollo Colaborativo] https://docs.google.com/document/d/1NG5C5_FD6dyRmD1K3bOFT225yQgO4u6OzKv8oB9SGPs/edit?tab=t.0
+
