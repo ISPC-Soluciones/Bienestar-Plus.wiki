@@ -68,6 +68,8 @@ Fecha | Actividad | Integrante/s | Participación Activa
 15 de octubre de 2025 | Cierre Sprint 5 + Entrega Documentacion | Todo el Equipo | ✅
 21 de mayo de 2026    | Planning Sprint 6 + Documentacion | Nahir Ñañez, Cristian Vellio, Eric Heredia, Franco Miranda, Matias Rios | ✅
 22 de mayo de 2026  | review Documentación IEEE830 + Entrega Gestión de Proyecto | Todo el Equipo | ✅
+01 de agosto de 2026  | Abandona el equipo el desarrollador Matias Rios | Todo el Equipo | ✅
+31 de agosto de 2026  | DevOps se completan las tareas de Dockerizacion y Deploys del proyecto Bienestar Plus -Cierre Sprint 6 DevOps - | Todo el Equipo | ✅
 
 # 🗂️ Minutas de Dailys
 
