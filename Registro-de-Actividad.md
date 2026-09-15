@@ -67,9 +67,19 @@ Fecha | Actividad | Integrante/s | Participación Activa
 14 de octubre de 2025 | Daily 6 | Todo el Equipo | ✅
 15 de octubre de 2025 | Cierre Sprint 5 + Entrega Documentacion | Todo el Equipo | ✅
 21 de mayo de 2026    | Planning Sprint 6 + Documentacion | Nahir Ñañez, Cristian Vellio, Eric Heredia, Franco Miranda, Matias Rios | ✅
-22 de mayo de 2026  | review Documentación IEEE830 + Entrega Gestión de Proyecto | Todo el Equipo | ✅
+23 de mayo de 2026  | Daily 1 | Todo el Equipo | ✅
+02 de junio de 2026  | Daily 2 | Todo el Equipo | ✅
+04 de junio de 2026  | Daily 3 | Todo el Equipo | ✅
+09 de junio de 2026  | Daily 4 | Todo el Equipo | ✅
+12 de junio de 2026  | review Documentación IEEE830 + Entrega Gestión de Proyecto | Todo el Equipo | ✅
 01 de agosto de 2026  | Abandona el equipo el desarrollador Matias Rios | Todo el Equipo | ✅
+26 de agosto de 2026  | Daily 1 | Todo el Equipo | ✅
+29 de agosto de 2026  | Daily 2 | Todo el Equipo | ✅
 31 de agosto de 2026  | DevOps se completan las tareas de Dockerizacion y Deploys del proyecto Bienestar Plus -Cierre Sprint 6 DevOps - | Cristian Vellio | ✅
+04 de septiembre de 2026  | Planning Sprint 7 | Todo el Equipo | ✅
+07 de septiembre de 2026  | Daily 1 | Todo el Equipo | ✅
+14 de septiembre de 2026  | Planning Sprint 7 Testing - Milestone| Todo el Equipo | ✅
+
 
 # 🗂️ Minutas de Dailys
 
