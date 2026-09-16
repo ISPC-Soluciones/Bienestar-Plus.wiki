@@ -28,6 +28,9 @@ Documentación para mostrar el proceso de Verificacion y Validacion del programa
 - [🏅Métricass y Optimización del Proyecto](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Metricas)  
 Documentación acerca del monitoreo y el análisis del rendimiento de Bienestar Plus.
 
+- [🖥️ UX/UI](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/UX-UI)
+Documentación acerca del Diseño de la App Bienestar Plus.
+
 - [🧱 Etapa de Maquetado](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Etapa-de-Maquetado)  
 Informe general acerca de la etapa de maquetado.
 
