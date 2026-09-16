@@ -16,13 +16,15 @@
 * [📈 Diagrama de Paquetes y Clases ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Diagrama-de-Paquetes-y-Clases-del-Sistema)  
 * [📈 Diagrama Entidad Relacion ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Diagrama-Entidad-Relacion-(DER))  
 
-## [🤹🏻Scrum: Ceremonias y Artefactos](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Scrum:-Ceremonias-y-Artefactos) 
+## [🤹🏻 Scrum: Ceremonias y Artefactos](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Scrum:-Ceremonias-y-Artefactos) 
 * [🏃 Sprints Reviews y Retrospectives](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Sprints-Review-y-Retrospective)  
 * [📝 Registro de Actividad](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Registro-de-Actividad) 
 
-## [🐞Testing: Verificacion y Validacion](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Verificacion-y-Validacion) 
+## [🐞 Testing: Verificacion y Validacion](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Verificacion-y-Validacion) 
 
 ## [🏅 Metricas y Optimización del Proyecto](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Metricas) 
+
+## [🖥️ UX/UI](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/UX-UI) 
 
 ## [🧱 Etapa de Maquetado](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Etapa-de-Maquetado)  
 
