@@ -229,7 +229,7 @@ Fecha | Actividad | Integrante/s | Participación Activa
 
 ---
 
-## 🟢 Daily #1 - Lunes 07 de Septiembre de 2025
+## 🟢 Daily #1 - Lunes 07 de Septiembre de 2026
 - **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia, Santiago Bustos
 - **Impedimentos**: Actualización Mockup Figma
 
