@@ -8,8 +8,7 @@
 | Eric Heredia                | [@Heredia-Eric](https://github.com/Heredia-Eric)         | Design Team                  |
 | Franco Rodrigo Miranda      | [@MirandaFrancoCBA](https://github.com/MirandaFrancoCBA) | Dev Team                     |
 | Nahir Nicolás Ñañez         | [@nahir1009](https://github.com/nahir1009)               | Design Team                  |
-| Matias Rios                 | [@LeonMatias22](https://github.com/LeonMatias22)         | Dev Team                     |
-| Cristian Vellio             | [@CristianVellio](https://github.com/CristianVellio)     | Scrum Master/Dev Team                 |
+| Cristian Vellio             | [@CristianVellio](https://github.com/CristianVellio)     | Scrum Master/Dev Team        |
 
 ---
 
@@ -215,6 +214,24 @@ Fecha | Actividad | Integrante/s | Participación Activa
 ## 🟢 Daily #6 - Martes 14 de Octubre de 2025
 - **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia, Santiago Bustos, Matías Ríos.
 - **Impedimentos**: Ninguno.
+
+---
+
+---
+
+## 🏃 Sprint 7
+
+## 🟢 Planning #0 - Viernes 04 de Septiembre de 2026
+- **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia, Santiago Bustos
+- **Impedimentos**: Ninguno
+
+---
+
+---
+
+## 🟢 Daily #1 - Lunes 07 de Septiembre de 2025
+- **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia, Santiago Bustos
+- **Impedimentos**: Actualización Mockup Figma
 
 ---
 
