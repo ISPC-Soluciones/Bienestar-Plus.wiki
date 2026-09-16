@@ -20,6 +20,8 @@
 * [🏃 Sprints Reviews y Retrospectives](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Sprints-Review-y-Retrospective)  
 * [📝 Registro de Actividad](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Registro-de-Actividad) 
 
+## [🐞Testing: Verificacion y Validacion](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Verificacion-y-Validacion) 
+
 ## [🏅 Metricas y Optimización del Proyecto](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Metricas) 
 
 ## [🧱 Etapa de Maquetado](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Etapa-de-Maquetado)  
