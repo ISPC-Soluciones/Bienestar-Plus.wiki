@@ -28,3 +28,5 @@
 
 ## [🧱 Etapa de Maquetado](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Etapa-de-Maquetado)  
 
+## [💼 Gestion del Proyecto](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/gestion-del-proyecto)  
+
