@@ -22,6 +22,9 @@ Guía de Diagramas para Bienestar Plus: Un Lenguaje Visual para la Arquitectura 
 - [🤹🏻Scrum: Ceremonias y Artefactos](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Scrum:-Ceremonias-y-Artefactos)  
 Documentación para mostrar de forma clara y transparente nuestra Implementación del marco de trabajo Scrum en el proyecto BienestarPlus.
 
+- [🐞Testing: Verificacion y Validacion](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Verificacion-y-Validacion)  
+Documentación para mostrar el proceso de Verificacion y Validacion del programa.
+
 - [🏅Métricass y Optimización del Proyecto](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Metricas)  
 Documentación acerca del monitoreo y el análisis del rendimiento de Bienestar Plus.
 
