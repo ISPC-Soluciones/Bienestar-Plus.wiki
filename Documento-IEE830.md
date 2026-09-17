@@ -151,7 +151,7 @@ Este documento especifica los requisitos del sistema **BienestarPlus**, orientad
 * RF-10: El sistema debe validar las credenciales ingresadas y notificar en caso de error.
 * RF-11: El sistema debe permitir la recuperación de contraseña mediante envío automático de correo electrónico.
 * RF-12: El sistema debe enviar automáticamente un correo de bienvenida luego del registro exitoso de un usuario.
-* RF-36: El sistema debe permitir a los usuarios autenticarse mediante Google utilizando el protocolo OAuth. 
+* RF-37: El sistema debe permitir a los usuarios autenticarse mediante Google utilizando el protocolo OAuth. 
 
 
 ### Módulo de Gestión de Contenido y Bienestar
