@@ -78,6 +78,9 @@ Fecha | Actividad | Integrante/s | Participación Activa
 04 de septiembre de 2026  | Planning Sprint 7 | Todo el Equipo | ✅
 07 de septiembre de 2026  | Daily 1 | Todo el Equipo | ✅
 14 de septiembre de 2026  | Planning Sprint 7 Testing - Milestone| Todo el Equipo | ✅
+16 de septiembre de 2026  | Daily 2 | Todo el Equipo | ✅
+17 de septiembre de 2026  | Daily 3 | Nahir Ñañez, Franco Miranda, Cristian Vellio, Eric heredia | ✅
+17 de septiembre de 2026  | Cierre Sprint 7 Testing + Entrega de Documentación QA| Todo el Equipo | ✅
 
 
 # 🗂️ Minutas de Dailys
@@ -232,6 +235,20 @@ Fecha | Actividad | Integrante/s | Participación Activa
 ## 🟢 Daily #1 - Lunes 07 de Septiembre de 2026
 - **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia, Santiago Bustos
 - **Impedimentos**: Actualización Mockup Figma
+
+---
+
+---
+## 🟢 Daily #2 - Miercoles 16 de Septiembre de 2026
+- **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia, Santiago Bustos
+- **Impedimentos**: Documentacion QA
+
+---
+
+---
+## 🟢 Daily #3 - Jueves 17 de Septiembre de 2026
+- **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia
+- **Impedimentos**: Ninguno
 
 ---
 
