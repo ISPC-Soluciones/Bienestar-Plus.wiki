@@ -238,18 +238,43 @@ Este documento especifica los requisitos del sistema **BienestarPlus**, orientad
 
 ## 3.1.1 Product Backlog
 
-| ID   | Historia de Usuario                                                                                                             | Prioridad | Estado    |
-|------|----------------------------------------------------------------------------------------------------------------------------------|-----------|-----------|
-| US01 | Como usuario, quiero poder ver al llegar al ingresar al sitio una landing page a la que volver como HOME del sitio.                             | ALTA      | Completada |
-| US02 | Como usuario, quiero poder ver una página informativa con la descripción del proyecto y el equipo de trabajo.                                                        | ALTA      | Completada |
-| US03 | Como usuario, quiero registrarme con mi correo electrónico y contraseña para poder crear una cuenta.      | ALTA      | Completada |
-| US04 | Como usuario, quiero ver una navbar que me permita navegar por las diferentes secciones del sitio de manera cómoda.                                         | ALTA     | Completada |
-| US05 | Como usuario, quiero ver un footer que contenga la información pertinente de la organización, como logo, ubicación, contacto, redes sociales.                                        | ALTA     | Completada |
-| US06 | Como usuario, quiero iniciar sesión para acceder a mis datos registrados.                             | BAJA     | Completada |
-| US07 | Como usuario, al iniciar sesión quiero poder ver la página de mi perfil, que muestre mis datos y la sección mis hábitos, con acceso a la sección de mi Tablero.                                                   | ALTA      | Completada |
-| US08 | Como usuario, quiero cargar, ver, editar, borrar, mis hábitos diarios de alimentación, sueño, ejercicio e hidratación para llevar un seguimiento en mi perfil.                                                 | ALTA      | Completada |
- | US09 | Como usuario, quiero ver barras de progreso semanales/mensuales para motivarme a mejorar en mi Tablero.                                                 | BAJA      | Completada |
-| US10 | Como usuario, quiero recibir recordatorios diarios para no olvidar completar mis hábitos.                                                 | BAJA      | Pendiente |
-| US11 | Como usuario, quiero ver una checklist diaria del progreso de mis objetivos de bienestar completados.                                                 | BAJA      | Pendiente |
-| US12 | Como usuario, quiero ver un resumen general de mi rendimiento en el dashboard.                                                 | BAJA      | Completada |
-| US13 | Como administrador, quiero visualizar estadísticas generales de uso del sistema                                                 | BAJA | Completada |
+El siguiente listado presenta de forma resumida las Historias de Usuario vigentes del proyecto. Los criterios de aceptación, dependencias y escenarios detallados se encuentran definidos en el Product Backlog del proyecto.
+
+| ID | Historia de Usuario | Prioridad | Estado |
+|---|---|---|---|
+| US01 | Como usuario, quiero poder ver al ingresar al sitio una landing page a la que volver como HOME del sitio. | ALTA | Completada |
+| US02 | Como usuario, quiero poder ver una página informativa con la descripción del proyecto y el equipo de trabajo. | ALTA | Completada |
+| US03 | Como usuario, quiero registrarme con mi correo electrónico y contraseña para poder crear una cuenta. | ALTA | Completada |
+| US04 | Como usuario, quiero ver una navbar que me permita navegar por las diferentes secciones del sitio de manera cómoda. | ALTA | Completada |
+| US05 | Como usuario, quiero ver un footer que contenga la información pertinente de la organización, como logo, contacto y redes sociales. | ALTA | Completada |
+| US06 | Como usuario, quiero poder ver la página de inicio de sesión para acceder a mis datos registrados. | ALTA | Completada |
+| US07 | Como usuario, al iniciar sesión quiero poder ver la página de mi perfil, que muestre mis datos y la sección mis hábitos, con acceso a la sección de mi tablero. | ALTA | Completada |
+| US08 | Como usuario, quiero cargar, ver, editar y borrar mis hábitos diarios de alimentación, sueño, ejercicio e hidratación para llevar un seguimiento en mi perfil. | ALTA | Completada |
+| US09 | Como usuario, quiero ver barras de progreso semanales/mensuales para motivarme a mejorar en Mi Tablero. | BAJA | Completada |
+| US10 | Como usuario, quiero recibir una recomendación de enfoque de ejercicio basada en mi IMC al registrarme, para mantenerme comprometido y optimizar mi rutina inicial. | ALTA | Completada |
+| US11 | Como usuario, quiero visualizar una checklist de los objetivos de bienestar completados. | BAJA | Completada |
+| US12 | Como usuario, quiero ver un resumen general de mi rendimiento en el dashboard. | BAJA | Pendiente |
+| US13 | Como administrador, quiero visualizar estadísticas generales del sistema en el dashboard. | BAJA | Completada |
+| US14 | Como administrador, quiero almacenar datos de logs en una BD No Relacional de MongoDB. | ALTA | Pendiente |
+| US15 | Como usuario, quiero cambiar mi imagen (foto) de perfil. | MEDIA | Completada |
+| US16 | Como administrador, quiero poder cargar una imagen descriptiva a cada ejercicio. | MEDIA | Pendiente |
+| US17 | Como usuario, quiero ver contenido de noticias pertinente en la Landing Page mediante una API externa. | BAJA | Completada |
+| US18 | Como usuario, quiero poder crear y modificar un Plan Nutricional. | ALTA | Pendiente |
+| US19 | Como usuario, quiero poder recibir recursos de material de apoyo y bienestar psicológico. | ALTA | Pendiente |
+| US20 | Como usuario, quiero recibir un correo para recuperar mi contraseña en caso de olvidarla para poder volver a acceder a mi cuenta. | ALTA | Pendiente |
+| US21 | Como usuario, quiero disponer de un checkbox en mis hábitos nutricionales. | MEDIA | Completada |
+| US22 | Como usuario, quiero disponer de un checkbox en mis hábitos de hidratación para constatar mi ingesta de agua. | BAJA | Pendiente |
+| US23 | Como usuario, quiero disponer de un checkbox en mis hábitos psicológicos para constatar mis horas de sueño. | BAJA | Pendiente |
+| US24 | Como usuario, quiero recibir notificaciones a modo de recordatorios/alerta de nuevo contenido agregado, como nuevos ejercicios y actualizaciones. | ALTA | Completada |
+| US25 | Como administrador, quiero visualizar estadísticas y métricas generales de los logs de inicio de sesión de los usuarios. | ALTA | Pendiente |
+| US26 | Como usuario, quiero ver, editar y borrar mis datos personales para mantener actualizado mi perfil. | ALTA | Completada |
+| US27 | Como usuario, quiero visualizar calorías de mis comidas diarias para mejorar mis hábitos nutricionales. | MEDIA | Pendiente |
+| US28 | Como usuario, quiero recibir una alerta/notificación para recordar completar los checkbox de hábitos nutricionales cuando no los haya completado. | BAJA | Pendiente |
+| US29 | Como administrador, quiero poder eliminar usuarios si pasan más de 365 días inactivos o suben contenido inapropiado. | ALTA | Pendiente |
+| US30 | Como usuario, quiero poder cambiar a modo nocturno para mejorar mi experiencia de usuario. | BAJA | Pendiente |
+| US31 | Como administrador, quiero poder exportar y descargar las métricas y estadísticas del sistema en formato CSV o Excel para realizar análisis externos del comportamiento de los usuarios. | MEDIA | Pendiente |
+| US32 | Como usuario, quiero poder exportar y descargar mis hábitos y estadísticas en formato CSV o Excel para poder analizar mi progreso fuera de la aplicación. | MEDIA | Pendiente |
+| US33 | Como usuario, quiero que mis hábitos registrados permanezcan almacenados en el sistema para poder visualizar y continuar mi seguimiento diario en cualquier momento. | ALTA | Completada |
+| US34 | Como usuario, quiero recibir un correo de bienvenida con información inicial y recomendaciones para comenzar a utilizar correctamente la plataforma. | MEDIA | Pendiente |
+| US35 | Como usuario, quiero poder iniciar sesión utilizando un proveedor externo mediante OAuth, como Google, para acceder a mi cuenta de BienestarPlus de forma segura y sencilla. | ALTA | Completada |
+| US36 | Como administrador, quiero poder buscar y filtrar la lista de usuarios por nombre/email, mes y año de registro, y rol, para poder ubicar rápidamente a un usuario específico o un grupo de usuarios. | MEDIA | Completada |
