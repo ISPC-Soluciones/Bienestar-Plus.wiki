@@ -35,7 +35,7 @@ Este documento describe el desarrollo de una aplicación web orientada al seguim
 
 ### Funcionalidades Incluidas
 
-* Registro e inicio de sesión con autenticación segura (JWT).
+* Registro e inicio de sesión mediante credenciales y autenticación OAuth con Google, utilizando sesiones gestionadas por Django.
 * Gestión de perfiles de usuario y personalización de preferencias.
 * Dashboard interactivo con métricas visuales del progreso del usuario.
 * Registro y seguimiento de hábitos diarios (alimentación, sueño, hidratación, ejercicio).
@@ -105,7 +105,7 @@ Este documento especifica los requisitos del sistema **BienestarPlus**, orientad
 
 ## 2.1 Perspectiva del Producto
 
-**BienestarPlus** será una aplicación web autónoma accesible desde navegadores modernos, diseñada para el registro y seguimiento de hábitos diarios de salud. No requerirá instalaciones locales ni dependerá de integraciones externas. Su diseño será responsivo para adaptarse tanto a computadoras como a dispositivos móviles.
+**BienestarPlus** será una aplicación web autónoma accesible desde navegadores modernos, diseñada para el registro y seguimiento de hábitos diarios de salud. El sistema integra servicios externos cuando son necesarios para determinadas funcionalidades, como Google OAuth para la autenticación de usuarios. Su diseño será responsivo para adaptarse tanto a computadoras como a dispositivos móviles.
 
 ## 2.2 Características de los Usuarios
 
@@ -126,7 +126,7 @@ Este documento especifica los requisitos del sistema **BienestarPlus**, orientad
 * El sistema estará disponible únicamente como una aplicación web, por lo que requiere acceso a Internet para su uso. No se contempla el desarrollo de una versión de escritorio o móvil nativa en esta etapa.
 * El diseño debe ser compatible con navegadores modernos (Chrome, Firefox, Edge) y con dispositivos móviles mediante diseño responsivo.
 * El desarrollo del sistema se realizará utilizando tecnologías como HTML, CSS, JavaScript y frontend con Framework Angular; backend con Django Rest Framework.
-* No se implementarán funcionalidades avanzadas como autenticación segura.
+* La autenticación y el acceso a funcionalidades protegidas deberán gestionarse mediante mecanismos seguros provistos por Django y los proveedores externos de autenticación autorizados.
 
 
 
@@ -151,6 +151,7 @@ Este documento especifica los requisitos del sistema **BienestarPlus**, orientad
 * RF-10: El sistema debe validar las credenciales ingresadas y notificar en caso de error.
 * RF-11: El sistema debe permitir la recuperación de contraseña mediante envío automático de correo electrónico.
 * RF-12: El sistema debe enviar automáticamente un correo de bienvenida luego del registro exitoso de un usuario.
+* RF-36: El sistema debe permitir a los usuarios autenticarse mediante Google utilizando el protocolo OAuth. 
 
 
 ### Módulo de Gestión de Contenido y Bienestar
@@ -203,7 +204,7 @@ Este documento especifica los requisitos del sistema **BienestarPlus**, orientad
 ### Módulo de Autenticación
 
 * RNF-08: El sistema debe contener formularios que validen datos en tiempo real y muestran mensajes claros de error.
-* RNF-09: El sistema debe implementar autenticación mediante JWT para proteger las sesiones de usuario.
+* RNF-09: El sistema debe gestionar la autenticación de usuarios mediante sesiones seguras administradas por Django, incluyendo la integración con proveedores externos de autenticación OAuth autorizados.
 * RNF-10: El sistema debe almacenar las contraseñas de los usuarios cifradas utilizando mecanismos seguros de encriptación.
 * RNF-11: El sistema debe permitir la comunicación entre cliente y servidor mediante https.
 * RNF-12: El sistema debe manejar control de acceso basado en roles y permisos.
