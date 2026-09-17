@@ -20,7 +20,7 @@ El Plan de Pruebas define el alcance, la estrategia, los tipos de pruebas,
 el entorno de ejecución y los criterios utilizados para verificar y validar
 el funcionamiento de Bienestar Plus.
 
-**Documento:** [Plan de Pruebas](PEGAR_LINK)
+**Documento:** [Plan de Pruebas](https://docs.google.com/document/d/1oNK28OXsnhinks1ZcADVtE1ZYuuMeaLc/edit?usp=sharing&ouid=113527397650609564073&rtpof=true&sd=true)
 
 ---
 
@@ -44,7 +44,7 @@ La planilla contiene, entre otros datos:
 - Prioridad.
 - Evidencia de ejecución.
 
-**Planilla:** [Casos de Prueba](PEGAR_LINK)
+**Planilla:** [Casos de Prueba](https://docs.google.com/spreadsheets/d/12mF9O-vqIWV-2owjwIOOY1o8HYf1OIpQ/edit?usp=sharing&ouid=102335837298818203741&rtpof=true&sd=true)
 
 ---
 
@@ -77,7 +77,7 @@ el defecto, incluyendo:
 - Evidencia.
 - Estado del defecto.
 
-**Bugs reportados:** [GitHub Issues](PEGAR_LINK_ISSUES)
+**Bugs reportados:** [GitHub Issues](https://github.com/orgs/ISPC-Soluciones/projects/2)
 
 ---
 
@@ -93,9 +93,9 @@ Requerimiento → Historia de Usuario → Caso de Prueba → Evidencia → Resul
 
 ### Documentos relacionados
 
-- [Documento IEEE830](PEGAR_LINK)
-- [Product Backlog](PEGAR_LINK)
-- [Casos de Prueba](PEGAR_LINK)
+- [Documento IEEE830](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/documento-IEE830)
+- [Product Backlog](https://docs.google.com/spreadsheets/d/1TpnUzdSN9ahVm-3kN5u4k39vle1eRuLk/edit?usp=sharing&ouid=102335837298818203741&rtpof=true&sd=true)
+- [Casos de Prueba](https://docs.google.com/spreadsheets/d/12mF9O-vqIWV-2owjwIOOY1o8HYf1OIpQ/edit?usp=sharing&ouid=102335837298818203741&rtpof=true&sd=true)
 
 ---
 
@@ -106,9 +106,9 @@ tablero Kanban del proyecto.
 
 El flujo utilizado contempla los siguientes estados:
 
-Product Backlog → To Do → In Progress → Testing (QA) → Done
+Product Backlog → En Progreso → Review → Completado
 
-**Tablero Kanban:** [Project Board](PEGAR_LINK)
+**Tablero Kanban:** [Project Board](https://github.com/orgs/ISPC-Soluciones/projects/2/views/1)
 
 ---
 
@@ -125,12 +125,3 @@ El detalle actualizado de cada ejecución y sus evidencias se encuentra
 disponible en la planilla de testing.
 
 ---
-
-## Documentación relacionada
-
-- [Plan de Pruebas](PEGAR_LINK)
-- [Planilla de Casos de Prueba](PEGAR_LINK)
-- [Documento IEEE830](PEGAR_LINK)
-- [Product Backlog](PEGAR_LINK)
-- [Reporte de Bugs / Issues](PEGAR_LINK)
-- [Kanban / Project Board](PEGAR_LINK)
