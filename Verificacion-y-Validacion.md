@@ -20,7 +20,7 @@ El Plan de Pruebas define el alcance, la estrategia, los tipos de pruebas,
 el entorno de ejecución y los criterios utilizados para verificar y validar
 el funcionamiento de Bienestar Plus.
 
-**Documento:** [Plan de Pruebas](https://docs.google.com/document/d/1oNK28OXsnhinks1ZcADVtE1ZYuuMeaLc/edit?usp=sharing&ouid=113527397650609564073&rtpof=true&sd=true)
+**Documento:** [Plan de Pruebas](https://docs.google.com/document/d/1Hmdz2H-MS4j0QO9XEg4o_snRZdeFlL82/edit)
 
 ---
 
