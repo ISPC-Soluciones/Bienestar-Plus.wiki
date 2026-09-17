@@ -77,7 +77,7 @@ el defecto, incluyendo:
 - Evidencia.
 - Estado del defecto.
 
-**Bugs reportados:** [GitHub Issues](https://github.com/orgs/ISPC-Soluciones/projects/2)
+**Bugs reportados:** [GitHub Issues](https://github.com/ISPC-Soluciones/Bienestar-Plus/issues)
 
 ---
 
