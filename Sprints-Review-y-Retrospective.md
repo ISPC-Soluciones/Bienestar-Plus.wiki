@@ -343,7 +343,7 @@
 
 ### ✅ Tareas completadas:
 
-| ID   | Historia de Usuario                                                                                                             | Prioridad | Estado    |
+| ID   | Descripcion / US                                                                                                             | Prioridad | Estado    |
 |------|----------------------------------------------------------------------------------------------------------------------------------|-----------|-----------|
 | #TK83| Dockerizacion del Frontend y el Backend                            | ALTA| Completada |
 | #TK84 | Deploy del Frontend y el Backend en Vercel, y Verificación de Interconectividad                                   | ALTA      | Completada |
@@ -379,3 +379,64 @@
 * Optimización y monitoreo: Implementar herramientas de seguimiento de errores y rendimiento sobre los servicios ya desplegados en producción.
 
 * Refinamiento de pruebas E2E: Ampliar la cobertura de pruebas automatizadas con Playwright o herramientas similares para validar flujos críticos directamente sobre el entorno cloud.
+
+
+## 📅 Sprint: `Sprint N°7`
+
+---
+
+## ✅ Sprint Review
+## 📆 Fecha: `17/09/2026`
+
+### 👥 Participantes:
+- **Scrum Master:** `Vellio, Cristian Adrian`
+- **Product Owner:** `Ramiro Ceballos y Florencia Garcia`
+- **Dev Team:** `Bustos, Santiago Andres Roque`, `Heredia, Eric Victor Hugo`, `Ñañez, Nahir Nicolas`,  `Miranda, Franco Rodrigo`
+
+
+### ✅ Tareas completadas:
+
+| ID   | Descripcion / US                                                                                                             | Prioridad | Estado    |
+|------|----------------------------------------------------------------------------------------------------------------------------------|-----------|-----------|
+| #TK81| Integrar autenticación OAuth con Google y sesiones Django (#US35)                           | ALTA| Completada |
+| #TK82 | Integrar inicio de sesión con Google en Angular (#US35)                                     | ALTA      | Completada |
+| #TK87 | Implementar filtros de búsqueda, mes, año y rol en Admin > Usuarios (#US36)                                     | ALTA      | Completada |
+| #TK92 | Implementar recuperación segura de contraseña por correo electrónico (#US20)                                     | ALTA      | Completada |
+| #TK91 | Enviar correo de bienvenida al registrar un usuario (#US34)                                     | ALTA      | Completada |
+| #TK95 | Backend: Implementar endpoint de generación y descarga de PDF para la rutina del usuario (#US1)                                     | ALTA      | Completada |
+| #TK96 | Frontend - Integración del botón y consumo del servicio de descarga de PDF de la rutina (#US31)                                     | ALTA      | Completada |
+| #TK94 | Agregar notificaciones para cuando se agreguen y actualicen nuevos ejercicios (#US24)                                     | ALTA      | Completada |
+| #TK93 | crear y revisar la lógica de notificaciones para implementar notificaciones en tiempo real (#US24)                                     | ALTA      | Completada |
+
+
+
+
+## 🔄 Sprint Retrospective
+
+- Para visualizar el documento visita [aquí](https://ideaboardz.com/for/Retrospectiva%20Sprint%207/5839097)
+
+## 📆 Fecha: `17/09/2026`
+
+### 👥 Participantes:
+- **Scrum Master:** `Vellio, Cristian Adrian`
+- **Dev Team:** `Bustos, Santiago Andres Roque`, `Heredia, Eric Victor Hugo`, `Ñañez, Nahir Nicolas`, `Miranda, Franco Rodrigo`
+
+### ✅ ¿Qué salió bien?
+
+* Integración exitosa de flujos complejos de autenticación: Se logró implementar de punta a punta el inicio de sesión con Google OAuth tanto en el backend de Django como en el cliente de Angular, mejorando notablemente la experiencia de acceso de los usuarios.
+
+* Robustecimiento de la comunicación y notificaciones: Se completó la implementación de correos transaccionales (bienvenida y recuperación segura de contraseña) y un sistema de notificaciones en tiempo real muy sólido ante la creación o actualización de ejercicios.
+
+* Generación dinámica de reportes: Se concretó de forma excelente el desarrollo del backend con ReportLab y su consumo en el frontend para permitir la descarga de rutinas personalizadas en formato PDF con la identidad visual de la app.
+
+### 🚀 ¿Qué podemos mejorar?
+
+* Gestión de dependencias externas y credenciales: Centralizar y documentar con mayor rigor la configuración de claves de APIs externas (como Google OAuth y servicios de correo como Brevo) para evitar fricciones al levantar entornos nuevos.
+
+* Optimización de pruebas integrales: Dado el alto volumen de funcionalidades agregadas en este sprint (websockets, auth, servicios de correo y generación de PDFs), se requiere ampliar las pruebas automatizadas para asegurar que los cambios cruzados no generen regresiones imprevistas.
+
+### 🧠 Acciones para el próximo sprint:
+
+* Auditoría de seguridad y validaciones: Realizar una revisión exhaustiva de los tokens de recuperación de contraseña, flujos de sesión y permisos de administrador en las vistas y filtros nuevos.
+
+* Refinamiento de la experiencia de usuario (UX): Monitorear el comportamiento de las notificaciones en tiempo real y la descarga de PDFs en distintos dispositivos para asegurar una respuesta fluida y sin demoras.
