@@ -108,32 +108,37 @@ El producto final está orientado a brindar una solución accesible y efectiva q
 
 Este documento especifica los requisitos del sistema **BienestarPlus**, orientado a fomentar hábitos saludables mediante el registro, seguimiento y visualización de actividades diarias.
 
-- **Sección 1: Introducción**  
-  Define el propósito, alcance, público objetivo y visión general del sistema.
-- **Sección 2: Descripción General**  
-  Describe la perspectiva del producto, características de los usuarios, restricciones, supuestos y dependencias.
-- **Sección 3: Requisitos Específicos**  
-  Detalla los requisitos funcionales y no funcionales, incluyendo el Product Backlog.
+- **Sección 1: Introducción**: Define el propósito del sistema, los objetivos específicos del proyecto y el alcance técnico integral.
+- **Sección 2: Descripción General**: Detalla la perspectiva del producto, el perfil de los usuarios, las restricciones de infraestructura y las dependencias tecnológicas.
+- **Sección 3: Requisitos Específicos**: Consolida los requerimientos funcionales y no funcionales, junto con el Product Backlog priorizado que guía el ciclo de desarrollo ágil.
 
 # 2. Descripción General
 
 ## 2.1 Perspectiva del Producto
 
-**BienestarPlus** será una aplicación web autónoma accesible desde navegadores modernos, diseñada para el registro y seguimiento de hábitos diarios de salud. El sistema integra servicios externos cuando son necesarios para determinadas funcionalidades, como Google OAuth para la autenticación de usuarios. Su diseño será responsivo para adaptarse tanto a computadoras como a dispositivos móviles.
+Bienestar Plus es una aplicación web dinámica, desarrollada bajo un esquema full-stack moderno, concebida como una solución integral para el seguimiento de la salud y el bienestar. A diferencia de las herramientas convencionales de registro, el sistema integra una arquitectura robusta que combina persistencia relacional (PostgreSQL) y no relacional (MongoDB) para garantizar tanto la integridad de los datos transaccionales como la auditabilidad de la actividad del usuario.
+
+El producto está diseñado para ser:
+
+* Accesible: Totalmente basado en web, sin requerir instalaciones locales, optimizado para navegadores modernos y dispositivos de cualquier factor de forma mediante un diseño responsive.
+* Interoperable: Capaz de extender sus capacidades funcionales mediante la integración con servicios de terceros (noticias de bienestar, autenticación OAuth), proporcionando una experiencia conectada.
+* Seguro y Escalable: Construido utilizando mecanismos de autenticación mediante sesiones gestionadas por Django, OAuth, HTTPS y control de acceso basado en roles (RBAC), diseñado para escalar según las necesidades de gestión de hábitos de los usuarios y el control administrativo centralizado. 
+* Evolutivo: Gracias a su arquitectura modular basada en Angular (Componentes Standalone) y Django REST Framework, el sistema permite una evolución continua y un despliegue simplificado mediante entornos contenerizados (Docker).
+
 
 ## 2.2 Características de los Usuarios
 
-### Administrador
+| Tipo de Usuario | Administrador|
+|---------------|--------------------------------------------------------------------------------------|
+| Formación | Posee conocimientos básicos en el manejo de herramientas informáticas.|
+| Capacidades | Puede realizar acciones de control y gestión del sistema, como mantenimiento, supervisión de datos, y actualización de contenido.|
+| Actividades Principales | Administración general del sistema, revisión de métricas de usuarios y control de funcionamiento.|
 
-- **Formación:** Conocimientos básicos en herramientas informáticas.
-- **Capacidades:** Control y gestión del sistema, mantenimiento de datos, actualización de contenido.
-- **Actividades Principales:** Administración general del sistema y revisión de métricas de usuarios.
-
-### Usuario Estándar
-
-- **Formación:** Conocimientos básicos en el uso de entornos web.
-- **Capacidades:** Registro, consulta y visualización de información sobre hábitos saludables.
-- **Actividades Principales:** Carga de datos y seguimiento de su propio progreso.
+| Tipo de Usuario | Estándar |
+|---------------|--------------------------------------------------------------------------------------|
+| Formación | Cuenta con conocimientos básicos del uso de entornos web.|
+| Capacidades | Interactúa con la aplicación para registrar, consultar y visualizar información relacionada con sus hábitos saludables.|
+| Actividades Principales | Carga de datos, revisión de sus estadísticas personales, y seguimiento del progreso individual.|
 
 ## 2.3 Restricciones
 
