@@ -6,4 +6,4 @@ Bienvenido al centro de documentación oficial de **Bienestar Plus**. Esta secci
 Instrucciones para la instalación y uso local.
 
 - [📖 Manual de Uso](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/manual-de-uso)  
-Breve descripción de las funcionalidades y uso básico de la aplicación Bienestar Plus.
+Descripción de las funcionalidades y uso básico de la aplicación Bienestar Plus.
