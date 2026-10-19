@@ -5,6 +5,7 @@ Para visualizar el documento visita [aquí](https://docs.google.com/document/d/1
 | Fecha | Revisión | Autor           | Verificado dep. Calidad. |
 |-------|----------|-----------------|--------------------------|
 | 2025  | 1.0.0    | ISPC Soluciones | Cristian Vellio          |
+| 2026  | 2.0.0    | ISPC Soluciones | Cristian Vellio          |
 
 
 ## 1. Introducción
