@@ -142,10 +142,14 @@ El producto está diseñado para ser:
 
 ## 2.3 Restricciones
 
-* El sistema estará disponible únicamente como una aplicación web, por lo que requiere acceso a Internet para su uso. No se contempla el desarrollo de una versión de escritorio o móvil nativa en esta etapa.
-* El diseño debe ser compatible con navegadores modernos (Chrome, Firefox, Edge) y con dispositivos móviles mediante diseño responsivo.
-* El desarrollo del sistema se realizará utilizando tecnologías como HTML, CSS, JavaScript y frontend con Framework Angular; backend con Django Rest Framework.
-* La autenticación y el acceso a funcionalidades protegidas deberán gestionarse mediante mecanismos seguros provistos por Django y los proveedores externos de autenticación autorizados.
+* Plataforma y Conectividad: El sistema se despliega exclusivamente como una aplicación web, requiriendo una conexión a Internet activa para su funcionamiento y acceso a servicios externos (APIs, correos electrónicos). No se contempla el desarrollo de aplicaciones nativas (móviles o escritorio) en esta fase.
+* Compatibilidad: El front-end debe garantizar una experiencia consistente en navegadores web modernos (Google Chrome, Mozilla Firefox, Microsoft Edge) y mantener una visualización óptima en dispositivos móviles, tablets y escritorio mediante diseño responsivo.
+* Stack Tecnológico Obligatorio: El desarrollo debe ceñirse estrictamente al stack definido: Angular 20+ (con componentes standalone y TypeScript) para el frontend, y Django REST Framework para el backend. No se permite el uso de otros frameworks web para el núcleo de la aplicación.
+* Infraestructura de Despliegue: La ejecución local y el entorno de desarrollo deben estar garantizados mediante Docker y Docker Compose. El sistema debe ser capaz de levantarse mediante un comando único, manteniendo la integridad entre los servicios de BD relacional (PostgreSQL), BD no relacional (MongoDB) y el entorno de ejecución del backend.
+* Políticas de Seguridad: Es imperativo el uso de HTTPS para toda comunicación entre cliente y servidor. Se prohíbe el almacenamiento de credenciales en texto plano y se deberán gestionar de forma segura las sesiones de autenticación y las credenciales asociadas a proveedores OAuth. 
+* Dependencias de Terceros: La integración con APIs externas (Google, APIs de salud, etc.) está sujeta a la disponibilidad y políticas de uso de los proveedores. El sistema debe manejar de forma elegante la interrupción temporal o fallos en estos servicios externos sin comprometer la operatividad de los módulos core.
+* Cumplimiento de Estándares: Todo desarrollo debe alinearse con las convenciones definidas en la Definition of Done (DoD), incluyendo la obligatoriedad de pasar la peer review y las pruebas de integración antes de cualquier despliegue a la rama principal.
+
 
 
 
@@ -163,6 +167,7 @@ El producto está diseñado para ser:
 * RF-06: El sistema debe mostrar la siguiente sección: Página de Inicio de Sesión y Registro.
 * RF-07: El sistema debe permitir cambiar entre modo claro y modo nocturno.
 
+
 ### Módulo de Autenticación
 
 * RF-08: El sistema debe permitir el registro de nuevos usuarios mediante un formulario de alta.
@@ -170,22 +175,24 @@ El producto está diseñado para ser:
 * RF-10: El sistema debe validar las credenciales ingresadas y notificar en caso de error.
 * RF-11: El sistema debe permitir la recuperación de contraseña mediante envío automático de correo electrónico.
 * RF-12: El sistema debe enviar automáticamente un correo de bienvenida luego del registro exitoso de un usuario.
-* RF-37: El sistema debe permitir a los usuarios autenticarse mediante Google utilizando el protocolo OAuth. 
+* RF-37: El sistema debe permitir a los usuarios autenticarse mediante Google utilizando el protocolo OAuth. Cuando el correo electrónico validado por el proveedor corresponda a un usuario existente, el sistema deberá asociar la autenticación con dicho usuario sin generar registros duplicados. Cuando el correo no corresponda a un usuario existente, el sistema deberá crear un nuevo usuario y permitirle completar posteriormente los datos requeridos de su perfil. 
+
 
 
 ### Módulo de Gestión de Contenido y Bienestar
 
-* RF-13: El sistema debe calcular el Índice de Masa Corporal (IMC) del usuario basado en los datos de PerfilSalud.
+* RF-13: El sistema debe calcular el Índice de Masa Corporal (IMC) del usuario basado en los datos de ```PerfilSalud```.
 * RF-14: El sistema debe gestionar (CRUD) las entidades de Recursos de Bienestar.
 * RF-15: El sistema debe permitir la subida y visualización de imágenes de perfil de usuario.
 * RF-16: El sistema debe consumir una API externa para mostrar noticias relacionadas con bienestar y salud.
 * RF- 17: El sistema debe permitir al usuario visualizar, editar y eliminar sus datos personales.
 * RF-18: El sistema debe permitir al usuario exportar y descargar hábitos y estadísticas filtradas en formato CSV o Excel.
 
+
 ### Módulo de Registro de Hábitos
 
 * RF-19: El sistema debe permitir al usuario configurar (CRUD) sus hábitos (ej. editar ejercicios).
-* RF-20: El sistema debe permitir el registro de cumplimiento diario (SeguimientoHabito) y almacenar cada entrada con su fecha y valor
+* RF-20: El sistema debe permitir el registro de cumplimiento diario (```SeguimientoHabito```) y almacenar cada entrada con su fecha y valor
 * RF-21: El sistema debe almacenar persistentemente los hábitos y registros del usuario para mantener historial y estadísticas.
 * RF-22: El sistema debe permitir al usuario crear, visualizar, editar y eliminar planes nutricionales.
 * RF-23: El sistema debe permitir registrar hábitos nutricionales mediante checkboxes diarios.
@@ -193,20 +200,24 @@ El producto está diseñado para ser:
 * RF-25: El sistema debe permitir registrar horas de sueño mediante checkboxes diarios.
 * RF-26: El sistema debe mostrar un resumen general del rendimiento y progreso del usuario en el dashboard.
 
+
 ### Módulo de Notificaciones
 
 * RF-27: El sistema debe enviar recomendaciones al usuario.
 * RF-28:  El sistema debe permitir visualizar las notificaciones desde el perfil del usuario.
 * RF-29: El sistema debe enviar recordatorios automáticos al usuario para completar hábitos pendientes.
 
+
 ### Módulo de Administración
 
 * RF-30: El sistema debe proveer una interfaz de Dashboard de Administrador.
 * RF-31: El sistema debe permitir al Administrador realizar operaciones CRUD sobre el catálogo de Ejercicios..
-* RF-32: El sistema debe permitir al Administrador gestionar (CRUD) los recursos educativos (RecursoBienestar).
+* RF-32: El sistema debe permitir al Administrador gestionar (CRUD) los recursos educativos (```RecursoBienestar```).
 * RF-33: Exportación de métricas filtradas. El sistema debe permitir al usuario Administrador descargar las métricas y estadísticas del dashboard en un archivo local. 
 * RF-34: El sistema debe permitir al administrador subir imágenes descriptivas para ejercicios.
 * RF-35: El sistema debe permitir al administrador eliminar usuarios inactivos o que incumplan las políticas del sistema.
+* RF- 36: El sistema debe permitir buscar a los usuarios a través de la implementación de filtros.
+
 
 ## 3.2 Requerimientos No Funcionales
 
@@ -220,26 +231,30 @@ El producto está diseñado para ser:
 * RNF-06: El sistema debe mantener tiempos de carga reducidos entre pantallas.
 * RNF-07: El sistema debe mantener compatibilidad entre navegadores.
 
+
 ### Módulo de Autenticación
 
 * RNF-08: El sistema debe contener formularios que validen datos en tiempo real y muestran mensajes claros de error.
-* RNF-09: El sistema debe gestionar la autenticación de usuarios mediante sesiones seguras administradas por Django, incluyendo la integración con proveedores externos de autenticación OAuth autorizados.
+* RNF-09: El sistema debe gestionar la autenticación de usuarios mediante sesiones seguras administradas por Django, incluyendo la integración con proveedores externos de autenticación OAuth autorizados. 
 * RNF-10: El sistema debe almacenar las contraseñas de los usuarios cifradas utilizando mecanismos seguros de encriptación.
 * RNF-11: El sistema debe permitir la comunicación entre cliente y servidor mediante https.
 * RNF-12: El sistema debe manejar control de acceso basado en roles y permisos.
+
 
 ### Módulo de Gestión de Contenido y Bienestar
 
 * RNF-13: El sistema debe compartir con los usuarios contenido que tenga solo un impacto psicológico positivo (motivacional).
 * RNF-14: El cálculo del IMC y la actualización de la interfaz gráfica deben realizarse en un tiempo menor a 500 milisegundos tras la confirmación de los datos de peso y altura por parte del usuario. 
 
+
 ### Módulo de Registro de Hábitos
 
-* RNF-15: La interfaz del registro de hábitos debe ser fácil de utilizar.
-* RNF-16: El registro de hábitos debe completarse en pocos pasos para mejorar la experiencia de usuario.
-* RFN - 17 El sistema debe mantener consistencia visual en formularios y botones del módulo.
-* RFN - 18 La información registrada debe almacenarse en forma segura y persistente.
-* RFN - 19 Los registros de hábitos deben sincronizarse correctamente con dashboard y métricas.
+* RNF-15: La interfaz del registro de hábitos debe ser fácil de utilizar
+* RNF-16: El registro de hábitos debe completarse en pocos pasos para mejorar la experiencia de usuario
+* RFN - 17 El sistema debe mantener consistencia visual en formularios y botones del módulo
+* RFN - 18 La información registrada debe almacenarse en forma segura y persistente
+* RFN - 19 Los registros de hábitos deben sincronizarse correctamente con dashboard y métricas
+
 
 ### Módulo de Notificaciones
 
@@ -247,9 +262,21 @@ El producto está diseñado para ser:
 * RNF-21: El sistema debe enviar notificaciones/alertas en tiempo real.
 * RNF-22: El sistema debe mostrar una interfaz de notificaciones/alertas claras, intuitivas y fácilmente reconocibles. 
 
+
 ### Módulo de Administración
 
 * RNF-23: El sistema debe proveer gráficos intuitivos y de fácil comprensión.
 * RNF-24: El sistema debe solo  permitir la visualización del dashboard de Administrador al usuario con dicho rol.
 * RNF-25: El sistema debe solicitar confirmación ante acciones críticas.
 * RNF-26: El sistema debe reflejar los cambios en las métricas/estadísticas en tiempo real con la menor dilación.
+
+### Módulo de Infraestructura y Despliegue
+* RNF-27: El sistema debe estar contenerizado mediante Docker, garantizando un entorno de ejecución estandarizado e idéntico tanto para el desarrollo local como para producción (gracias a la orquestación con Docker Compose). 
+* RNF-28: El sistema debe desplegarse en la nube utilizando Vercel como plataforma de alojamiento tanto para el servicio de Frontend como para el Backend.
+* RNF-29: La infraestructura del sistema debe asegurar una comunicación persistente, segura y fluida entre el Frontend, el Backend y la base de datos PostgreSQL alojada en Supabase.
+* RNF-30: El sistema debe garantizar que las comunicaciones en los entornos desplegados utilicen protocolos seguros (HTTPS y variables de entorno protegidas para las credenciales de conexión).
+
+
+## 3.1.1 Product Backlog
+Para ver el Product Backlog completo con las US, Criterios de Aceptación, Matriz de Trazabilidad dirigirse a la sección [🧩 Product Backlog](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Historias-de-Usuario)  
+
