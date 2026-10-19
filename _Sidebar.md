@@ -33,4 +33,6 @@
 ## [📘 Manual de Usuario ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/faq)  
 * [🛠️ Instalación](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/instalacion)  
 * [📖 Manual de Uso](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/manual-de-uso)
+* [❓ Preguntas Frecuentes (FAQ)
+](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/preguntas-frecuentes) 
 
