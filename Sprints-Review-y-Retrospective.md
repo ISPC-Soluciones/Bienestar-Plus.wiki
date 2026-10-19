@@ -440,3 +440,48 @@
 * Auditoría de seguridad y validaciones: Realizar una revisión exhaustiva de los tokens de recuperación de contraseña, flujos de sesión y permisos de administrador en las vistas y filtros nuevos.
 
 * Refinamiento de la experiencia de usuario (UX): Monitorear el comportamiento de las notificaciones en tiempo real y la descarga de PDFs en distintos dispositivos para asegurar una respuesta fluida y sin demoras.
+
+## 📅 Sprint: `Sprint N°8`
+
+---
+
+## ✅ Sprint Review
+## 📆 Fecha: `17/10/2026`
+
+### 👥 Participantes:
+- **Scrum Master:** `Vellio, Cristian Adrian`
+- **Product Owner:** `Ramiro Ceballos y Florencia Garcia`
+- **Dev Team:** `Bustos, Santiago Andres Roque`, `Heredia, Eric Victor Hugo`, `Ñañez, Nahir Nicolas`,  `Miranda, Franco Rodrigo`
+
+
+### ✅ Tareas completadas:
+
+| ID   | Descripcion / US                                                                                                             | Prioridad | Estado    |
+|------|----------------------------------------------------------------------------------------------------------------------------------|-----------|-----------|
+| #TK97| Backend - Preparar datos para el resumen de rendimiento (#US12)                           | ALTA| Completada |
+| #TK98| Frontend - Integrar resumen de rendimiento en Dashboard (#US12)                           | ALTA| Completada |
+| #TK99| Testing - Validar resumen de rendimiento (#US12)                           | MEDIA| Completada |
+
+
+
+
+## 🔄 Sprint Retrospective
+
+- Para visualizar el documento visita [aquí](https://ideaboardz.com/for/Retrospectiva%20Sprint%208/5839103)
+
+## 📆 Fecha: `17/10/2026`
+
+### 👥 Participantes:
+- **Scrum Master:** `Vellio, Cristian Adrian`
+- **Dev Team:** `Bustos, Santiago Andres Roque`, `Heredia, Eric Victor Hugo`, `Ñañez, Nahir Nicolas`, `Miranda, Franco Rodrigo`
+
+### ✅ ¿Qué salió bien?
+
+
+
+### 🚀 ¿Qué podemos mejorar?
+
+
+
+### 🧠 Acciones para el próximo sprint:
+
