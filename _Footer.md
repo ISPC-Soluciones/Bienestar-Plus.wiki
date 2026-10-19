@@ -1,5 +1,10 @@
+
 ---
-<p align="center">
-  <b>Bienestar Plus Wiki</b> • Desarrollado por <b>ISPC Soluciones</b> © 2026<br>
-  <a href="#top">⬆ Volver arriba</a> • <a href="https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki">🏠 Inicio Wiki</a> • <a href="https://github.com/ISPC-Soluciones/Bienestar-Plus">💻 Repositorio</a>
-</p>
+<div align="center">
+
+![Bienestar Plus](https://img.shields.io/badge/Bienestar%20Plus-Wiki-6ec1e4?style=flat-square) 
+![ISPC Soluciones](https://img.shields.io/badge/By-ISPC_Soluciones-333b3e?style=flat-square)
+
+[ ⬆ Volver arriba ](#top) • [ 🏠 Inicio Wiki ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki) • [ 🚀 Ver App Deployada ](https://bienestar-plus.vercel.app)
+
+</div>
