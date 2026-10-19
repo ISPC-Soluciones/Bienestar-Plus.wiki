@@ -28,7 +28,7 @@
 
 ## [🧱 Etapa de Maquetado](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Etapa-de-Maquetado)  
 
-## [💼 Gestiónn del Proyecto](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/gestion-del-proyecto)  
+## [💼 Gestiónn del Proyecto](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Gesti%C3%B3n-del-Proyecto-%E2%80%94-Informe-de-avance)  
 
 ## [📘 Manual de Usuario ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/faq)  
 * [🛠️ Instalación](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/instalacion)  
