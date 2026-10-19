@@ -9,7 +9,7 @@ Documentos:
 
 - [📄 Documento IEEE 830](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/documento-IEE830) 
 Este es el documento de Especificación de Requerimientos del Software (ERS), estructurado bajo el estándar internacional IEEE 830. Representa la vista formal y exhaustiva de todas las funcionalidades, restricciones y atributos de calidad del sistema.
-- [🧩 Historias de Usuario](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Historias-de-Usuario)
+- [🧩 Product Backlog](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Historias-de-Usuario)
 Las Historias de Usuario (US) son la representación ágil y orientada al valor del cliente de los requerimientos funcionales definidos en el IEEE 830. Cada historia define un incremento de valor que será entregado en un Sprint y contiene la siguiente estructura:
 
 
