@@ -31,4 +31,5 @@
 ## [💼 Gestiónn del Proyecto](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/gestion-del-proyecto)  
 
 ## [📘 Manual de Usuario ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/faq)  
+* [🛠️ Instalación](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/instalacion)  
 
