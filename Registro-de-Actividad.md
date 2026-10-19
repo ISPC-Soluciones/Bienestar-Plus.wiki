@@ -82,7 +82,13 @@ Fecha | Actividad | Integrante/s | Participación Activa
 17 de septiembre de 2026  | Daily 3 | Nahir Ñañez, Franco Miranda, Cristian Vellio, Eric heredia | ✅
 17 de septiembre de 2026  | Cierre Sprint 7 Testing + Entrega de Documentación QA| Todo el Equipo | ✅
 20 de septiembre de 2026  | Cierre Sprint 7 + Entrega de Documentación Fullstack 2, e ing. de Software | Todo el Equipo | ✅
-
+22 de septiembre de 2026  | Planning Sprint 8 | Todo el Equipo | ✅
+24 de septiembre de 2026  | Daily 1 | Todo el Equipo | ✅
+29 de septiembre de 2026  | Daily 2 | Todo el Equipo | ✅
+02 de octubre de 2026  | Daily 3 | Nahir Ñañez, Franco Miranda, Cristian Vellio, Eric heredia | ✅
+08 de octubre de 2026  | Daily 4 | Todo el Equipo | ✅
+13 de octubre de 2026  | Daily 5 | Todo el Equipo | ✅
+17 de octubre de 2026  | Cierre Sprint 8 + Entrega de Documentación Fullstack 2 | Todo el Equipo | ✅
 
 # 🗂️ Minutas de Dailys
 
