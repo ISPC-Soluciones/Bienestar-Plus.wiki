@@ -34,8 +34,11 @@ Documentación acerca del Diseño de la App Bienestar Plus.
 - [🧱 Etapa de Maquetado](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Etapa-de-Maquetado)  
 Informe general acerca de la etapa de maquetado.
 
-- [💼Gestiónn del Proyecto](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/gestion-del-proyecto)  
+- [💼 Gestiónn del Proyecto](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/gestion-del-proyecto)  
 Proceso administrativo y documentación correspondiente al proyecto Bienestar Plus.
+
+- [📘 Manual de Usuario](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/faq)  
+Manual del Usuario, y preguntas frecuentes, de la aplicación Bienestar Plus.
 
 ---
 
