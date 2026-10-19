@@ -228,6 +228,43 @@ Fecha | Actividad | Integrante/s | Participación Activa
 ---
 
 ---
+## 🏃 Sprint 6
+
+## 🟢 Planning #0 - Jueves 21 de Mayo de 2025
+- **Asistentes**: Nahir Ñañez, Cristian Vellio, Eric Heredia, Franco Miranda, Matias Rios 
+- **Impedimentos**: Organización de tiempos individuales
+
+---
+
+---
+## 🟢 Daily #1 - Sábado 23 de Mayo de 2026
+- **Asistentes**: Nahir Ñañez, Cristian Vellio, Eric Heredia, Franco Miranda, Matias Rios 
+- **Impedimentos**: Ninguno
+
+---
+
+---
+## 🟢 Daily #2 - Martes 02 de Junio de 2026
+- **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia, Santiago Bustos
+- **Impedimentos**: Ninguno
+
+---
+
+---
+## 🟢 Daily #3 - Jueves 04 de Junio de 2026
+- **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia, Santiago Bustos
+- **Impedimentos**: Ninguno
+
+---
+
+---
+## 🟢 Daily #4 - Martes 09 de Junio de 2026
+- **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia, Santiago Bustos
+- **Impedimentos**: Ninguno
+
+---
+
+---
 
 ## 🏃 Sprint 7
 
@@ -255,6 +292,55 @@ Fecha | Actividad | Integrante/s | Participación Activa
 ---
 ## 🟢 Daily #3 - Jueves 17 de Septiembre de 2026
 - **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia
+- **Impedimentos**: Ninguno
+
+---
+
+---
+
+## 🏃 Sprint 8
+
+## 🟢 Planning #0 - Martes 22 de Septiembre de 2026
+- **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia, Santiago Bustos
+- **Impedimentos**: Ninguno
+
+---
+
+---
+
+## 🟢 Daily #1 - Jueves 24 de Septiembre de 2026
+- **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia, Santiago Bustos
+- **Impedimentos**: Actualización Mockup Figma
+
+---
+
+---
+## 🟢 Daily #2 - Martes 29 de Septiembre de 2026
+- **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia, Santiago Bustos
+- **Impedimentos**: Documentacion QA
+
+---
+
+---
+## 🟢 Daily #3 - Viernes 02 de octubre de 2026  
+- **Asistentes**: Nahir Ñañez, Franco Miranda, Cristian Vellio, Eric heredia 
+- **Impedimentos**: Ninguno
+
+---
+
+---
+
+## 🟢 Daily #4 - Jueves 08 de octubre de 2026  
+- **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia, Santiago Bustos
+- **Impedimentos**: Ninguno
+
+---
+
+---
+
+
+## 🟢 Daily #5 - Martes 13 de octubre de 2026  
+- **Asistentes**: Cristian Vellio, Nahir Ñañez, Franco Miranda, Eric Heredia, Santiago Bustos
 - **Impedimentos**: Ninguno
 
 ---
