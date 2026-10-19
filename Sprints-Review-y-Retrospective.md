@@ -318,12 +318,64 @@
 
 ### ✅ ¿Qué salió bien?
 
-- 
+-
 
 ### 🚀 ¿Qué podemos mejorar?
 
-- 
+-
 
 ### 🧠 Acciones para el próximo sprint:
 
 - 
+
+## 📅 Sprint: `Sprint N°6`
+
+---
+
+## ✅ Sprint Review
+## 📆 Fecha: `12/06/2026`
+
+### 👥 Participantes:
+- **Scrum Master:** `Vellio, Cristian Adrian`
+- **Product Owner:** `Ramiro Ceballos y Florencia Garcia`
+- **Dev Team:** `Bustos, Santiago Andres Roque`, `Heredia, Eric Victor Hugo`, `Ñañez, Nahir Nicolas`, `Ríos, Matías León Bordón`, `Miranda, Franco Rodrigo`
+
+
+### ✅ Tareas completadas:
+
+| ID   | Historia de Usuario                                                                                                             | Prioridad | Estado    |
+|------|----------------------------------------------------------------------------------------------------------------------------------|-----------|-----------|
+| #TK83| Dockerizacion del Frontend y el Backend                            | ALTA| Completada |
+| #TK84 | Deploy del Frontend y el Backend en Vercel, y Verificación de Interconectividad                                   | ALTA      | Completada |
+
+
+
+## 🔄 Sprint Retrospective
+
+- Para visualizar el documento visita [aquí](https://ideaboardz.com/for/Retrospectiva%20Sprint%206/5839087)
+
+## 📆 Fecha: `12/06/2026`
+
+### 👥 Participantes:
+- **Scrum Master:** `Vellio, Cristian Adrian`
+- **Dev Team:** `Bustos, Santiago Andres Roque`, `Heredia, Eric Victor Hugo`, `Ñañez, Nahir Nicolas`, `Ríos, Matías León Bordón`, `Miranda, Franco Rodrigo`
+
+### ✅ ¿Qué salió bien?
+
+* Dockerización y consistencia de entornos: Se logró empaquetar tanto el backend (Django con Gunicorn/WhiteNoise) como el frontend (Angular) de manera limpia mediante contenedores Docker, unificando los entornos de desarrollo y producción.
+
+* Despliegue exitoso en la nube: El deploy en Vercel de ambos servicios se completó de forma fluida, asegurando que la interconectividad entre el cliente y el servidor opere sin fricciones.
+
+* Sincronización del equipo: Muy buena comunicación y sinergia en el equipo de desarrollo para destrabar configuraciones complejas de variables de entorno, políticas de CORS y dominios cruzados.
+
+### 🚀 ¿Qué podemos mejorar?
+
+* Automatización de pruebas previas al deploy: Reducir la dependencia de pruebas manuales implementando pipelines o chequeos automáticos en el repositorio antes de subir a producción.
+
+* Documentación temprana de despliegue: Registrar con mayor anticipación los pasos y variables específicas requeridas en plataformas externas (como Supabase y Vercel) para agilizar futuros despliegues o actualizaciones.
+
+### 🧠 Acciones para el próximo sprint:
+
+* Optimización y monitoreo: Implementar herramientas de seguimiento de errores y rendimiento sobre los servicios ya desplegados en producción.
+
+* Refinamiento de pruebas E2E: Ampliar la cobertura de pruebas automatizadas con Playwright o herramientas similares para validar flujos críticos directamente sobre el entorno cloud.
