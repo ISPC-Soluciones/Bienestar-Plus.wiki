@@ -10,58 +10,69 @@ Para visualizar el documento visita [aquí](https://docs.google.com/document/d/1
 
 ## 1. Introducción
 
-Este documento constituye la Especificación de Requisitos de Software (ERS) para el sistema de información web **BienestarPlus**. Su estructura y contenido se han desarrollado siguiendo las directrices establecidas en la práctica recomendada por el estándar **IEEE 830-1998 (ANSI/IEEE 830-1998)**, complementadas con principios de metodologías ágiles, con el objetivo de garantizar requisitos adaptables, orientados al usuario y compatibles con la evolución iterativa del proyecto.
+Este documento constituye la Especificación de Requisitos de Software (ERS) para el sistema de información web BienestarPlus. Su estructura y contenido se han desarrollado siguiendo las directrices establecidas en la práctica recomendada por el estándar IEEE 830-1998 (ANSI/IEEE 830-1998), complementadas con principios de metodologías ágiles, con el objetivo de garantizar requisitos adaptables, orientados al usuario y compatibles con la evolución iterativa del proyecto.
 
 ## 1.1 Propósito
 
-Definir las especificaciones funcionales para el desarrollo de un sistema de información web orientado a la promoción de hábitos de vida saludables. La aplicación permitirá a los usuarios registrar, visualizar y dar seguimiento a sus actividades diarias relacionadas con el bienestar personal, fomentando la constancia mediante métricas de progreso semanales y mensuales, y ofreciendo un seguimiento personalizado a través de una interfaz intuitiva y motivadora.
+El propósito de este documento es definir las especificaciones funcionales para el desarrollo de un sistema de información web orientado a la promoción de hábitos de vida saludables. La aplicación permitirá a los usuarios registrar, visualizar y dar seguimiento a sus actividades diarias relacionadas con el bienestar personal. A través de una plataforma intuitiva y centrada en el usuario, se busca fomentar la constancia mediante métricas de progreso semanales y mensuales, así como seguimiento personalizado. El sistema está diseñado para facilitar el cambio positivo mediante una interfaz amigable y motivadora.
 
 ## 1.2 Audiencia Objetivo
 
-Esta especificación está dirigida a personas adultas jóvenes y adultas, de cualquier género, entre 25 y 50 años de edad, residentes en países hispanohablantes. El público objetivo estará interesado en monitorear y mejorar sus hábitos de salud y bienestar general, utilizando medios tecnológicos para acceder a los servicios de la aplicación.
+Esta especificación de requisitos está dirigida a personas adultas jóvenes y adultas, de cualquier género, comprendidas en el rango etario de 25 a 50 años. El público objetivo se encuentra en países hispanohablantes, ya que la aplicación será desarrollada en español latinoamericano. Está orientada a usuarios interesados en monitorear y mejorar sus hábitos de salud y bienestar general, mediante el seguimiento de comportamientos cotidianos. Se espera que los usuarios dispongan de los medios tecnológicos necesarios para acceder y utilizar los servicios que la aplicación proporciona.
 
 ## 1.3 Objetivo General
 
-Desarrollar una aplicación web que permita a los usuarios registrar de manera sistemática sus hábitos diarios de alimentación, actividad física y sueño, con el fin de visualizar patrones de comportamiento y fomentar la toma de conciencia sobre su estilo de vida, contribuyendo así a su bienestar general.
+Desarrollar una aplicación web que permita a los usuarios registrar de manera sistemática sus hábitos diarios relacionados con la alimentación, la actividad física y el sueño, con el fin de visualizar patrones de comportamiento y fomentar la toma de conciencia sobre su estilo de vida actual, contribuyendo así a la mejora progresiva de su bienestar general.
 
 ## 1.4 Objetivos Específicos
 
-- Brindar seguimiento visual del progreso semanal y mensual en hábitos clave como alimentación, sueño, actividad física e hidratación mediante indicadores gráficos.
-- Implementar una checklist diaria que refleje los objetivos de bienestar alcanzados.
-- Proporcionar recordatorios y notificaciones programadas para mantener el compromiso de los usuarios.
+- Monitoreo y Análisis Dinámico: Proveer un Dashboard interactivo que permita el seguimiento visual del progreso semanal y mensual en hábitos de salud, utilizando indicadores gráficos avanzados y cálculo automático de métricas clave como el IMC. 
+- Gestión Integral y Personalizada: Facilitar la autogestión de hábitos (ejercicio, nutrición, hidratación, sueño) mediante CRUDs intuitivos, permitiendo al usuario configurar metas y visualizar su cumplimiento diario a través de interfaces de checklist. 
+- Comunicación en Tiempo Real y Compromiso: Implementar un sistema de notificaciones proactivo mediante WebSockets y alertas automáticas, para fomentar la adherencia al tratamiento y mantener al usuario motivado. 
+- Administración Centralizada y Control: Dotar a los administradores de herramientas para la gestión dinámica del catálogo de ejercicios y recursos educativos, así como el control de usuarios y la generación de reportes de métricas para análisis externo. 
+- Soberanía de Datos y Portabilidad: Garantizar que el usuario mantenga el control sobre su información, permitiendo la exportación de sus estadísticas e historiales en formatos estándar (CSV/Excel). 
+
 
 ## 1.5 Alcance
 
-Este documento describe el desarrollo de una aplicación web orientada al seguimiento de hábitos saludables. El alcance del proyecto Bienestar Plus contempla el desarrollo de una aplicación web dinámica full-stack orientada al seguimiento de hábitos saludables en jóvenes y adultos. El sistema estará compuesto por un frontend desarrollado en Angular (TypeScript) y un backend construido con Django (Python), garantizando una arquitectura robusta, escalable y segura.
+Este documento describe el desarrollo de Bienestar Plus, una aplicación web full-stack diseñada para la optimización y el seguimiento de hábitos saludables. El proyecto abarca desde la concepción hasta la implementación técnica, contemplando las siguientes dimensiones:
+
+- Arquitectura: Desarrollo de una aplicación dinámica basada en una arquitectura Client-Server. El Frontend está construido con Angular 20+, utilizando componentes standalone y una navegación protegida por AuthGuards. El Backend se desarrolla bajo Django REST Framework (DRF), asegurando una API RESTful robusta y segura.
+- Persistencia de Datos (Arquitectura Híbrida): Implementación de una base de datos relacional (PostgreSQL) para datos transaccionales, perfiles de usuario y gestión de hábitos; y una base de datos no relacional (MongoDB) para el almacenamiento de logs de actividad, auditoría de seguridad y eventos del sistema.
+- Seguridad: Implementación de OAuth para la autenticación externa mediante Google, utilizando sesiones seguras gestionadas por Django, cifrado de credenciales y validación estricta de permisos por roles (RBAC). 
+- Funcionalidades Transversales: Integración de APIs de terceros para enriquecimiento de contenido, sistema de correos transaccionales para bienvenida y recuperación de cuentas, y notificaciones bidireccionales mediante Django Channels (WebSockets).
+- Infraestructura: Despliegue optimizado mediante Docker y Docker Compose, garantizando un entorno de desarrollo, pruebas y ejecución local replicable y consistente.
+
 
 ### Funcionalidades Incluidas
 
-* Registro e inicio de sesión mediante credenciales y autenticación OAuth con Google, utilizando sesiones gestionadas por Django.
-* Gestión de perfiles de usuario y personalización de preferencias.
-* Dashboard interactivo con métricas visuales del progreso del usuario.
-* Registro y seguimiento de hábitos diarios (alimentación, sueño, hidratación, ejercicio).
-* Edición y visualización del historial de hábitos.
-* Alertas y recordatorios configurables.
-* Interfaz adaptable y responsiva para múltiples dispositivos.
-* Persistencia de datos mediante base de datos relacional.
-* Seguridad en el manejo de datos personales (validaciones).
-* Navegación fluida y experiencia de usuario optimizada (UX/UI).
+* Autenticación y Seguridad: Registro e inicio de sesión mediante credenciales y autenticación OAuth con Google, utilizando sesiones gestionadas por Django. Almacenamiento seguro de contraseñas y uso estricto de HTTPS. 
+* Gestión de Usuarios y Roles: Control de acceso basado en roles (RBAC) con Rutas Protegidas (Angular Guards) para diferenciar el acceso al Dashboard de Administrador y al de Usuario.
+* Gestión de Perfil: Alta, edición y eliminación de datos personales, carga de imágenes de perfil y personalización de preferencias (Modo claro/oscuro). 
+* Gestión de Bienestar y Hábitos: Registro, edición y eliminación (CRUD) de hábitos de ejercicio, planes nutricionales, hidratación y sueño mediante componentes interactivos (checkboxes).
+* Métricas y Dashboard: Visualización interactiva de estadísticas de progreso (semanal/mensual) y cálculo dinámico de IMC. 
+* Gestión de Contenido (Admin): CRUD completo para Ejercicios (con carga de imágenes), Recursos de Bienestar y catálogo educativo. 
+* Notificaciones y Tiempo Real: Sistema de recordatorios automáticos y alertas de nuevo contenido mediante WebSockets (Django Channels). 
+* Persistencia Híbrida: Almacenamiento relacional (PostgreSQL/MySQL) para datos transaccionales y No Relacional (MongoDB) para logs de auditoría y actividad del sistema. 
+* Utilidades y Exportación: Módulo de exportación de datos a CSV/Excel (tanto para usuarios como para administradores). 
+* UX/UI: Interfaz responsive, navegación fluida (Angular 20+) y cumplimiento de normas de accesibilidad básicas. 
+* Integraciones: Consumo de APIs externas para noticias de salud y servicios transaccionales de correo (SMTP). 
+* recursos:Grilla dinámica que presenta cada recurso en formato de tarjeta (card), mostrando su categoría, descripción detallada y un botón de acceso rápido. . 
+
 
 
 
 ### Funcionalidades Excluidas
 
-* Integración con dispositivos externos (ej. wearables) no está contemplada en esta versión.
-* Funcionalidades premium o de pago.
-* Internacionalización (multilenguaje).
-* Seguridad (encriptaciones).
-* Ruta única y protegida (Angular Guard) para el Admin.
-* Perfil Admin (CRUD Datos).
-* Métricas de Progreso de Usuario y sus Estadísticas para saber su progreso semanal/mensual (#US:12).
-* Manejo de Recursos Bienestar.
-* Otros hábitos que no sean Ejercicio.
+* Dispositivos Externos: No se contempla la integración con wearables (smartwatches, bandas de fitness, etc.). 
+* Modelo de Negocio: No se incluyen funcionalidades premium, pasarelas de pago o niveles de suscripción. 
+* Internacionalización: El sistema operará únicamente en el idioma definido originalmente (sin soporte multi-lenguaje). 
+* Escalabilidad masiva: No se contempla el despliegue en microservicios complejos ni el manejo de millones de usuarios concurrentes en esta versión (MVP). 
+* IA Generativa: Aunque existen recomendaciones, no se incluye motor de Inteligencia Artificial propio para la creación de planes de entrenamiento personalizados (se limita a lógica de negocio estándar). 
+* Social: No se incluyen redes sociales integradas, foros de discusión entre usuarios o chat privado (el enfoque es personal/auto-gestión). 
 
-El producto final está orientado a brindar una solución accesible y efectiva que promueva la adopción de hábitos saludables, a través de una plataforma tecnológica moderna y amigable con el usuario.
+
+El producto final está orientado a brindar una solución accesible y efectiva que promueva la adopción de hábitos de ejercicio saludables, a través de una plataforma tecnológica moderna y amigable con el usuario.
 
 
 ## 1.6 Personal Involucrado
