@@ -83,8 +83,7 @@ El producto final está orientado a brindar una solución accesible y efectiva q
 | Eric Victor Hugo Heredia     | Developer        | Estudiante             | Diseño/Desarrollo        | ericvheredia@gmail.com                    |
 | Franco Rodrigo Miranda       | Developer        | Estudiante             | Desarrollo/QA Tester     | mirandafranco.ispc@gmail.com              |
 | Nahir Nicolas Ñañez          | Developer        | Estudiante             | Diseño/Desarrollo        | nahir1009@gmail.com                       |
-| Matías León Bordón Ríos      | Developer        | Estudiante             | Desarrollo               | matiasleon.br.2010@gmail.com              |
-| Cristian Adrian Vellio       | Scrum Master     | Estudiante             | Desarrollo/Gestión       | velliocristian@gmail.com                  |
+| Cristian Adrian Vellio       | Scrum Master / Developer    | Estudiante             | Desarrollo/Gestión       | velliocristian@gmail.com                  |
 
 ## 1.7 Definiciones, Acrónimos y Abreviaturas
 
@@ -97,10 +96,13 @@ El producto final está orientado a brindar una solución accesible y efectiva q
 | RF            | Requerimiento Funcional.                                                             |
 | RNF           | Requerimiento No Funcional.                                                          |
 | US            | Historia de Usuario.                                                                 |
+| TES           | Historia de Habilitación Técnica.                                                               |
 
 ## 1.8 Referencias
 
-- IEEE Computer Society. *IEEE Recommended Practice for Software Requirements Specifications*. IEEE Std 830-1998.
+| Título del Documento | Referencia |
+|---------------|--------------------------------------------------------------------------------------|
+| IEEE Computer Society. IEEE Recommended Practice for Software Requirements Specifications. | IEEE Std 830-1998 |
 
 ## 1.9 Resumen del Documento
 
