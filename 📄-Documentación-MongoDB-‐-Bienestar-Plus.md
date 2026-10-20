@@ -121,14 +121,14 @@ Las fotos de perfil y las imágenes de ejercicios conviven dentro del mismo buck
 
 Las operaciones sobre GridFS se ejecutan desde `bienestar/views.py` mediante `obtener_gridfs()`. El frontend realiza las peticiones correspondientes a través de `services/perfil.ts` y `services/ejercicio.ts`.
 
-| Método | Endpoint | Vista | Operación GridFS | Permisos |
-| :--- | :--- | :--- | :--- | :--- |
-| **GET** | `/api/usuarios/<id>/foto-perfil/` | `UsuarioViewSet.foto_perfil` | `fs.get(id)` y retorna los bytes | Sin restricción |
-| **POST** | `/api/usuarios/<id>/foto-perfil/` | `UsuarioViewSet.foto_perfil` | `fs.delete(anterior)` + `fs.put(...)` | Sin restricción |
-| **GET** | `/api/ejercicios/<id>/imagen/` | `EjercicioViewSet.imagen` | `fs.get(id)` con `Cache-Control` de 24h | Público |
-| **POST** | `/api/ejercicios/<id>/imagen/` | `EjercicioViewSet.imagen` | `fs.put(...)` + borrado de la anterior | Solo Administradores |
-| **DELETE** | `/api/ejercicios/<id>/imagen/` | `EjercicioViewSet.imagen` | `fs.delete(id)` | Solo Administradores |
-| **DELETE** | `/api/ejercicios/<id>/` | `perform_destroy` | `fs.delete(id)` tras eliminar el ejercicio | Sin restricción en backend |
+| Método | Endpoint | Vista | Operación GridFS |
+| :--- | :--- | :--- | :--- |
+| **GET** | `/api/usuarios/<id>/foto-perfil/` | `UsuarioViewSet.foto_perfil` | `fs.get(id)` y retorna los bytes |
+| **POST** | `/api/usuarios/<id>/foto-perfil/` | `UsuarioViewSet.foto_perfil` | `fs.delete(anterior)` + `fs.put(...)` |
+| **GET** | `/api/ejercicios/<id>/imagen/` | `EjercicioViewSet.imagen` | `fs.get(id)` con `Cache-Control` de 24h |
+| **POST** | `/api/ejercicios/<id>/imagen/` | `EjercicioViewSet.imagen` | `fs.put(...)` + borrado de la anterior |
+| **DELETE** | `/api/ejercicios/<id>/imagen/` | `EjercicioViewSet.imagen` | `fs.delete(id)` |
+| **DELETE** | `/api/ejercicios/<id>/` | `perform_destroy` | `fs.delete(id)` tras eliminar el ejercicio |
 
 ### 🛍️ Reglas de Negocio por Flujo
 
