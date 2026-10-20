@@ -7,17 +7,11 @@
 El proyecto comenzó en 2025 con una planificación inicial de cuatro sprints, realizados durante ese año. En 2026 se escaló y amplió el alcance con cuatro sprints adicionales, para un total de ocho. La gestión sigue un enfoque iterativo con Scrum e incluye desarrollo full stack, integración, calidad, riesgos y documentación.
 
 
-### Gantt sintético y avance por tarea
-### Gantt y avance por tarea
+### Gantt 
 
-| Fase / tarea | 2025 | May 2026 | Jun | Jul | Ago | Sep | Oct | Nov | Avance estimado |
-|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|---:|
-| Sprints 1–4 — etapa inicial | ████ |  |  |  |  |  |  |  | 100% |
-| Sprint 5 — funcionalidades principales y flujos de usuario |  | ■ | ■ |  |  |  |  |  | 90% |
-| Sprint 6 — integraciones, imágenes y exportaciones CSV |  |  | ■ | ■ | ■ |  |  |  | 70% |
-| Sprint 7 — QA, regresión y sesión E2E |  |  |  |  | ■ | ■ | ■ |  | 65% |
-| Sprint 8 — estabilidad de producción e integración final |  |  |  |  |  | ■ | ■ |  | 60% |
-| Cierre — accesibilidad documentada, documentación final y demo |  |  |  |  |  |  | ■ | ■ | 50% |
+<img width="900" alt="gantt-tareas-2025" src="https://github.com/user-attachments/assets/d9725527-595f-429c-af62-c09341feb3d5" />
+<img width="998" alt="gantt-tareas-2026" src="https://github.com/user-attachments/assets/d68707c5-4faf-45f2-bcd9-2fa39bee2c1c" />
+
 
 ### Logros, pendientes y problemas
 
