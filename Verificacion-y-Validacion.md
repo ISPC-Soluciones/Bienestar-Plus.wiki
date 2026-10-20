@@ -5,7 +5,54 @@ Esta página centraliza la estrategia, documentación, ejecución y resultados d
 A partir del Sprint 3 se incorporó formalmente el rol de Testing/QA al ciclo de desarrollo. Durante el Sprint 4 el proceso evolucionó mediante la incorporación de pruebas automatizadas, evaluación de accesibilidad, reportes reproducibles y una ampliación de la trazabilidad entre requisitos, casos de prueba, resultados y defectos.
 
 ---
+# 📚 Documentación de Testing
 
+Los documentos iniciados durante el Sprint 3 se mantienen como artefactos vivos del proceso de Verificación y Validación y fueron utilizados y actualizados durante el Sprint 4.
+
+## 📄 Plan de Pruebas
+
+El Plan de Pruebas define el alcance, estrategia, tipos de pruebas, entorno de ejecución y criterios utilizados para verificar y validar Bienestar Plus.
+
+**Documento:** [Plan de Pruebas](https://docs.google.com/document/d/1Hmdz2H-MS4j0QO9XEg4o_snRZdeFlL82/edit)
+
+## 📊 Planilla de Casos de Prueba
+
+La Planilla de Test Cases centraliza los casos de prueba diseñados a partir de los requerimientos y criterios de aceptación de las Historias de Usuario.
+
+Durante Sprint 4 se amplió incorporando la clasificación por tipo de testing, capa de la pirámide, decisión de automatización, herramienta/ID del test automatizado, resultado, evidencia y Bug/Hallazgo asociado.
+
+**Planilla:** [Casos de Prueba](https://docs.google.com/spreadsheets/d/12mF9O-vqIWV-2owjwIOOY1o8HYf1OIpQ/edit?usp=sharing&ouid=102335837298818203741&rtpof=true&sd=true)
+
+## 📸 Evidencias de ejecución
+
+Las evidencias obtenidas durante las ejecuciones se encuentran vinculadas desde la Planilla de Casos de Prueba y se complementan con los reportes automatizados almacenados en el repositorio.
+
+Pueden incluir:
+
+- capturas de pantalla;
+- logs;
+- reportes HTML/JUnit;
+- videos;
+- traces de Playwright;
+- reportes de cobertura;
+- reportes de accesibilidad.
+
+**Evidencias:** consultar los enlaces incluidos en la Planilla de Casos de Prueba y los reportes del repositorio.
+
+## 🐞 Bugs y Hallazgos
+
+Los defectos encontrados durante V&V se registran mediante GitHub Issues y se relacionan, cuando corresponde, con sus casos de prueba y evidencias.
+
+**Bugs reportados:** [GitHub Issues](https://github.com/ISPC-Soluciones/Bienestar-Plus/issues)
+
+## 🔗 Documentación relacionada
+
+- [Documento IEEE830](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/documento-IEE830)
+- [Product Backlog](https://docs.google.com/spreadsheets/d/1TpnUzdSN9ahVm-3kN5u4k39vle1eRuLk/edit?usp=sharing&ouid=102335837298818203741&rtpof=true&sd=true)
+- [Casos de Prueba](https://docs.google.com/spreadsheets/d/12mF9O-vqIWV-2owjwIOOY1o8HYf1OIpQ/edit?usp=sharing&ouid=102335837298818203741&rtpof=true&sd=true)
+- [Definition of Done](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Definition-of-Done-(Definici%C3%B3n-de-Completado))
+- [Project Board / Kanban](https://github.com/orgs/ISPC-Soluciones/projects/2/views/1)
+---
 # 📋 Sprint 3 — Gestión Ágil del Testing
 
 Durante el Sprint 3 se estableció la base del proceso de calidad del proyecto mediante:
