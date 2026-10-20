@@ -12,7 +12,22 @@ El proyecto comenzó en 2025 con una planificación inicial de cuatro sprints, r
 <img width="900" alt="gantt-tareas-2025" src="https://github.com/user-attachments/assets/d9725527-595f-429c-af62-c09341feb3d5" />
 <img width="998" alt="gantt-tareas-2026" src="https://github.com/user-attachments/assets/d68707c5-4faf-45f2-bcd9-2fa39bee2c1c" />
 
+### Registro del Project Manager (PM) por Sprint (3.1)\
 
+Con el objetivo de asegurar la rotación de roles y distribuir las responsabilidades de gestión entre los integrantes del equipo, se llevará un registro del Project Manager (PM) asignado a cada sprint.
+
+| Sprint | Project Manager (PM) | Responsabilidades principales | Evidencia |
+|---|---|---|---|
+| Sprint 1 |Nahir Nicolás Ñañez | Planificación y seguimiento de tareas | GitHub Projects / Issues |
+| Sprint 2 |Nahir Nicolás Ñañez | Control de avances y registro de impedimentos | GitHub Projects / Issues |
+| Sprint 3 |Cristian Vellio | Seguimiento del cumplimiento de objetivos | GitHub Projects / Issues |
+| Sprint 4 |Santiago Bustos | Revisión de tareas y documentación del sprint | GitHub Projects / Issues |
+| Sprint 5 |Franco Miranda | Planificación y seguimiento de tareas | GitHub Projects / Issues |
+| Sprint 6 |Eric Heredia | Control de avances y registro de impedimentos | GitHub Projects / Issues |
+| Sprint 7 |Franco Miranda | Seguimiento del cumplimiento de objetivos | GitHub Projects / Issues |
+| Sprint 8 |Cristian vellio | Revisión de tareas y documentación del sprint | GitHub Projects / Issues |
+
+La asignación del PM deberá actualizarse en cada sprint para garantizar la rotación del rol. Los integrantes responsables y las fechas correspondientes se completarán según los registros reales del equipo.\
 ### Logros, pendientes y problemas
 
 Se documentaron alcance, objetivos, roles, la matriz inicial de diez riesgos, planes de mantenimiento, calidad e impacto ambiental. El repositorio contiene el desarrollo Angular/Django y Docker Compose; hay un plan de pruebas y una demo enlazada en el README. Esto no confirma por sí solo el despliegue en producción.
