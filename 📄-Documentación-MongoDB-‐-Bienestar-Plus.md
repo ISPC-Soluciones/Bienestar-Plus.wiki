@@ -4,7 +4,7 @@ Los archivos se gestionan mediante **GridFS**, la especificación de MongoDB par
 
 ---
 
-## Configuración y Conexión
+## ⚙️ Configuración y Conexión
 
 La lógica de conexión se encuentra en `backend/bienestar/mongo.py` y utiliza `pymongo==4.9.2` (el paquete `gridfs` viene incluido de forma nativa).
 
@@ -35,7 +35,7 @@ def obtener_gridfs():
 
 ---
 
-## Estructura de Colecciones
+## 🧱 Estructura de Colecciones
 
 GridFS crea automáticamente dos colecciones:
 * `fs.files`: Almacena un documento de metadatos por cada archivo.
@@ -117,7 +117,7 @@ Las fotos de perfil y las imágenes de ejercicios conviven dentro del mismo buck
 
 ---
 
-## Operaciones y Endpoints
+## 🛜 Operaciones y Endpoints
 
 Las operaciones sobre GridFS se ejecutan desde `bienestar/views.py` mediante `obtener_gridfs()`. El frontend realiza las peticiones correspondientes a través de `services/perfil.ts` y `services/ejercicio.ts`.
 
@@ -130,7 +130,7 @@ Las operaciones sobre GridFS se ejecutan desde `bienestar/views.py` mediante `ob
 | **DELETE** | `/api/ejercicios/<id>/imagen/` | `EjercicioViewSet.imagen` | `fs.delete(id)` | Solo Administradores |
 | **DELETE** | `/api/ejercicios/<id>/` | `perform_destroy` | `fs.delete(id)` tras eliminar el ejercicio | Sin restricción en backend |
 
-### Reglas de Negocio por Flujo
+### 🛍️ Reglas de Negocio por Flujo
 
 * **Foto de perfil:** Acepta cualquier formato `image/*` sin límite estricto de tamaño. Elimina primero la foto anterior y luego almacena la nueva. El serializador expone el campo `foto_perfil_url`.
 * **Imagen de ejercicio:** Acepta formatos JPG, PNG o WEBP con un tamaño máximo de $2\text{ MB}$. Al contrario del flujo anterior, **almacena primero la nueva imagen** y posteriormente elimina la anterior para evitar dejar el ejercicio sin imagen ante un fallo de red o almacenamiento. El serializador expone `imagen_url` con el parámetro de versión `?v=<imagen_id>` para prevenir problemas de caché en el navegador.
