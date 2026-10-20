@@ -467,8 +467,7 @@
 | #TK109| Testing – Validar creación, consulta, edición, persistencia, campos inválidos, usuario sin plan, permisos entre usuarios y vista responsive. (#US18)                           | MEDIA| Completada |
 | #TK109| Testing - Backend - Exponer recursos de bienestar psicológico (#US19)                           | MEDIA| Completada |
 | #TK110| Testing - Frontend - Implementar la sección de recursos psicológicos (#US19)                           | MEDIA| Completada |
-| #TK111| Testing - Testing - Validar recursos de bienestar psicológicos
- (#US19)                           | MEDIA| Completada |
+| #TK111| Testing - Testing - Validar recursos de bienestar psicológicos (#US19)                           | MEDIA| Completada |
 
 
 
