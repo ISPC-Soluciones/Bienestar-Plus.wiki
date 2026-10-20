@@ -66,6 +66,50 @@ Esta Definition of Done representa los criterios mínimos que **toda tarea (issu
 - [ ] Contenerización: Todo el entorno (Frontend + Backend + BDs) es desplegable mediante docker compose up.
 
 ---
+## 🧪 Calidad, Testing y Verificación y Validación — Revisión Sprint 4
+
+A partir de los Sprint 3 y 4, la Definition of Done se amplía para incorporar formalmente las actividades de Verificación y Validación (V&V) del proyecto.
+
+Además de los criterios generales y técnicos definidos anteriormente, una funcionalidad debe contar con evidencia de validación acorde con su alcance antes de considerarse completamente verificada.
+
+### Criterios de Testing y V&V
+
+- [ ] La funcionalidad está asociada a uno o más **Casos de Prueba (Test Cases)** documentados.
+- [ ] Los casos de prueba se encuentran vinculados con sus **criterios de aceptación** e Historia de Usuario correspondiente.
+- [ ] Se mantiene la trazabilidad:
+      **Requisito → Caso de Uso → Historia de Usuario → Funcionalidad → Caso de Prueba**.
+- [ ] Cuando existe automatización, se registra además:
+      **Caso de Prueba → Test automatizado → Resultado → Evidencia → Bug/Hallazgo**.
+- [ ] Los casos automatizables fueron clasificados según su **tipo de testing** y **capa de la pirámide de pruebas**.
+- [ ] Las pruebas de backend aplicables se ejecutan mediante **Django/DRF** sobre una base PostgreSQL de testing.
+- [ ] Los endpoints involucrados cuentan con pruebas positivas y negativas cuando corresponda.
+- [ ] Los flujos críticos de interfaz que correspondan se validan mediante pruebas **E2E con Playwright**.
+- [ ] Las pruebas E2E utilizan selectores resilientes, priorizando `data-testid`, roles ARIA y nombres accesibles.
+- [ ] Las pruebas automatizadas integradas deben encontrarse en estado satisfactorio antes de considerar el test como `Done`.
+- [ ] Todo resultado `FAIL` o `BLOCKED` debe quedar documentado con su evidencia y asociado a un Bug/Hallazgo cuando corresponda.
+- [ ] Los defectos encontrados se registran mediante **Issues** y permanecen trazables hasta su corrección o tratamiento.
+- [ ] Las pruebas generan o conservan evidencias reproducibles: reportes, logs, screenshots, videos o traces según corresponda.
+
+### ♿ Accesibilidad
+
+Para las funcionalidades frontend se incorporan criterios de accesibilidad basados en **WCAG 2.2 nivel AA**:
+
+- [ ] Se realizan comprobaciones automáticas mediante **axe-core** en las vistas principales alcanzadas por las pruebas.
+- [ ] Se utiliza **Lighthouse** como auditoría complementaria, con objetivo de accesibilidad igual o superior a 90.
+- [ ] No deben existir violaciones `critical` o `serious` sin registrar.
+- [ ] Las violaciones que no puedan resolverse durante el Sprint se documentan como Bugs/Hallazgos de accesibilidad.
+- [ ] Se realizan comprobaciones manuales de navegación por teclado, foco visible, zoom/reflow, formularios, estructura semántica y lector de pantalla cuando correspondan.
+
+### 📊 Evidencia y cobertura
+
+- [ ] Las ejecuciones automatizadas conservan resultados verificables.
+- [ ] El backend dispone de reporte de cobertura mediante `coverage.py`.
+- [ ] Las pruebas de API automatizadas conservan los reportes generados por Newman.
+- [ ] Las pruebas E2E conservan el reporte de Playwright y las evidencias necesarias ante fallos.
+- [ ] Los resultados de accesibilidad quedan documentados en la Wiki de Testing/Verificación y Validación.
+
+> **Nota:** un test que detecta correctamente un defecto cumple su función como mecanismo de V&V, pero la funcionalidad afectada no se considera validada por ese caso hasta que el defecto sea tratado y el resultado correspondiente permita su aceptación.
+---
 
 ## 📌 ¿Dónde se aplica la DoD?
 
@@ -77,8 +121,16 @@ Esta Definition of Done representa los criterios mínimos que **toda tarea (issu
 
 ---
 
-## 🧪 Revisión de la DoD
+## 🔄 Revisión y evolución de la DoD
 
-Esta definición podrá revisarse y actualizarse en reuniones de **Retrospectiva** o al inicio de un nuevo Sprint.
+La Definition of Done es un artefacto vivo del proyecto y puede revisarse durante las reuniones de Retrospectiva o al inicio de un nuevo Sprint.
+
+### Evolución registrada
+
+- **Definición inicial:** se establecieron criterios generales de desarrollo, revisión mediante Pull Request, criterios de aceptación, documentación, frontend, backend, seguridad e infraestructura.
+- **Sprint 3:** se incorporó formalmente el proceso de Verificación y Validación mediante Plan de Pruebas, Casos de Prueba, ejecución, evidencias y gestión de Bugs.
+- **Sprint 4:** se amplió la DoD incorporando automatización de pruebas, clasificación según la pirámide de testing, backend sobre PostgreSQL, API con Postman/Newman, E2E con Playwright, accesibilidad WCAG 2.2 AA y trazabilidad entre casos de prueba, tests automatizados, resultados y defectos.
+
+Las futuras modificaciones deberán reflejar cambios reales acordados por el equipo y mantenerse consistentes con la documentación de Testing y la Matriz de Trazabilidad.
 
 ---
