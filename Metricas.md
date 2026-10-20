@@ -8,6 +8,17 @@ El objetivo de este repositorio de métricas es doble:
 
 2. Toma de Decisiones basada en Datos: Sustentar las decisiones técnicas (refactorizaciones, cambios de arquitectura, migraciones de servicios) con pruebas empíricas. Aquí no se realizan optimizaciones por intuición, sino basadas en el análisis de KPIs técnicos.
 
+## Contexto de Evolución y Antecedentes del Proyecto
+
+El desarrollo de Bienestar Plus comenzó originalmente en el año 2025 en el marco del espacio curricular Full Stack I, el cual abarcaba las materias de Arquitectura y Modelado de Software y Programación II, bajo la supervisión de los docentes Ivana Corso y Alejandro Mainero. <br> </br>
+
+Durante el ciclo lectivo actual, y ante la propuesta de incorporar los nuevos requerimientos y el alcance ampliado correspondientes a Full Stack II, el equipo decidió enriquecer y escalar el proyecto preexistente. Esta decisión permitió implementar nuevas funcionalidades complejas (tales como estrategias de escalabilidad de aplicaciones, arquitecturas híbridas y despliegue contenerizado) que excedían el alcance inicial. <br> </br>
+
+Al comienzo del corriente año, esta propuesta fue presentada a los docentes a cargo de Programación III e Interfaz de Usuario, quienes otorgaron su visto bueno para continuar y expandir el desarrollo sobre esta base consolidada. <br> </br>
+
+Los Sprints correspondientes a Full Stack I van del 1 al 5, los correspondientes a Full Stack II van del 6 al 8.
+
+
 ## Area de Enfoque
 Para mantener un orden sistemático, las métricas se agrupan en las siguientes categorías:
 
