@@ -465,6 +465,10 @@
 | #TK106| Backend – Implementar la API para consultar, crear y modificar el plan, validando permisos y datos. (#US18)                           | MEDIA| Completada |
 | #TK107| Frontend – Permitir visualizar, crear y editar el plan; mostrar validaciones y el estado sin plan; adaptar la interfaz a dispositivos móviles. (#US18)                           | MEDIA| Completada |
 | #TK109| Testing – Validar creación, consulta, edición, persistencia, campos inválidos, usuario sin plan, permisos entre usuarios y vista responsive. (#US18)                           | MEDIA| Completada |
+| #TK109| Testing - Backend - Exponer recursos de bienestar psicológico (#US19)                           | MEDIA| Completada |
+| #TK110| Testing - Frontend - Implementar la sección de recursos psicológicos (#US19)                           | MEDIA| Completada |
+| #TK111| Testing - Testing - Validar recursos de bienestar psicológicos
+ (#US19)                           | MEDIA| Completada |
 
 
 
