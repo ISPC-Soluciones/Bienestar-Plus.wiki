@@ -14,7 +14,8 @@
 * [👤 Casos de Uso](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Casos-de-Uso)  
 * [📈 Diagrama de Clases ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Diagrama-de-Clases)
 * [📈 Diagrama de Paquetes y Clases ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Diagrama-de-Paquetes-y-Clases-del-Sistema)  
-* [📈 Diagrama Entidad Relacion ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Diagrama-Entidad-Relacion-(DER))  
+* [📈 Diagrama Entidad Relacion ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Diagrama-Entidad-Relacion-(DER))
+* [📄 Documentación MongoDB ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/%F0%9F%93%84-Documentaci%C3%B3n-MongoDB-%E2%80%90-Bienestar-Plus)
 
 ## [🤹🏻 Scrum: Ceremonias y Artefactos](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Scrum:-Ceremonias-y-Artefactos) 
 * [🏃 Sprints Reviews y Retrospectives](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Sprints-Review-y-Retrospective)  
