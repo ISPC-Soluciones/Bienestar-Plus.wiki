@@ -136,10 +136,3 @@ Las operaciones sobre GridFS se ejecutan desde `bienestar/views.py` mediante `ob
 * **Imagen de ejercicio:** Acepta formatos JPG, PNG o WEBP con un tamaño máximo de $2\text{ MB}$. Al contrario del flujo anterior, **almacena primero la nueva imagen** y posteriormente elimina la anterior para evitar dejar el ejercicio sin imagen ante un fallo de red o almacenamiento. El serializador expone `imagen_url` con el parámetro de versión `?v=<imagen_id>` para prevenir problemas de caché en el navegador.
 * **Manejo de Errores:** La función auxiliar `borrar_de_gridfs()` registra un mensaje de advertencia (`warning`) y permite continuar la ejecución si el archivo físico ya no existe. Un identificador inexistente en una petición `GET` genera una respuesta HTTP `404`.
 * **Pruebas Automatizadas:** El archivo `tests/test_exercise_image_api.py` reemplaza la implementación de GridFS mediante un entorno en memoria (`GridFSEnMemoria`), permitiendo correr los tests sin necesidad de contar con una instancia de MongoDB activa.
-
-
----
-<p align="center">
-  <b>Bienestar Plus Wiki</b> • Desarrollado por <b>ISPC Soluciones</b> © 2026<br>
-  <a href="#top">⬆ Volver arriba</a> • <a href="https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki">🏠 Inicio Wiki</a> • <a href="https://github.com/ISPC-Soluciones/Bienestar-Plus">💻 Repositorio</a>
-</p>
