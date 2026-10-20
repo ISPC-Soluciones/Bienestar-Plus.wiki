@@ -461,7 +461,10 @@
 | #TK97| Backend - Preparar datos para el resumen de rendimiento (#US12)                           | ALTA| Completada |
 | #TK98| Frontend - Integrar resumen de rendimiento en Dashboard (#US12)                           | ALTA| Completada |
 | #TK99| Testing - Validar resumen de rendimiento (#US12)                           | MEDIA| Completada |
-
+| #TK105| Backend – Implementar la persistencia del plan, relacionarlo con el usuario y agregar las validaciones necesarias. (#US18)                           | MEDIA| Completada |
+| #TK106| Backend – Implementar la API para consultar, crear y modificar el plan, validando permisos y datos. (#US18)                           | MEDIA| Completada |
+| #TK107| Frontend – Permitir visualizar, crear y editar el plan; mostrar validaciones y el estado sin plan; adaptar la interfaz a dispositivos móviles. (#US18)                           | MEDIA| Completada |
+| #TK109| Testing – Validar creación, consulta, edición, persistencia, campos inválidos, usuario sin plan, permisos entre usuarios y vista responsive. (#US18)                           | MEDIA| Completada |
 
 
 
