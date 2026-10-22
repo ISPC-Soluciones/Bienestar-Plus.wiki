@@ -25,7 +25,7 @@
 
 ## [🏅 Metricas y Optimización del Proyecto](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Metricas) 
 
-## [🖥️ UX/UI](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/UX-UI) 
+## [🖥️ UX/UI](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/UX-UI-%E2%80%90-BienestarPLus) 
 
 ## [🧱 Etapa de Maquetado](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Etapa-de-Maquetado)  
 
