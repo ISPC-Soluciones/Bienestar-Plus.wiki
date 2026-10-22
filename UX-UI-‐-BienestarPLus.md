@@ -195,4 +195,3 @@ Auditoría realizada el 20/10/2026 con **Lighthouse 12.8** (5 pantallas pública
 **Contraste (AA):** los ejercicios completados en Perfil (2,01:1) y en Hábitos (3,38:1), los títulos de Nosotros (1,75:1), el botón "Enviar enlace" (2,31:1) y el error de formularios (4,00:1) no llegan a 4,5:1. Para cada caso, usar la versión `-texto` del color.
 
 ## [📋 Reporte de Accesibilidad](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Verificacion-y-Validacion)
-
