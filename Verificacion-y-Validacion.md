@@ -282,7 +282,7 @@ El hallazgo se documentó para permitir su posterior corrección y retest.
 
 ---
 
-# 🔦 Lighthouse
+# 🗼 Lighthouse
 
 Se realizaron auditorías complementarias mediante Lighthouse.
 
