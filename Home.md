@@ -1,6 +1,7 @@
 <div align="center">
-<img src="https://github.com/user-attachments/assets/46184964-1ccf-47f7-b92a-d3983a5dec68" width="600" height="450">
+<img alt="Bienestar_Plus_Wiki_portada" src="https://github.com/user-attachments/assets/fed598fe-10ad-40c0-be85-1e311152eea4" width="900" height="350">
 </div>
+
 
 <h1 align="center"> 🏋️ Bienvenido a la Wiki de BienestarPlus </h1>
 <br>
