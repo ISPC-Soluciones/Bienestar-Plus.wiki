@@ -1,4 +1,4 @@
-### 🛠️ Instalación
+## 🛠️ Instalación
 
 Sigue estos pasos para clonar y configurar el entorno de desarrollo local del proyecto (tanto el backend como el frontend).
 
@@ -89,3 +89,36 @@ ng serve
 ```
 
 El frontend quedará accesible en http://localhost:4200 y se conectará automáticamente al backend local.
+
+<br>
+<br>
+
+
+## 🐳 Opción Alternativa: Despliegue rápido con Docker Compose
+Si prefieres no configurar los entornos locales de Python y Node.js manualmente, puedes levantar todo el proyecto (frontend y backend) de forma automatizada utilizando Docker.
+
+Prerrequisitos
+* [Docker](https://www.docker.com/) instalado en tu sistema.
+
+* [Git](https://git-scm.com/)
+
+Pasos para la ejecución:
+1. Clona el repositorio en tu máquina local y accede al directorio del proyecto:
+
+``` bash
+git clone https://github.com/ISPC-Soluciones/Bienestar-Plus
+cd Bienestar-Plus
+```
+
+2. Levanta los contenedores ejecutando el siguiente comando (no requiere la creación previa de un archivo .env):
+```bash 
+docker compose up --build
+```
+
+Una vez completado el proceso de construcción y arranque:
+
+* El backend estará disponible en: http://localhost:8000
+
+* El frontend estará disponible en: http://localhost:4200
+
+Nota: Para detener los servicios y liberar los puertos, presiona Ctrl + C en la terminal o ejecuta docker compose down en segundo plano.
