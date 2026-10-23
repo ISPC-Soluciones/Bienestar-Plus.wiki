@@ -488,11 +488,28 @@
 
 ### ✅ ¿Qué salió bien?
 
+* Cumplimiento del 100% del Sprint Backlog: Se completaron exitosamente todas las historias de usuario planificadas (#US12, #US18, #US19, #US23 y #US32).
+
+* Excelente integración Frontend-Backend: La sincronización entre equipos permitió desplegar con fluidez funcionalidades complejas como el módulo del plan personalizado (#US18) y el seguimiento de sueño integrado (#US23).
+
+* Calidad y cobertura en Testing: La validación exhaustiva temprana ayudó a detectar inconsistencias en la exportación de reportes CSV (#US32) y la vista responsive del frontend antes de los pases a producción.
+
+* Coordinación fluida del equipo: Mantener un ritmo constante en la comunicación diaria facilitó destrabar bloqueos rápidamente en las tareas Fullstack.
 
 
 ### 🚀 ¿Qué podemos mejorar?
 
+* Estimación en tareas de exportación e integración: Surgieron ligeros desfasajes de tiempo al manejar la generación y descarga de archivos CSV (#US32) y la adaptación responsive avanzada para móviles.
+
+* Documentación técnica de APIs al instante: La documentación de los nuevos endpoints del backend (#US18 y #US19) se finalizó cerca del cierre del sprint, lo que ralentizó ligeramente las pruebas finales del frontend.
+
+* Carga de pruebas paralelas: Coordinar las pruebas de QA/Testing en simultáneo con múltiples historias completadas el mismo día generó un cuello de botella al final del sprint.
 
 
 ### 🧠 Acciones para el próximo sprint:
 
+* Definición de DxD (Definition of Done) para APIs: Establecer que la documentación Swagger/Postman de cada nuevo endpoint sea entregada a la par del código antes de pasar a la etapa de testing.
+
+* Escalonamiento de entregas de testing: Promover entregas parciales por tarea para evitar acumular validaciones de Testing en los últimos días del sprint.
+
+* Refinar criterios de aceptación para vistas responsive: Incluir de manera explícita los puntos de quiebre (breakpoints) móviles en la fase de refilado de historias de usuario.
