@@ -470,6 +470,9 @@
 | #TK111| Testing - Testing - Validar recursos de bienestar psicológicos (#US19)                           | MEDIA| Completada |
 | #TK112| Fullstack - Integrar sueño con seguimiento diario (#US23)                           | ALTA| Completada |
 | #TK113| Frontend - Testing - Validar seguimiento de sueño(#US23)                           | ALTA| Completada |
+| #TK114| Backend - Generar exportación de CSV de hábitos nutricionales (#US32)                           | ALTA| Completada |
+| #TK115| Frontend - Integrar descarga CSV de hábitos nutricionales (#US32)                           | ALTA| Completada |
+| #TK116| Testing - Validar exportación de datos (#US32)                           | ALTA| Completada |
 
 
 
