@@ -52,6 +52,19 @@ Los defectos encontrados durante V&V se registran mediante GitHub Issues y se re
 - [Casos de Prueba](https://docs.google.com/spreadsheets/d/12mF9O-vqIWV-2owjwIOOY1o8HYf1OIpQ/edit?usp=sharing&ouid=102335837298818203741&rtpof=true&sd=true)
 - [Definition of Done](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Definition-of-Done-(Definici%C3%B3n-de-Completado))
 - [Project Board / Kanban](https://github.com/orgs/ISPC-Soluciones/projects/2/views/1)
+
+
+### Reportes de pruebas API — Newman
+
+Como evidencia de las pruebas automatizadas de API realizadas con Postman/Newman, se encuentran disponibles los reportes de ejecución en el repositorio.
+
+- 📁 **[Carpeta de reportes Newman](https://github.com/ISPC-Soluciones/Bienestar-Plus/tree/main/tests/api/reports)**
+- 📊 **[Reporte HTML de Newman](https://github.com/ISPC-Soluciones/Bienestar-Plus/blob/main/tests/api/reports/newman-report.html)**
+
+**Resultado de la ejecución:** 12 requests, 21 assertions y 0 fallos.
+
+Los reportes permiten consultar los resultados de las solicitudes y las verificaciones realizadas durante las pruebas de API.
+
 ---
 # 📋 Sprint 3 — Gestión Ágil del Testing
 
