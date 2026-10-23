@@ -458,21 +458,21 @@
 
 | ID   | Descripcion / US                                                                                                             | Prioridad | Estado    |
 |------|----------------------------------------------------------------------------------------------------------------------------------|-----------|-----------|
-| #TK97| Backend - Preparar datos para el resumen de rendimiento (#US12)                           | ALTA| Completada |
-| #TK98| Frontend - Integrar resumen de rendimiento en Dashboard (#US12)                           | ALTA| Completada |
-| #TK99| Testing - Validar resumen de rendimiento (#US12)                           | MEDIA| Completada |
-| #TK105| Backend – Implementar la persistencia del plan, relacionarlo con el usuario y agregar las validaciones necesarias. (#US18)                           | MEDIA| Completada |
-| #TK106| Backend – Implementar la API para consultar, crear y modificar el plan, validando permisos y datos. (#US18)                           | MEDIA| Completada |
-| #TK107| Frontend – Permitir visualizar, crear y editar el plan; mostrar validaciones y el estado sin plan; adaptar la interfaz a dispositivos móviles. (#US18)                           | MEDIA| Completada |
-| #TK109| Testing – Validar creación, consulta, edición, persistencia, campos inválidos, usuario sin plan, permisos entre usuarios y vista responsive. (#US18)                           | MEDIA| Completada |
+| #TK97| Backend - Preparar datos para el resumen de rendimiento (#US12)                           | BAJA| Completada |
+| #TK98| Frontend - Integrar resumen de rendimiento en Dashboard (#US12)                           | BAJA| Completada |
+| #TK99| Testing - Validar resumen de rendimiento (#US12)                           | BAJA| Completada |
+| #TK105| Backend – Implementar la persistencia del plan, relacionarlo con el usuario y agregar las validaciones necesarias. (#US18)                           | ALTA| Completada |
+| #TK106| Backend – Implementar la API para consultar, crear y modificar el plan, validando permisos y datos. (#US18)                           | ALTA| Completada |
+| #TK107| Frontend – Permitir visualizar, crear y editar el plan; mostrar validaciones y el estado sin plan; adaptar la interfaz a dispositivos móviles. (#US18)                           | ALTA| Completada |
+| #TK109| Testing – Validar creación, consulta, edición, persistencia, campos inválidos, usuario sin plan, permisos entre usuarios y vista responsive. (#US18)                           | ALTA| Completada |
 | #TK109| Testing - Backend - Exponer recursos de bienestar psicológico (#US19)                           | MEDIA| Completada |
 | #TK110| Testing - Frontend - Implementar la sección de recursos psicológicos (#US19)                           | MEDIA| Completada |
-| #TK111| Testing - Testing - Validar recursos de bienestar psicológicos (#US19)                           | MEDIA| Completada |
-| #TK112| Fullstack - Integrar sueño con seguimiento diario (#US23)                           | ALTA| Completada |
-| #TK113| Frontend - Testing - Validar seguimiento de sueño(#US23)                           | ALTA| Completada |
-| #TK114| Backend - Generar exportación de CSV de hábitos nutricionales (#US32)                           | ALTA| Completada |
-| #TK115| Frontend - Integrar descarga CSV de hábitos nutricionales (#US32)                           | ALTA| Completada |
-| #TK116| Testing - Validar exportación de datos (#US32)                           | ALTA| Completada |
+| #TK111| Testing - Testing - Validar recursos de bienestar psicológicos (#US19)                           | BAJA| Completada |
+| #TK112| Fullstack - Integrar sueño con seguimiento diario (#US23)                           | BAJA| Completada |
+| #TK113| Frontend - Testing - Validar seguimiento de sueño(#US23)                           | BAJA| Completada |
+| #TK114| Backend - Generar exportación de CSV de hábitos nutricionales (#US32)                           | MEDIA| Completada |
+| #TK115| Frontend - Integrar descarga CSV de hábitos nutricionales (#US32)                           | MEDIA| Completada |
+| #TK116| Testing - Validar exportación de datos (#US32)                           | MEDIA| Completada |
 
 
 
