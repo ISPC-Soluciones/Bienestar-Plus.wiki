@@ -10,9 +10,9 @@ Documentos:
 
 - [📄 Documento IEEE 830](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/documento-IEE830) 
 Especificación de Requerimientos del Software (ERS) estructurada bajo el estándar internacional. Representa la vista formal y exhaustiva de todas las funcionalidades, restricciones y atributos de calidad del sistema.
-- [🧩 Product Backlog, Sprints Backlogs y Matriz de Trazabilidad](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Historias-de-Usuario)
-Las Historias de Usuario (US) orientadas al valor del cliente.
-Los Sprint Backlogs individuales por ciclo (con asignación de Product Manager (PM) por Sprint, tareas técnicas, estimación en Story Points, responsables e impedimentos).
-La Matriz de Trazabilidad que conecta los requerimientos con las pruebas y el código.
+- [🧩 Product Backlog, Sprints Backlogs y Matriz de Trazabilidad](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Historias-de-Usuario) <br>
+Las Historias de Usuario (US) orientadas al valor del cliente.<br>
+Los Sprint Backlogs individuales por ciclo (con asignación de Product Manager (PM) por Sprint, tareas técnicas, estimación en Story Points, responsables e impedimentos).<br>
+La Matriz de Trazabilidad que conecta los requerimientos con las pruebas y el código.<br>
 
 
