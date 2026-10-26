@@ -128,8 +128,8 @@ La Definition of Done es un artefacto vivo del proyecto y puede revisarse durant
 ### Evolución registrada
 
 - **Definición inicial:** se establecieron criterios generales de desarrollo, revisión mediante Pull Request, criterios de aceptación, documentación, frontend, backend, seguridad e infraestructura.
-- **Sprint 3:** se incorporó formalmente el proceso de Verificación y Validación mediante Plan de Pruebas, Casos de Prueba, ejecución, evidencias y gestión de Bugs.
-- **Sprint 4:** se amplió la DoD incorporando automatización de pruebas, clasificación según la pirámide de testing, backend sobre PostgreSQL, API con Postman/Newman, E2E con Playwright, accesibilidad WCAG 2.2 AA y trazabilidad entre casos de prueba, tests automatizados, resultados y defectos.
+- **Sprint 7:** se incorporó formalmente el proceso de Verificación y Validación mediante Plan de Pruebas, Casos de Prueba, ejecución, evidencias y gestión de Bugs.
+- **Sprint 8:** se amplió la DoD incorporando automatización de pruebas, clasificación según la pirámide de testing, backend sobre PostgreSQL, API con Postman/Newman, E2E con Playwright, accesibilidad WCAG 2.2 AA y trazabilidad entre casos de prueba, tests automatizados, resultados y defectos.
 
 Las futuras modificaciones deberán reflejar cambios reales acordados por el equipo y mantenerse consistentes con la documentación de Testing y la Matriz de Trazabilidad.
 
