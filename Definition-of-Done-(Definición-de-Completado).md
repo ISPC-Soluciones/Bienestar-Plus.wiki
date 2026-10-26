@@ -65,6 +65,10 @@ Esta Definition of Done representa los criterios mínimos que **toda tarea (issu
 ### 🐳 Infraestructura (DevOps)
 - [ ] Contenerización: Todo el entorno (Frontend + Backend + BDs) es desplegable mediante docker compose up.
 
+### ☁️ Despliegue y Entornos (Cloud)
+- [ ] Despliegue Automático (CI/CD): Las ramas o PRs hacia develop/main generan correctamente su preview/build en Vercel sin errores en consola ni fallas de compilación.
+- [ ] Variables de Entorno: Las credenciales y URLs de la API de producción están configuradas de forma segura en el panel de Vercel (sin secretos hardcodeados en el código cliente).
+
 ---
 ## 🧪 Calidad, Testing y Verificación y Validación — Revisión Sprint 4
 
