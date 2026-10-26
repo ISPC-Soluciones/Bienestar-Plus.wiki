@@ -278,5 +278,5 @@ El producto está diseñado para ser:
 
 
 ## 3.1.1 Product Backlog
-Para ver el Product Backlog completo con las US, Criterios de Aceptación, Matriz de Trazabilidad dirigirse a la sección [🧩 Product Backlog](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Historias-de-Usuario)  
+Para ver el Product Backlog completo con las US con sus Criterios de Aceptación, los Sprints Backlogs, y Matriz de Trazabilidad dirigirse a la sección [🧩 Product Backlog, Sprints Backlogs y Matriz de Trazabilidad](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Historias-de-Usuario) 
 
