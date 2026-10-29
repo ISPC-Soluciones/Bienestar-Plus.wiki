@@ -589,8 +589,9 @@ La infraestructura y evidencias de Verificación y Validación del Sprint 4 fuer
 <br>
 <br>
 <div align="center">
-  <img width="1080" height="1500" alt="poster" src="https://github.com/user-attachments/assets/eba0b1b4-adc7-4969-8fb5-bd39c88cd2d4" />
+  <img width="1819" height="2576" alt="Poster_ABP_VyV_BienestarPlus" src="https://github.com/user-attachments/assets/af8229c2-0ac1-4969-badd-5973f76ee1d9" />
 </div>
 <br>
+
 
 
