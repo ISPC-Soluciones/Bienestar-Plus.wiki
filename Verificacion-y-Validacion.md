@@ -589,7 +589,7 @@ La infraestructura y evidencias de Verificación y Validación del Sprint 4 fuer
 <br>
 <br>
 <div align="center">
-  <img width="1080" height="1800" alt="poster" src="https://github.com/user-attachments/assets/eba0b1b4-adc7-4969-8fb5-bd39c88cd2d4" />
+  <img width="1080" height="1500" alt="poster" src="https://github.com/user-attachments/assets/eba0b1b4-adc7-4969-8fb5-bd39c88cd2d4" />
 </div>
 <br>
 
