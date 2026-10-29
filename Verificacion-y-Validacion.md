@@ -582,3 +582,15 @@ La infraestructura y evidencias de Verificación y Validación del Sprint 4 fuer
 
 [PR #236 — test: integrar verificación y validación del Sprint 4](https://github.com/ISPC-Soluciones/Bienestar-Plus/pull/236)
 [ABP](https://docs.google.com/document/d/1Hmdz2H-MS4j0QO9XEg4o_snRZdeFlL82/edit)
+
+
+## POSTER
+
+<br>
+<br>
+<div align="center">
+  <img width="250" height="300" alt="poster" src="https://github.com/user-attachments/assets/eba0b1b4-adc7-4969-8fb5-bd39c88cd2d4" />
+</div>
+<br>
+
+
