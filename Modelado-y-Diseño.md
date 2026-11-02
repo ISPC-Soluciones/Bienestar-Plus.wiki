@@ -18,6 +18,9 @@ Cabe aclarar que esto de ningún modo significa "**improvisación**", ya que, au
 
 Esta guía te proporcionará una visión general de los tipos de diagramas que empleamos en el proyecto y su propósito:
 
+- [🧱 Arquitectura ](https://github.com/user-attachments/files/34296121/Arquitectura-Bienestar-Plus.pdf)
+Documentación técnica del proyecto.
+
 - [👤 Casos de Uso](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Casos-de-Uso)  
 Diferentes casos de uso demtro de la app Bienestar Plus.
 
