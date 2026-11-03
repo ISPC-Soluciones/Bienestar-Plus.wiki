@@ -11,6 +11,7 @@
 * [🧩 Product Backlog, Sprints Backlogs y Matriz de Trazabilidad](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Historias-de-Usuario)  
 
 ## [📈 Modelado y Diseño del Software ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Modelado-y-Dise%C3%B1o)  
+* [🧱 Arquitectura del Proyecto](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Arquitectura-del-Proyecto)  
 * [👤 Casos de Uso](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Casos-de-Uso)  
 * [📈 Diagrama de Clases ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Diagrama-de-Clases)
 * [📈 Diagrama de Paquetes y Clases ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Diagrama-de-Paquetes-y-Clases-del-Sistema)  
