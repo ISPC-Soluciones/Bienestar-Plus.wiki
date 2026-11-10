@@ -6,6 +6,8 @@ Bienestar Plus es una aplicación web para el seguimiento de hábitos saludables
 
 Esta página describe sus módulos, los endpoints de la API, el frontend, las bases de datos, los contenedores y el despliegue en producción.
 
+Puedes ver el diagrama interactivo [aquí](https://gitdiagram.com/ispc-soluciones/bienestar-plus).
+
 **Tecnologías:** Angular 20 · Django REST Framework · PostgreSQL · MongoDB · Docker · Vercel
 
 ## Contenido
