@@ -1,4 +1,4 @@
-# 🧪 Verificación y Validación — Bienestar Plus
+# 🧪 Verificación y Validación — Bienestar Plus — IEEE 829
 
 Esta página centraliza la estrategia, documentación, ejecución y resultados del proceso de **Verificación y Validación (V&V)** aplicado al proyecto **Bienestar Plus**.
 
